@@ -42,12 +42,6 @@ Pour contribuer depuis votre mobile (Android ou iOS), vous pouvez télécharger 
 Le calendrier des évènements est disponible au format iCal : https://www.lagrappenumerique.fr/apero-web/events.ics
 
 <!-- EVENTS:START -->
-## 📅 Upcoming Events
-
-| Date | Event | Location | Link |
-|------|--------|----------|------|
-| Mercredi 02 décembre 2026 à 19:00 | 🗺️ Rencontre mensuelle de décembre sur jitsi | 20 Rue Tourat, 33000 Bordeaux | https://jitsi.libretic.fr/osm |
-
 ## 📆 Past Events
 
 <details>
@@ -55,6 +49,7 @@ Le calendrier des évènements est disponible au format iCal : https://www.lagra
 
 | Date | Event | Location | Link |
 |------|--------|----------|------|
+| Mercredi 02 décembre 2026 à 19:00 | 🗺️ Rencontre mensuelle de décembre sur jitsi | 20 Rue Tourat, 33000 Bordeaux | https://jitsi.libretic.fr/osm |
 | Mercredi 04 novembre 2026 à 18:30 | 🗺️ Rencontre mensuelle de novembre à Aquilenet | Aquilenet, 20 Rue Tourat 33000 Bordeaux | https://forum.openstreetmap.fr/t/rencontre-mensuelle-le-4-novembre-heure-et-lieu-a-definir/47970 |
 | Mercredi 07 octobre 2026 à 20:00 | 🗺️ Rencontre mensuelle d'octobre sur jitsi | 20 Rue Tourat, 33000 Bordeaux | https://jitsi.libretic.fr/osm |
 | Jeudi 03 septembre 2026 à 18:00 | 🗺️ Rentrée bordelaise du groupe local OpenStreetMap | Aquilenet, 20 rue Tourat, 33000 Bordeaux | https://forum.openstreetmap.fr/t/rentree-bordelaise-osm/44457 |
