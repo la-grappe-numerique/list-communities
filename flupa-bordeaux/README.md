@@ -13,9 +13,13 @@ Flupa Bordeaux est l'antenne bordelaise de Flupa, la communauté francophone dé
 - **🎟 Inscriptions aux événements** : sur Eventbrite, lien dans chaque événement ci-dessous
 
 <!-- EVENTS:START -->
-## 📅 Upcoming Events
+## 📆 Past Events
+
+<details>
+<summary>2026</summary>
 
 | Date | Event | Location | Link |
 |------|--------|----------|------|
 | Jeudi 03 décembre 2026 à 18:30 | Flupa Bordeaux : réouverture de Flupa Bordeaux | Le Node, 12 rue des Faussets, 33000 Bordeaux | https://www.eventbrite.fr/e/flupa-bordeaux-reouverture-de-flupa-bordeaux-tickets-2004487736780 |
+</details>
 <!-- EVENTS:END -->

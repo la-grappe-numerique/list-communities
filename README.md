@@ -100,9 +100,9 @@ Voici son URL : [https://www.lagrappenumerique.fr/events.ics](events.ics ':ignor
 <!-- ALL-EVENTS-LIST:START -->
 | Date | Community(ies) | Event | Location |
 |------|------------|--------|-----------|
-| Jeudi 03 décembre 2026 à 18:30 | [flupa-bordeaux](flupa-bordeaux/) | [Flupa Bordeaux : réouverture de Flupa Bordeaux](https://www.eventbrite.fr/e/flupa-bordeaux-reouverture-de-flupa-bordeaux-tickets-2004487736780) | Le Node, 12 rue des Faussets, 33000 Bordeaux |
 | Lundi 07 décembre 2026 à 18:30 | [data-for-good](data-for-good/) | [DataForGood Bordeaux - Hommes, femmes, personnes trans et non binaires : comment produire et traiter les données genrées ?](https://www.eventbrite.fr/e/comment-produire-et-traiter-les-donnees-genrees-tickets-2003603407728) | Université de Bordeaux, place de la Victoire, bât. C, 3e étage, salle 41 |
 | Lundi 07 décembre 2026 à 18:30 | [okiwi](okiwi/) | [Coding dojo](https://www.meetup.com/software-crafters-bdx/events/pkmrktyjcqbkb/) | 9 Rue de Condé, Bordeaux |
+| Lundi 07 décembre 2026 à 18:30 | [okiwi](okiwi/) | [Coding dojo](https://www.meetup.com/software-crafters-bdx/events/317470919/) | 9 Rue de Condé, Bordeaux |
 <!-- ALL-EVENTS-LIST:END -->
 <!-- ALL-EVENTS:END - Do not remove or modify this section -->
 
