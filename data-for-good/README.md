@@ -30,12 +30,6 @@ Quelques réalisations de saisons avec la participation de nos bénévoles borde
 | Notion Calendrier       | https://dataforgood.notion.site/calendrier |
 
 <!-- EVENTS:START -->
-## 📅 Upcoming Events
-
-| Date | Event | Location | Link |
-|------|--------|----------|------|
-| Lundi 07 décembre 2026 à 18:30 | DataForGood Bordeaux - Hommes, femmes, personnes trans et non binaires : comment produire et traiter les données genrées ? | Université de Bordeaux, place de la Victoire, bât. C, 3e étage, salle 41 | https://www.eventbrite.fr/e/comment-produire-et-traiter-les-donnees-genrees-tickets-2003603407728 |
-
 ## 📆 Past Events
 
 <details>
@@ -43,6 +37,7 @@ Quelques réalisations de saisons avec la participation de nos bénévoles borde
 
 | Date | Event | Location | Link |
 |------|--------|----------|------|
+| Lundi 07 décembre 2026 à 18:30 | DataForGood Bordeaux - Hommes, femmes, personnes trans et non binaires : comment produire et traiter les données genrées ? | Université de Bordeaux, place de la Victoire, bât. C, 3e étage, salle 41 | https://www.eventbrite.fr/e/comment-produire-et-traiter-les-donnees-genrees-tickets-2003603407728 |
 | Mardi 24 novembre 2026 à 18:30 | DataForGood Bordeaux - Hackathon : révéler les conflits d'intérêt dans la santé grâce aux données | Le Wagon Bordeaux 107 Cours Balguerie Stuttenberg  33300 Bordeaux | https://www.eventbrite.fr/e/hackathon-reveler-les-conflits-dinteret-dans-la-sante-grace-aux-donnees-tickets-2003211167527 |
 | Lundi 09 novembre 2026 à 18:30 | DataForGood – Lancement de la saison 15 de Data For Good | Le Node, 12 Rue des Faussets, 33000 Bordeaux | https://www.eventbrite.fr/e/bordeaux-lancement-de-la-saison-15-de-data-for-good-tickets-2003072216922 |
 | Jeudi 17 septembre 2026 à 18:00 | Rentrée / Mise en avant technique de projets de la saison 14 | Le node, 12 rue des Faussets 33000 Bordeaux | https://www.eventbrite.fr/e/rentree-mise-en-avant-technique-projets-s14-tickets-1999081628966 |

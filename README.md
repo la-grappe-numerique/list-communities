@@ -100,9 +100,9 @@ Voici son URL : [https://www.lagrappenumerique.fr/events.ics](events.ics ':ignor
 <!-- ALL-EVENTS-LIST:START -->
 | Date | Community(ies) | Event | Location |
 |------|------------|--------|-----------|
-| Lundi 07 décembre 2026 à 18:30 | [data-for-good](data-for-good/) | [DataForGood Bordeaux - Hommes, femmes, personnes trans et non binaires : comment produire et traiter les données genrées ?](https://www.eventbrite.fr/e/comment-produire-et-traiter-les-donnees-genrees-tickets-2003603407728) | Université de Bordeaux, place de la Victoire, bât. C, 3e étage, salle 41 |
-| Lundi 07 décembre 2026 à 18:30 | [okiwi](okiwi/) | [Coding dojo](https://www.meetup.com/software-crafters-bdx/events/pkmrktyjcqbkb/) | 9 Rue de Condé, Bordeaux |
-| Lundi 07 décembre 2026 à 18:30 | [okiwi](okiwi/) | [Coding dojo](https://www.meetup.com/software-crafters-bdx/events/317470919/) | 9 Rue de Condé, Bordeaux |
+| Jeudi 17 décembre 2026 à 18:30 | [agile-bordeaux](agile-bordeaux/) | [𝐔𝐧 𝐛𝐨𝐧 "𝐜𝐨𝐦𝐦𝐞𝐧𝐭" 𝐬𝐮𝐫 𝐮𝐧 𝐦𝐚𝐮𝐯𝐚𝐢𝐬 "𝐩𝐨𝐮𝐫𝐪𝐮𝐨𝐢"](https://the-playground.fr/m/un-bon-comment-sur-un-mauvais-pourquoi) | Le Node - 12 Rue des Faussets, 33000 Bordeaux |
+| Lundi 04 janvier 2027 à 18:30 | [okiwi](okiwi/) | [Coding dojo](https://www.meetup.com/software-crafters-bdx/events/pkmrktykccbgb/) | 9 Rue de Condé, Bordeaux |
+| Lundi 04 janvier 2027 à 18:30 | [okiwi](okiwi/) | [Coding dojo](https://www.meetup.com/software-crafters-bdx/events/317729052/) | 9 Rue de Condé, Bordeaux |
 <!-- ALL-EVENTS-LIST:END -->
 <!-- ALL-EVENTS:END - Do not remove or modify this section -->
 
