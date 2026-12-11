@@ -129,17 +129,6 @@
     ]
   },
   {
-    "title": "DN#26 est ouvert aux inscriptions !",
-    "date": "2026-12-01T19:00:00",
-    "url": "https://www.eventbrite.fr/e/afterwork-a-bordeaux-entre-professionnels-du-numerique-dn26-tickets-2004242903477?aff=oddtdtcreator",
-    "description": "DigitalNights, c'est un afterwork bimestriel et gratuit à Bordeaux. On y retrouve des devs, des designers, des chefs de projet, des freelances, des étudiants, des curieux, autour d'un verre. Pas de conférence, pas besoin de sortir le costume. Juste l'envie de parler numérique, de projets, d'idées, sans se prendre la tête.\n\nOn ne promet rien, mais on a déjà vu des soirées comme ça changer une trajectoire. Un commercial qui décroche une mission avec un dev, une formation donnée parce que le profil matchait, un recruteur qui trouve enfin son chef de projet... Ce genre de rencontre, ça part souvent d'une simple discussion autour d'un verre.\nEt si l'envie vous dit, venez avec votre pull de Noël.\n\n### S'agit-il d'un événement en ligne ?\n\nNo",
-    "location": "Le Rohan : 1 Place Pey Berland, Bordeaux (1er étage)",
-    "is_online": false,
-    "communities": [
-      "digitalnights"
-    ]
-  },
-  {
     "title": "Dev With AI Meetup #20 @ Mirakl [Bordeaux]",
     "date": "2026-12-01T19:00:00",
     "url": "https://luma.com/dm24",
@@ -148,6 +137,17 @@
     "is_online": false,
     "communities": [
       "dev-with-ai"
+    ]
+  },
+  {
+    "title": "DN#26 est ouvert aux inscriptions !",
+    "date": "2026-12-01T19:00:00",
+    "url": "https://www.eventbrite.fr/e/afterwork-a-bordeaux-entre-professionnels-du-numerique-dn26-tickets-2004242903477?aff=oddtdtcreator",
+    "description": "DigitalNights, c'est un afterwork bimestriel et gratuit à Bordeaux. On y retrouve des devs, des designers, des chefs de projet, des freelances, des étudiants, des curieux, autour d'un verre. Pas de conférence, pas besoin de sortir le costume. Juste l'envie de parler numérique, de projets, d'idées, sans se prendre la tête.\n\nOn ne promet rien, mais on a déjà vu des soirées comme ça changer une trajectoire. Un commercial qui décroche une mission avec un dev, une formation donnée parce que le profil matchait, un recruteur qui trouve enfin son chef de projet... Ce genre de rencontre, ça part souvent d'une simple discussion autour d'un verre.\nEt si l'envie vous dit, venez avec votre pull de Noël.\n\n### S'agit-il d'un événement en ligne ?\n\nNo",
+    "location": "Le Rohan : 1 Place Pey Berland, Bordeaux (1er étage)",
+    "is_online": false,
+    "communities": [
+      "digitalnights"
     ]
   },
   {
@@ -162,17 +162,6 @@
     ]
   },
   {
-    "title": "DataForGood Bordeaux - Hackathon : révéler les conflits d'intérêt dans la santé grâce aux données",
-    "date": "2026-11-24T18:30:00",
-    "url": "https://www.eventbrite.fr/e/hackathon-reveler-les-conflits-dinteret-dans-la-sante-grace-aux-donnees-tickets-2003211167527",
-    "description": "Explorez les données publiques des versements des laboratoires aux professionnels de santé.\n\n💊 Saviez-vous que chaque versement d'un laboratoire pharmaceutique à un professionnel de santé est public ?\n\nDepuis le scandale du Médiator, les laboratoires ont l'obligation de déclarer tout versement envers des professionnels ou associations du domaine de la santé. Ces données sont publiées sur Transparence Santé pour permettre aux citoyens de contrôler les risques de conflit d'intérêt.\n\nLe problème ? Cette base souffre de gros problèmes de qualité.\n\nChez Euros for Docs, nous l'avons traitée, structurée et publiée pour la rendre exploitable par toute personne non experte en traitement de données.\n\n**🚀 Le hackathon**\nAvec Data For Good Bordeaux, nous organisons un hackathon pour aller plus loin :\n→ Faire connaître ces données auprès du grand public\n→ Les réutiliser pour sensibiliser aux conflits d'intérêt\n→ Estimer la faisabilité technique de nouveaux cas d'usage\n\n👉 Pas besoin d'être expert : toutes les données seront mises à disposition sous différentes formes, et des bénévoles vous accompagneront pour les comprendre et les manipuler.\n\n**🎯 3 sujets au choix**\n📊 Représenter autrement les données (un design Canva par exemple), quitte à se concentrer sur une niche\n🔗Mettre en avant les liens d'intérêt indirects : les montants versés à des cabinets médicaux ou associations dans lesquels sont impliqués des professionnels de santé\n🗂️ Proposer de nouvelles sources de données à intégrer à Euros for Docs, et montrer par exemple le flux de cette donnée depuis sa source jusqu'à un tableau de bord\n\n💡 Vous avez votre propre idée ? Une table vous est réservée, et vous pouvez proposer votre sujet dès l'inscription.\n\n**🗂️ Les données disponibles**\n→ Déclarations : tous les versements effectués par les laboratoires\n→ Bénéficiaires effectifs : les liens entre entreprises (cabinets médicaux, entreprises de conseil) et professionnels de santé\n→ Administrateurs d'associations : pour relier indirectement associations et professionnels de santé\n→ Annuaires officiels data.gouv : fichiers SIREN, RNA et RPPS\n\nLes données sont déjà entièrement publiques : des tableaux de bord sont disponibles sur le site Euros for Docs, et toutes les données existent en format parquet pour les profils tech.\n\n**🕕 Programme**\n\n🥗 Auberge espagnole : l'événement tombe à l'heure du repas, pensez à apporter de quoi grignoter et boire à partager !\n\n18h30 · Accueil\n18h45 · Présentation\n19h15 · Création des groupes\n19h20 · Début des ateliers\n21h30 · Présentation des résultats\n22h00 · Fin de l'événement\n\n**🔁 Et après ?**\nLes projets pourront continuer en groupes de travail asynchrones sur le Mattermost de Data For Good.",
-    "location": "Le Wagon Bordeaux 107 Cours Balguerie Stuttenberg  33300 Bordeaux",
-    "is_online": false,
-    "communities": [
-      "data-for-good"
-    ]
-  },
-  {
     "title": "Et si on arrêtait de se mettre des barrières ?",
     "date": "2026-11-24T18:30:00",
     "url": "https://luma.com/l1dpia2c",
@@ -181,6 +170,17 @@
     "is_online": false,
     "communities": [
       "women-in-tech-bordeaux"
+    ]
+  },
+  {
+    "title": "DataForGood Bordeaux - Hackathon : révéler les conflits d'intérêt dans la santé grâce aux données",
+    "date": "2026-11-24T18:30:00",
+    "url": "https://www.eventbrite.fr/e/hackathon-reveler-les-conflits-dinteret-dans-la-sante-grace-aux-donnees-tickets-2003211167527",
+    "description": "Explorez les données publiques des versements des laboratoires aux professionnels de santé.\n\n💊 Saviez-vous que chaque versement d'un laboratoire pharmaceutique à un professionnel de santé est public ?\n\nDepuis le scandale du Médiator, les laboratoires ont l'obligation de déclarer tout versement envers des professionnels ou associations du domaine de la santé. Ces données sont publiées sur Transparence Santé pour permettre aux citoyens de contrôler les risques de conflit d'intérêt.\n\nLe problème ? Cette base souffre de gros problèmes de qualité.\n\nChez Euros for Docs, nous l'avons traitée, structurée et publiée pour la rendre exploitable par toute personne non experte en traitement de données.\n\n**🚀 Le hackathon**\nAvec Data For Good Bordeaux, nous organisons un hackathon pour aller plus loin :\n→ Faire connaître ces données auprès du grand public\n→ Les réutiliser pour sensibiliser aux conflits d'intérêt\n→ Estimer la faisabilité technique de nouveaux cas d'usage\n\n👉 Pas besoin d'être expert : toutes les données seront mises à disposition sous différentes formes, et des bénévoles vous accompagneront pour les comprendre et les manipuler.\n\n**🎯 3 sujets au choix**\n📊 Représenter autrement les données (un design Canva par exemple), quitte à se concentrer sur une niche\n🔗Mettre en avant les liens d'intérêt indirects : les montants versés à des cabinets médicaux ou associations dans lesquels sont impliqués des professionnels de santé\n🗂️ Proposer de nouvelles sources de données à intégrer à Euros for Docs, et montrer par exemple le flux de cette donnée depuis sa source jusqu'à un tableau de bord\n\n💡 Vous avez votre propre idée ? Une table vous est réservée, et vous pouvez proposer votre sujet dès l'inscription.\n\n**🗂️ Les données disponibles**\n→ Déclarations : tous les versements effectués par les laboratoires\n→ Bénéficiaires effectifs : les liens entre entreprises (cabinets médicaux, entreprises de conseil) et professionnels de santé\n→ Administrateurs d'associations : pour relier indirectement associations et professionnels de santé\n→ Annuaires officiels data.gouv : fichiers SIREN, RNA et RPPS\n\nLes données sont déjà entièrement publiques : des tableaux de bord sont disponibles sur le site Euros for Docs, et toutes les données existent en format parquet pour les profils tech.\n\n**🕕 Programme**\n\n🥗 Auberge espagnole : l'événement tombe à l'heure du repas, pensez à apporter de quoi grignoter et boire à partager !\n\n18h30 · Accueil\n18h45 · Présentation\n19h15 · Création des groupes\n19h20 · Début des ateliers\n21h30 · Présentation des résultats\n22h00 · Fin de l'événement\n\n**🔁 Et après ?**\nLes projets pourront continuer en groupes de travail asynchrones sur le Mattermost de Data For Good.",
+    "location": "Le Wagon Bordeaux 107 Cours Balguerie Stuttenberg  33300 Bordeaux",
+    "is_online": false,
+    "communities": [
+      "data-for-good"
     ]
   },
   {
@@ -450,17 +450,6 @@
     ]
   },
   {
-    "title": "15 ans de Kotlin 🎂",
-    "date": "2026-09-22T19:00:00",
-    "url": "https://www.eventbrite.fr/e/15-ans-de-kotlin-tickets-1994958612914",
-    "description": "Kotlin fête ses 15 ans cette année ! Venez fêter son anniversaire avec nous, au Node, le 22 septembre 2026.\nAu programme, des échanges, un retour sur l'histoire de Kotlin et son évolution au fil des années, et même quelques activités !\n\nTous les profils sont les bienvenus, pas besoin d'être dev ou même de connaître le langage. Par ailleurs, c'est l'événement idéal si vous souhaitez le découvrir !",
-    "location": "Le Node, 12 Rue des Faussets, 33000 Bordeaux",
-    "is_online": false,
-    "communities": [
-      "bordeauxkt"
-    ]
-  },
-  {
     "title": "Dev With AI Meetup #19 @ OnePoint [Bordeaux]",
     "date": "2026-09-22T19:00:00",
     "url": "https://luma.com/dm19",
@@ -469,6 +458,17 @@
     "is_online": false,
     "communities": [
       "dev-with-ai"
+    ]
+  },
+  {
+    "title": "15 ans de Kotlin 🎂",
+    "date": "2026-09-22T19:00:00",
+    "url": "https://www.eventbrite.fr/e/15-ans-de-kotlin-tickets-1994958612914",
+    "description": "Kotlin fête ses 15 ans cette année ! Venez fêter son anniversaire avec nous, au Node, le 22 septembre 2026.\nAu programme, des échanges, un retour sur l'histoire de Kotlin et son évolution au fil des années, et même quelques activités !\n\nTous les profils sont les bienvenus, pas besoin d'être dev ou même de connaître le langage. Par ailleurs, c'est l'événement idéal si vous souhaitez le découvrir !",
+    "location": "Le Node, 12 Rue des Faussets, 33000 Bordeaux",
+    "is_online": false,
+    "communities": [
+      "bordeauxkt"
     ]
   },
   {
@@ -645,9 +645,9 @@
     ]
   },
   {
-    "title": "Data & IA sous Contrôle",
+    "title": "Data & IA sous contrôle",
     "date": "2026-07-02T18:30:00+02:00",
-    "url": "https://www.meetup.com/bordeaux-aperops-dataops-mlops/events/315188016/",
+    "url": "https://www.meetup.com/mtg-bordeaux/events/315181282/",
     "description": "🍻 **Bordeaux ApérOps × Microsoft Tech Group × Thélio — l'édition crossover !**\nPour notre dernier meetup avant la pause estivale, on sort de nos quartiers habituels : on est reçus chez **Thélio Bordeaux** pour un événement conjoint avec le **Microsoft Tech Group** et **Bordeaux ApérOps**.\nTrois talks, trois angles complémentaires sur la data et l'IA en prod — du contrat d'ingestion à la gouvernance LLM, en passant par les outils Microsoft.\n**Au programme :**\n🎤 **\"Data Contracts : En finir avec les pannes d'ingestion\"** par **Youva Gharout**\n🎤 **\"15 minutes pour comprendre Microsoft Foundry\"** par **Iuliia Mazur**\n🎤 **\"Gouvernance et anonymisation des données dans les flux LLM\"** par **Pierre Chaumont**\nDu Microsoft Fabric, du Microsoft Foundry, de la data, de l'IA — bref, de quoi alimenter les discussions entre profils dev, ops et data.\nEt comme d'hab : après les talks, on prend le temps d'échanger autour d'un verre. C'est souvent là que les meilleures conversations démarrent.\n**📺 Pas dispo sur place ?** Le live YouTube est ouvert : [https://www.youtube.com/live/dGJ2v9Wyy-0](https://www.youtube.com/live/dGJ2v9Wyy-0)\n\n***\n\n**📆 Infos pratiques** 🗓️ Jeudi 2 juillet · à partir de 18h30 📍 Thélio Bordeaux — 235 rue Judaïque, Bordeaux 🤝 Co-organisé avec Microsoft Tech Group & Thélio\nÀ très vite pour clôturer la saison ! 🍻",
     "is_online": false,
     "venue": {
@@ -2103,17 +2103,6 @@
     ]
   },
   {
-    "title": "K8S, SaaS, Leadership, Qualité de code, Happiness - Le Tremplin Bordelais 2025",
-    "date": "2025-09-30T18:30:00",
-    "url": "https://www.meetup.com/fr-FR/craftsrecords/events/310781062",
-    "description": "Les conférences Agile Tour Bordeaux et BDX I/O s'associent à CraftsRecords pour organiser une mini-conférence Tremplin le 30 septembre, dédiée aux personnes souhaitant devenir oratrice ou orateur en conférence Tech.",
-    "location": "Betclic, 117 Quai de Bacalan, 33300 Bordeaux",
-    "is_online": false,
-    "communities": [
-      "bdx-io, agile-tour-bordeaux"
-    ]
-  },
-  {
     "title": "Oser, malgré la peur : quand confiance et collectif deviennent moteurs",
     "date": "2025-09-30T18:30:00",
     "url": "https://luma.com/17u8ysfd",
@@ -2122,6 +2111,17 @@
     "is_online": false,
     "communities": [
       "women-in-tech-bordeaux"
+    ]
+  },
+  {
+    "title": "K8S, SaaS, Leadership, Qualité de code, Happiness - Le Tremplin Bordelais 2025",
+    "date": "2025-09-30T18:30:00",
+    "url": "https://www.meetup.com/fr-FR/craftsrecords/events/310781062",
+    "description": "Les conférences Agile Tour Bordeaux et BDX I/O s'associent à CraftsRecords pour organiser une mini-conférence Tremplin le 30 septembre, dédiée aux personnes souhaitant devenir oratrice ou orateur en conférence Tech.",
+    "location": "Betclic, 117 Quai de Bacalan, 33300 Bordeaux",
+    "is_online": false,
+    "communities": [
+      "bdx-io, agile-tour-bordeaux"
     ]
   },
   {
@@ -2625,23 +2625,6 @@
     ]
   },
   {
-    "title": "Meetup #8 @BDX/IO @Deezer : Falco et Karpenter",
-    "date": "2025-03-13T19:00:00+01:00",
-    "url": "https://www.meetup.com/cloud-native-computing-bordeaux/events/306534174/",
-    "description": "**Seconde Vague** 🤝 **CNCF Bordeaux**\n**Lieu**Deezer Bordeaux 20 Rue Saint-François, 33000 Bordeaux**Détails**18:30 - Accueil des participantes et participants19:00 - Début des talks20:15 - Discussions et échanges21:00 - Fermeture des locaux\n**Présentations**\n*\"Réagir à temps aux menaces dans vos clusters Kubernetes avec Falco et son écosystème\"* par **Thomas LABARUSSIAS**\nLes applications et clusters Kubernetes sont de plus en plus exposés aux menaces extérieures. Bien que l'écosystème CNCF offre des outils de protection, ceux-ci peuvent ne pas être suffisants. Se pose alors la question: Comment détecter et réagir aux comportements suspects au sein de nos systèmes ?C'est là qu'intervient Falco, un projet \"Graduated\" de la CNCF, qui sert de caméra de sécurité en temps réel pour les applications, les conteneurs, les clusters Kubernetes et autres technologies cloud natives. Reconnaissant le besoin d'une réponse rapide, l'équipe derrière Falco a récemment introduit Falco Talon: un puissant moteur no-code de réponse automatisée.Dans cette session, nous explorerons comment Falco détecte les actions suspectes et comment Talon permet aux utilisateurs de se défendre avec ses actions pré-construites - le tout sans écrire une seule ligne de code.\n*\"Comment nous avons migré nos clusters EKS de Cluster Autoscaler à Karpenter et pourquoi ?\"* par **Vivien RAMAHANDRY**\nQuand on parle de scalabilité au sein d’un cluster Kubernetes il y a celle au niveau des pods (HPA, VPA) mais également celle au niveau des nodes auquels on associe généralement le Cluster Autoscaler.Mais depuis 2021 un nouveau venu est arrivé dans la course sortie des labs AWS il s’agit de Karpenter.Ce projet open-source qui est en version stable 1.0 depuis Octobre 2024 promets de choisir pour vous les bonnes instances au bon moment mais pas que..Dans ce talk, je vais vous faire un retour d’expérience sur notre migration vers Karpenter. Pour cela, nous allons comprendre les concepts-clés de Karpenter ainsi que les bénéfices par rapport à Cluster Autoscaler. Enfin, je vous donnerai des conseils à mettre en place avant et après l’utilisation de Karpenter.",
-    "is_online": false,
-    "venue": {
-      "name": "Deezer Bdx",
-      "address": "20 rue Saint-François",
-      "city": "Bordeaux",
-      "country": "France"
-    },
-    "location": "20 rue Saint-François, Bordeaux",
-    "communities": [
-      "cloud-native-bordeaux"
-    ]
-  },
-  {
     "title": "Assemblée Générales 2025",
     "date": "2025-03-13T19:00:00+01:00",
     "url": "https://www.meetup.com/bordeauxjug/events/306640736/",
@@ -2656,6 +2639,23 @@
     "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
     "communities": [
       "bordeauxjug"
+    ]
+  },
+  {
+    "title": "Meetup #8 @BDX/IO @Deezer : Falco et Karpenter",
+    "date": "2025-03-13T19:00:00+01:00",
+    "url": "https://www.meetup.com/cloud-native-computing-bordeaux/events/306534174/",
+    "description": "**Seconde Vague** 🤝 **CNCF Bordeaux**\n**Lieu**Deezer Bordeaux 20 Rue Saint-François, 33000 Bordeaux**Détails**18:30 - Accueil des participantes et participants19:00 - Début des talks20:15 - Discussions et échanges21:00 - Fermeture des locaux\n**Présentations**\n*\"Réagir à temps aux menaces dans vos clusters Kubernetes avec Falco et son écosystème\"* par **Thomas LABARUSSIAS**\nLes applications et clusters Kubernetes sont de plus en plus exposés aux menaces extérieures. Bien que l'écosystème CNCF offre des outils de protection, ceux-ci peuvent ne pas être suffisants. Se pose alors la question: Comment détecter et réagir aux comportements suspects au sein de nos systèmes ?C'est là qu'intervient Falco, un projet \"Graduated\" de la CNCF, qui sert de caméra de sécurité en temps réel pour les applications, les conteneurs, les clusters Kubernetes et autres technologies cloud natives. Reconnaissant le besoin d'une réponse rapide, l'équipe derrière Falco a récemment introduit Falco Talon: un puissant moteur no-code de réponse automatisée.Dans cette session, nous explorerons comment Falco détecte les actions suspectes et comment Talon permet aux utilisateurs de se défendre avec ses actions pré-construites - le tout sans écrire une seule ligne de code.\n*\"Comment nous avons migré nos clusters EKS de Cluster Autoscaler à Karpenter et pourquoi ?\"* par **Vivien RAMAHANDRY**\nQuand on parle de scalabilité au sein d’un cluster Kubernetes il y a celle au niveau des pods (HPA, VPA) mais également celle au niveau des nodes auquels on associe généralement le Cluster Autoscaler.Mais depuis 2021 un nouveau venu est arrivé dans la course sortie des labs AWS il s’agit de Karpenter.Ce projet open-source qui est en version stable 1.0 depuis Octobre 2024 promets de choisir pour vous les bonnes instances au bon moment mais pas que..Dans ce talk, je vais vous faire un retour d’expérience sur notre migration vers Karpenter. Pour cela, nous allons comprendre les concepts-clés de Karpenter ainsi que les bénéfices par rapport à Cluster Autoscaler. Enfin, je vous donnerai des conseils à mettre en place avant et après l’utilisation de Karpenter.",
+    "is_online": false,
+    "venue": {
+      "name": "Deezer Bdx",
+      "address": "20 rue Saint-François",
+      "city": "Bordeaux",
+      "country": "France"
+    },
+    "location": "20 rue Saint-François, Bordeaux",
+    "communities": [
+      "cloud-native-bordeaux"
     ]
   },
   {
@@ -2734,6 +2734,23 @@
     ]
   },
   {
+    "title": "#57 PHP et Mémoire : Découvrez les Coulisses avec le Zend Memory Manager",
+    "date": "2025-02-26T19:00:00+01:00",
+    "url": "https://www.meetup.com/bordeaux-php-meetup/events/306119819/",
+    "description": "Pour cet événement on se posera des questions sur la mémoire !Pas de jeux pour renforcer notre mémoire 😛 Certes PHP a 30 ans cette année mais quand même 😛\n**Un talk pour en découvrir plus sur la gestion mémoire en PHP par [Nicolas Perussel](https://www.linkedin.com/in/nicolas-perussel-php/), CTO chez [ekino](https://www.ekino.com/).**\n\\-\\-\\-Avant la présentation des talks, rappelez-vous que le meetup se termine par un **apéro collaboratif** 🍻🍿**Merci d'apporter de quoi manger et boire tous ensemble !**Cet apéro est l'occasion idéale de rencontrer de nouvelles personnes et d'échanger autour de PHP et son écosystème.\\-\\-\\-\nLa parole au speakeur 📣\n***\\#\\#\\# Une approche du ZMM \\(Zend Memory Manager\\)****Plongez dans les coulisses de la gestion mémoire en PHP*\n*Avez-vous déjà rencontré des problèmes de mémoire avec vos applications PHP ? Savez-vous vraiment comment PHP gère la mémoire en coulisses ?**Venez découvrir les secrets du Zend Memory Manager, le composant crucial qui gère l'allocation mémoire dans le moteur PHP.**Durant cette session technique, nous explorerons :*\n* *L'architecture interne du Zend Memory Manager et son rôle dans le cycle de vie des scripts PHP** *Les stratégies d'allocation et de libération de mémoire** *L'impact des différentes structures de données sur la consommation mémoire** *Les outils de profilage et de debugging pour traquer les fuites mémoire*\n*C'est relativement dense, mais l'approche restera simple et didactique.**J'espère ne rien avoir oublié !*\nAu plaisir de vous voir nombreux !\nL'équipe AFUP Bordeaux,\nPS : Et petit rappel sur le super apéro AFUP qui se déroule le 20 mars, réservez votre soirée dés maintenant !",
+    "is_online": false,
+    "venue": {
+      "name": "EKINO - 33000",
+      "address": "1 Cr Xavier Arnozan",
+      "city": "Bordeaux",
+      "country": "France"
+    },
+    "location": "1 Cr Xavier Arnozan, Bordeaux",
+    "communities": [
+      "afup-bordeaux"
+    ]
+  },
+  {
     "title": "La gestion d'erreurs en Javascript",
     "date": "2025-02-26T19:00:00+01:00",
     "url": "https://www.meetup.com/bordeauxjs/events/306025718/",
@@ -2749,23 +2766,6 @@
     "rsvp_count": 47,
     "communities": [
       "bordeauxjs"
-    ]
-  },
-  {
-    "title": "#57 PHP et Mémoire : Découvrez les Coulisses avec le Zend Memory Manager",
-    "date": "2025-02-26T19:00:00+01:00",
-    "url": "https://www.meetup.com/bordeaux-php-meetup/events/306119819/",
-    "description": "Pour cet événement on se posera des questions sur la mémoire !Pas de jeux pour renforcer notre mémoire 😛 Certes PHP a 30 ans cette année mais quand même 😛\n**Un talk pour en découvrir plus sur la gestion mémoire en PHP par [Nicolas Perussel](https://www.linkedin.com/in/nicolas-perussel-php/), CTO chez [ekino](https://www.ekino.com/).**\n\\-\\-\\-Avant la présentation des talks, rappelez-vous que le meetup se termine par un **apéro collaboratif** 🍻🍿**Merci d'apporter de quoi manger et boire tous ensemble !**Cet apéro est l'occasion idéale de rencontrer de nouvelles personnes et d'échanger autour de PHP et son écosystème.\\-\\-\\-\nLa parole au speakeur 📣\n***\\#\\#\\# Une approche du ZMM \\(Zend Memory Manager\\)****Plongez dans les coulisses de la gestion mémoire en PHP*\n*Avez-vous déjà rencontré des problèmes de mémoire avec vos applications PHP ? Savez-vous vraiment comment PHP gère la mémoire en coulisses ?**Venez découvrir les secrets du Zend Memory Manager, le composant crucial qui gère l'allocation mémoire dans le moteur PHP.**Durant cette session technique, nous explorerons :*\n* *L'architecture interne du Zend Memory Manager et son rôle dans le cycle de vie des scripts PHP** *Les stratégies d'allocation et de libération de mémoire** *L'impact des différentes structures de données sur la consommation mémoire** *Les outils de profilage et de debugging pour traquer les fuites mémoire*\n*C'est relativement dense, mais l'approche restera simple et didactique.**J'espère ne rien avoir oublié !*\nAu plaisir de vous voir nombreux !\nL'équipe AFUP Bordeaux,\nPS : Et petit rappel sur le super apéro AFUP qui se déroule le 20 mars, réservez votre soirée dés maintenant !",
-    "is_online": false,
-    "venue": {
-      "name": "EKINO - 33000",
-      "address": "1 Cr Xavier Arnozan",
-      "city": "Bordeaux",
-      "country": "France"
-    },
-    "location": "1 Cr Xavier Arnozan, Bordeaux",
-    "communities": [
-      "afup-bordeaux"
     ]
   },
   {
@@ -4930,6 +4930,23 @@
     ]
   },
   {
+    "title": "JOOQ, joy of SQL",
+    "date": "2023-02-23T19:00:00+01:00",
+    "url": "https://www.meetup.com/bordeauxjug/events/291725364/",
+    "description": "Et si l'on reprenait le contrôle de nos interactions avec notre base de données préférée? Car en vrai, nos BDD sont des monstres de puissance qui sont souvent sous exploitées 😓.\nNous verrons, avec JOOQ comment écrire des requêtes SQL simples ou évoluées, le tout facilement et de manière type-safe !\nVenez découvrir cette superbe librairie OpenSource, compatible Java, Kotlin & Scala, qui va vous permettre de vous simplifier la vie et d'améliorer votre code... et même de découvrir de super fonctionnalités SQL que vous n'imaginiez même pas..",
+    "is_online": false,
+    "venue": {
+      "name": "ENSEIRB",
+      "address": "1 Avenue du Docteur Albert Schweitzer",
+      "city": "Talence",
+      "country": "France"
+    },
+    "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
+    "communities": [
+      "bordeauxjug"
+    ]
+  },
+  {
     "title": "Manuel de sabotage du partage de connaissances",
     "date": "2023-02-23T19:00:00+01:00",
     "url": "https://www.meetup.com/bordeauxjs/events/291437327/",
@@ -4945,23 +4962,6 @@
     "rsvp_count": 22,
     "communities": [
       "bordeauxjs"
-    ]
-  },
-  {
-    "title": "JOOQ, joy of SQL",
-    "date": "2023-02-23T19:00:00+01:00",
-    "url": "https://www.meetup.com/bordeauxjug/events/291725364/",
-    "description": "Et si l'on reprenait le contrôle de nos interactions avec notre base de données préférée? Car en vrai, nos BDD sont des monstres de puissance qui sont souvent sous exploitées 😓.\nNous verrons, avec JOOQ comment écrire des requêtes SQL simples ou évoluées, le tout facilement et de manière type-safe !\nVenez découvrir cette superbe librairie OpenSource, compatible Java, Kotlin & Scala, qui va vous permettre de vous simplifier la vie et d'améliorer votre code... et même de découvrir de super fonctionnalités SQL que vous n'imaginiez même pas..",
-    "is_online": false,
-    "venue": {
-      "name": "ENSEIRB",
-      "address": "1 Avenue du Docteur Albert Schweitzer",
-      "city": "Talence",
-      "country": "France"
-    },
-    "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
-    "communities": [
-      "bordeauxjug"
     ]
   },
   {
@@ -5131,6 +5131,23 @@
     ]
   },
   {
+    "title": "Micronaut Test Resources",
+    "date": "2022-10-18T19:00:00+02:00",
+    "url": "https://www.meetup.com/bordeauxjug/events/289013582/",
+    "description": "Tester vos microservices sans peine avec **Micronaut Test Resources** Micronaut est un framework full-stack moderne, **basé sur la JVM**, permettant de construire des microservices ou applications serverless facilement.\nDe part son emphase sur la compilation ahead-of-time, il s'intègre particulièrement bien avec **GraalVM**, poussant les limites de ce qu'on peut faire avec le langage Java.\nCependant, le développement d'applications modernes est aussi synonyme de multiples intégrations qui sont parfois difficiles à configurer. Par exemple, votre application peut avoir besoin d'une base de données, d'un serveur Kafka, d'un broker MQTT ou autre. **Micronaut Test Resources** permet de grandement simplifier le développement de telles applications: sans aucune configuration, il est capable de démarrer des conteneurs de test pendant le développement ou les tests, réduisant considérablement l'effort nécessaire pour obtenir une excellente productivité développeur.Dans cette session, nous montrerons les bases d'une application **Micronaut** et comment il s'intègre, en partculier, avec les outils de builds et **Testcontainers**.\n**Micronaut Test Resources** est aussi un framework extensible, rendant relativement simple l'ajout de vos propres ressources de test: il est par exemple possible d'exposer un conteneur Docker avec quelques lignes de configuration. En dernier recours, il est toujours possible d'implémenter vos propres ressources de test.\nEnfin, il est intéressant de savoir que **Micronaut Test Resources** est conçu de façon à ce que les ressources de test puissent être partagées entre différents projets, même s'ils utilisent des outils de build différent ! Cerise sur le gâteau, nous montrerons comment les images natives peuvent bénéficier de ce mécanisme.\nPlus d'informations sur http://www.bordeauxjug.org",
+    "is_online": false,
+    "venue": {
+      "name": "ENSEIRB",
+      "address": "1 Avenue du Docteur Albert Schweitzer",
+      "city": "Talence",
+      "country": "France"
+    },
+    "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
+    "communities": [
+      "bordeauxjug"
+    ]
+  },
+  {
     "title": "Comment favoriser l’inclusion ? (feat. Women In Tech Bordeaux)",
     "date": "2022-10-18T19:00:00+02:00",
     "url": "https://www.meetup.com/bordeauxjs/events/289042639/",
@@ -5146,23 +5163,6 @@
     "rsvp_count": 23,
     "communities": [
       "bordeauxjs"
-    ]
-  },
-  {
-    "title": "Micronaut Test Resources",
-    "date": "2022-10-18T19:00:00+02:00",
-    "url": "https://www.meetup.com/bordeauxjug/events/289013582/",
-    "description": "Tester vos microservices sans peine avec **Micronaut Test Resources** Micronaut est un framework full-stack moderne, **basé sur la JVM**, permettant de construire des microservices ou applications serverless facilement.\nDe part son emphase sur la compilation ahead-of-time, il s'intègre particulièrement bien avec **GraalVM**, poussant les limites de ce qu'on peut faire avec le langage Java.\nCependant, le développement d'applications modernes est aussi synonyme de multiples intégrations qui sont parfois difficiles à configurer. Par exemple, votre application peut avoir besoin d'une base de données, d'un serveur Kafka, d'un broker MQTT ou autre. **Micronaut Test Resources** permet de grandement simplifier le développement de telles applications: sans aucune configuration, il est capable de démarrer des conteneurs de test pendant le développement ou les tests, réduisant considérablement l'effort nécessaire pour obtenir une excellente productivité développeur.Dans cette session, nous montrerons les bases d'une application **Micronaut** et comment il s'intègre, en partculier, avec les outils de builds et **Testcontainers**.\n**Micronaut Test Resources** est aussi un framework extensible, rendant relativement simple l'ajout de vos propres ressources de test: il est par exemple possible d'exposer un conteneur Docker avec quelques lignes de configuration. En dernier recours, il est toujours possible d'implémenter vos propres ressources de test.\nEnfin, il est intéressant de savoir que **Micronaut Test Resources** est conçu de façon à ce que les ressources de test puissent être partagées entre différents projets, même s'ils utilisent des outils de build différent ! Cerise sur le gâteau, nous montrerons comment les images natives peuvent bénéficier de ce mécanisme.\nPlus d'informations sur http://www.bordeauxjug.org",
-    "is_online": false,
-    "venue": {
-      "name": "ENSEIRB",
-      "address": "1 Avenue du Docteur Albert Schweitzer",
-      "city": "Talence",
-      "country": "France"
-    },
-    "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
-    "communities": [
-      "bordeauxjug"
     ]
   },
   {
@@ -10374,6 +10374,23 @@
     ]
   },
   {
+    "title": "Retour d'XP et perspectives sur le développement de projets Open Source",
+    "date": "2017-09-21T19:00:00+02:00",
+    "url": "https://www.meetup.com/software-craftsmanship-bdx/events/240001683/",
+    "description": "Deux figures majeures de la communauté Open Source .Net/F# viennent nous parler de leur chemin dans l'eco-système Open Source, de leur retour d'expérience et des perspectives futures.\nCes talks seront en anglais, et ont une portée plus large que le monde .Net, même si c'est cet eco-système qui sera utilisé comme exemple.\nLe premier talk de la soirée sera :\nPath to happiness with Open Source, par Krzysztof Cieslak\nOpen Source Software has already changed the world, it powers our phones, computers, Internet. Even big, conservative companies, that couple of years ago stated that OSS is dangerous, nowadays are building their products in the open, and are trying to more deeply cooperate with communities using those products.  In this talk I’ll try to show why investing into Open Source is really good, pragmatic way of building a software. I’ll describe the problem from 3 different point of views – company building its projects in the open, company using OSS to build its projects and single developer that wants to participate in this global OSS movement – and I’ll try to show what advantages can OSS bring in those cases.\nBio: \nChris is software developer, consultant, founder of Lambda Factory (http://lambdafactory.io). He's author of Ionide (http://ionide.io/), Forge (http://forge.run), Fornax (https://gitlab.com/Krzysztof-Cieslak/Fornax), project owner and maintainer of VSCode-Elm(https://marketplace.visualstudio.com/items?itemName=sbrink.elm) and contributor to many OSS projects. Chris is also international speaker, that tries to convince developers around the world that OSS and FP are good, pragmatic choices for writing software. You can find him on Twitter as @k_cieslak, GitHub - @Krzysztof-Cieslak and read his blog.\nEt le second :\nSurviving OSS success, par Alfonso Garcia-Caro\nThere it is, finally, your OSS project is ready for a release. You’ve put a lot of time, effort and love in it and now you see with satisfaction the “Build Pass” green tick. You write a tweet to announce it to the world and then the worst thing that can happen happens: Success! People start using the project, Github notifications never stop, you get invited to talk about it at conferences... but like Uncle Ben used to say: “With great power comes great responsibility”. Suddenly the project becomes a big part of your life, people start using it in production and you discover you’ve to learn how do HR, PR, IT Support and may other acronyms you didn’t know about to deal everyday with competitors, contributors and users sometimes enthusiastic and sometimes demanding.\nAlfonso García-Caro, author of Fable (an F# to JS compiler), has tasted a bit this kind of success. One day before FableConf the first conference dedicated to his project (he still wonders how this happened), Alfonso will explain how he managed to elude a sanity break (so far). Obviously he won’t have time to prepare any slide, so the talk will mostly be incoherent rambling. Come to watch a show of bad English with some broken French, and certify Alfonso has zero improvisation skills!",
+    "is_online": false,
+    "venue": {
+      "name": "le node",
+      "address": "12 rue des Faussets",
+      "city": "Bordeaux",
+      "country": "France"
+    },
+    "location": "12 rue des Faussets, Bordeaux",
+    "communities": [
+      "okiwi"
+    ]
+  },
+  {
     "title": "AperoJS",
     "date": "2017-09-21T19:00:00+02:00",
     "url": "https://www.meetup.com/bordeauxjs/events/243276773/",
@@ -10389,23 +10406,6 @@
     "rsvp_count": 21,
     "communities": [
       "bordeauxjs"
-    ]
-  },
-  {
-    "title": "Retour d'XP et perspectives sur le développement de projets Open Source",
-    "date": "2017-09-21T19:00:00+02:00",
-    "url": "https://www.meetup.com/software-craftsmanship-bdx/events/240001683/",
-    "description": "Deux figures majeures de la communauté Open Source .Net/F# viennent nous parler de leur chemin dans l'eco-système Open Source, de leur retour d'expérience et des perspectives futures.\nCes talks seront en anglais, et ont une portée plus large que le monde .Net, même si c'est cet eco-système qui sera utilisé comme exemple.\nLe premier talk de la soirée sera :\nPath to happiness with Open Source, par Krzysztof Cieslak\nOpen Source Software has already changed the world, it powers our phones, computers, Internet. Even big, conservative companies, that couple of years ago stated that OSS is dangerous, nowadays are building their products in the open, and are trying to more deeply cooperate with communities using those products.  In this talk I’ll try to show why investing into Open Source is really good, pragmatic way of building a software. I’ll describe the problem from 3 different point of views – company building its projects in the open, company using OSS to build its projects and single developer that wants to participate in this global OSS movement – and I’ll try to show what advantages can OSS bring in those cases.\nBio: \nChris is software developer, consultant, founder of Lambda Factory (http://lambdafactory.io). He's author of Ionide (http://ionide.io/), Forge (http://forge.run), Fornax (https://gitlab.com/Krzysztof-Cieslak/Fornax), project owner and maintainer of VSCode-Elm(https://marketplace.visualstudio.com/items?itemName=sbrink.elm) and contributor to many OSS projects. Chris is also international speaker, that tries to convince developers around the world that OSS and FP are good, pragmatic choices for writing software. You can find him on Twitter as @k_cieslak, GitHub - @Krzysztof-Cieslak and read his blog.\nEt le second :\nSurviving OSS success, par Alfonso Garcia-Caro\nThere it is, finally, your OSS project is ready for a release. You’ve put a lot of time, effort and love in it and now you see with satisfaction the “Build Pass” green tick. You write a tweet to announce it to the world and then the worst thing that can happen happens: Success! People start using the project, Github notifications never stop, you get invited to talk about it at conferences... but like Uncle Ben used to say: “With great power comes great responsibility”. Suddenly the project becomes a big part of your life, people start using it in production and you discover you’ve to learn how do HR, PR, IT Support and may other acronyms you didn’t know about to deal everyday with competitors, contributors and users sometimes enthusiastic and sometimes demanding.\nAlfonso García-Caro, author of Fable (an F# to JS compiler), has tasted a bit this kind of success. One day before FableConf the first conference dedicated to his project (he still wonders how this happened), Alfonso will explain how he managed to elude a sanity break (so far). Obviously he won’t have time to prepare any slide, so the talk will mostly be incoherent rambling. Come to watch a show of bad English with some broken French, and certify Alfonso has zero improvisation skills!",
-    "is_online": false,
-    "venue": {
-      "name": "le node",
-      "address": "12 rue des Faussets",
-      "city": "Bordeaux",
-      "country": "France"
-    },
-    "location": "12 rue des Faussets, Bordeaux",
-    "communities": [
-      "okiwi"
     ]
   },
   {
@@ -11146,23 +11146,6 @@
     ]
   },
   {
-    "title": "Meetup hors-série : CQRS, FP, ES et DDD (Okiwi)",
-    "date": "2017-05-23T18:45:00+02:00",
-    "url": "https://www.meetup.com/bordeaux-php-meetup/events/239873606/",
-    "description": "Hello à tous, \nje voulais ici faire la promotion d'un meetup organisé par Okiwi, qui va traiter de \nCQRS, Fonctionnel, Event Sourcing & Domain Driven Design, présenté par Arnaud Lemaire : \nhttps://www.meetup.com/fr-FR/software-craftsmanship-bdx/events/239156476/\nLe descriptif complet est dans le lien - il s'agit d'une présentation qui permettra de prendre un peu de hauteur sur des concepts qui sortent des spécificités des langages, et que je vous promet être très intéressante !\nPour faciliter la gestion de l'événement, inscrivez-vous de préférence via le lien ci-dessus :) \nTrès bonne journée à tous,",
-    "is_online": false,
-    "venue": {
-      "name": "le node",
-      "address": "12 rue des Faussets",
-      "city": "Bordeaux",
-      "country": "France"
-    },
-    "location": "12 rue des Faussets, Bordeaux",
-    "communities": [
-      "afup-bordeaux"
-    ]
-  },
-  {
     "title": "CQRS, Fonctionnel, Event Sourcing & Domain Driven Design",
     "date": "2017-05-23T18:45:00+02:00",
     "url": "https://www.meetup.com/software-craftsmanship-bdx/events/239156476/",
@@ -11177,6 +11160,23 @@
     "location": "12 rue des Faussets, Bordeaux",
     "communities": [
       "okiwi"
+    ]
+  },
+  {
+    "title": "Meetup hors-série : CQRS, FP, ES et DDD (Okiwi)",
+    "date": "2017-05-23T18:45:00+02:00",
+    "url": "https://www.meetup.com/bordeaux-php-meetup/events/239873606/",
+    "description": "Hello à tous, \nje voulais ici faire la promotion d'un meetup organisé par Okiwi, qui va traiter de \nCQRS, Fonctionnel, Event Sourcing & Domain Driven Design, présenté par Arnaud Lemaire : \nhttps://www.meetup.com/fr-FR/software-craftsmanship-bdx/events/239156476/\nLe descriptif complet est dans le lien - il s'agit d'une présentation qui permettra de prendre un peu de hauteur sur des concepts qui sortent des spécificités des langages, et que je vous promet être très intéressante !\nPour faciliter la gestion de l'événement, inscrivez-vous de préférence via le lien ci-dessus :) \nTrès bonne journée à tous,",
+    "is_online": false,
+    "venue": {
+      "name": "le node",
+      "address": "12 rue des Faussets",
+      "city": "Bordeaux",
+      "country": "France"
+    },
+    "location": "12 rue des Faussets, Bordeaux",
+    "communities": [
+      "afup-bordeaux"
     ]
   },
   {
@@ -12664,6 +12664,23 @@
     ]
   },
   {
+    "title": "De Zéro à Héros avec Spring Boot",
+    "date": "2016-03-31T19:00:00+02:00",
+    "url": "https://www.meetup.com/bordeauxjug/events/229566440/",
+    "description": "Jeudi 31 mars 2016 à 19h00 dans l'amphi A de l'ENSEIRB MATMECA, Stéphane NICOLL<a href=\"http://www.bordeauxjug.org/speakers#mathieuancelin\"></a>, viendra nous présenter Spring Boot.\nSpring Boot, the new convention-over-configuration centric framework from the Spring team at Pivotal, marries Spring's flexibility with conventional, common sense defaults to make application development move swiftly and enjoyable.\nIt's ideally suited for building microservices and distributed systems and makes streamlining devops practices simple.\nJoin Spring Boot committer Stéphane Nicoll for a look at what Spring Boot is, why it's turning heads, why you should consider it for your next application (REST, web, batch, big-data, integration, whatever!) and how to get started.!",
+    "is_online": false,
+    "venue": {
+      "name": "ENSEIRB",
+      "address": "1 Avenue du Docteur Albert Schweitzer",
+      "city": "Talence",
+      "country": "France"
+    },
+    "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
+    "communities": [
+      "bordeauxjug"
+    ]
+  },
+  {
     "title": "Migrer une application React de MObservable vers Redux",
     "date": "2016-03-31T19:00:00+02:00",
     "url": "https://www.meetup.com/bordeauxjs/events/229812115/",
@@ -12680,23 +12697,6 @@
     "rsvp_count": 14,
     "communities": [
       "bordeauxjs"
-    ]
-  },
-  {
-    "title": "De Zéro à Héros avec Spring Boot",
-    "date": "2016-03-31T19:00:00+02:00",
-    "url": "https://www.meetup.com/bordeauxjug/events/229566440/",
-    "description": "Jeudi 31 mars 2016 à 19h00 dans l'amphi A de l'ENSEIRB MATMECA, Stéphane NICOLL<a href=\"http://www.bordeauxjug.org/speakers#mathieuancelin\"></a>, viendra nous présenter Spring Boot.\nSpring Boot, the new convention-over-configuration centric framework from the Spring team at Pivotal, marries Spring's flexibility with conventional, common sense defaults to make application development move swiftly and enjoyable.\nIt's ideally suited for building microservices and distributed systems and makes streamlining devops practices simple.\nJoin Spring Boot committer Stéphane Nicoll for a look at what Spring Boot is, why it's turning heads, why you should consider it for your next application (REST, web, batch, big-data, integration, whatever!) and how to get started.!",
-    "is_online": false,
-    "venue": {
-      "name": "ENSEIRB",
-      "address": "1 Avenue du Docteur Albert Schweitzer",
-      "city": "Talence",
-      "country": "France"
-    },
-    "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
-    "communities": [
-      "bordeauxjug"
     ]
   },
   {
