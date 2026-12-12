@@ -129,17 +129,6 @@
     ]
   },
   {
-    "title": "Dev With AI Meetup #20 @ Mirakl [Bordeaux]",
-    "date": "2026-12-01T19:00:00",
-    "url": "https://luma.com/dm24",
-    "description": "",
-    "location": "Mirakl Bordeaux, Cité Mondiale, 23 Parvis des Chartrons, 33000 Bordeaux",
-    "is_online": false,
-    "communities": [
-      "dev-with-ai"
-    ]
-  },
-  {
     "title": "DN#26 est ouvert aux inscriptions !",
     "date": "2026-12-01T19:00:00",
     "url": "https://www.eventbrite.fr/e/afterwork-a-bordeaux-entre-professionnels-du-numerique-dn26-tickets-2004242903477?aff=oddtdtcreator",
@@ -148,6 +137,17 @@
     "is_online": false,
     "communities": [
       "digitalnights"
+    ]
+  },
+  {
+    "title": "Dev With AI Meetup #20 @ Mirakl [Bordeaux]",
+    "date": "2026-12-01T19:00:00",
+    "url": "https://luma.com/dm24",
+    "description": "",
+    "location": "Mirakl Bordeaux, Cité Mondiale, 23 Parvis des Chartrons, 33000 Bordeaux",
+    "is_online": false,
+    "communities": [
+      "dev-with-ai"
     ]
   },
   {
@@ -162,17 +162,6 @@
     ]
   },
   {
-    "title": "Et si on arrêtait de se mettre des barrières ?",
-    "date": "2026-11-24T18:30:00",
-    "url": "https://luma.com/l1dpia2c",
-    "description": "​1️⃣ INFOS PRATIQUES\n\n​📍AUBAY Bordeaux, 38 rue des Maraîchers 33800 Bordeaux\n🕡18h30 : Accueil des participant-e-s\n🎙 19h : Début des talks\n🗣️ 20h30 : Networking et échange\n👋 21h30 : Fin de soirée\nL’événement est gratuit, mais les places sont limitées : inscris-toi ici pour réserver la tienne !\n\n​2️⃣ AU PROGRAMME\n\n​« Postuler sans tout cocher » par Jessica Encinas\n« Vous ne voulez pas vraiment de feedback », par Vanessa Stchogoleff\n\n\nPlus d'informations sur l'évènement Luma !\n\n### S'agit-il d'un événement en ligne ?\n\nNo",
-    "location": "Aubay, 38 Rue des Maraîchers, 33800 Bordeaux",
-    "is_online": false,
-    "communities": [
-      "women-in-tech-bordeaux"
-    ]
-  },
-  {
     "title": "DataForGood Bordeaux - Hackathon : révéler les conflits d'intérêt dans la santé grâce aux données",
     "date": "2026-11-24T18:30:00",
     "url": "https://www.eventbrite.fr/e/hackathon-reveler-les-conflits-dinteret-dans-la-sante-grace-aux-donnees-tickets-2003211167527",
@@ -181,6 +170,17 @@
     "is_online": false,
     "communities": [
       "data-for-good"
+    ]
+  },
+  {
+    "title": "Et si on arrêtait de se mettre des barrières ?",
+    "date": "2026-11-24T18:30:00",
+    "url": "https://luma.com/l1dpia2c",
+    "description": "​1️⃣ INFOS PRATIQUES\n\n​📍AUBAY Bordeaux, 38 rue des Maraîchers 33800 Bordeaux\n🕡18h30 : Accueil des participant-e-s\n🎙 19h : Début des talks\n🗣️ 20h30 : Networking et échange\n👋 21h30 : Fin de soirée\nL’événement est gratuit, mais les places sont limitées : inscris-toi ici pour réserver la tienne !\n\n​2️⃣ AU PROGRAMME\n\n​« Postuler sans tout cocher » par Jessica Encinas\n« Vous ne voulez pas vraiment de feedback », par Vanessa Stchogoleff\n\n\nPlus d'informations sur l'évènement Luma !\n\n### S'agit-il d'un événement en ligne ?\n\nNo",
+    "location": "Aubay, 38 Rue des Maraîchers, 33800 Bordeaux",
+    "is_online": false,
+    "communities": [
+      "women-in-tech-bordeaux"
     ]
   },
   {
@@ -450,17 +450,6 @@
     ]
   },
   {
-    "title": "Dev With AI Meetup #19 @ OnePoint [Bordeaux]",
-    "date": "2026-09-22T19:00:00",
-    "url": "https://luma.com/dm19",
-    "description": "[⚠️ Inscription uniquement pour les participants en présentiel. Pour suivre le live stream, voir le lien plus bas 😉]\n\nAu programme de cette édition 👍\nNicolas Guérinet & Christophe Farges - Un projet, une IA : comment avons-nous fait équipe ?\n\nDe février à juin, plus de 600 commits, dont environ 80 % co-signés par une IA. Peut-on vraiment faire équipe avec elle ? Notre réponse est oui, mais ce qui l'a rendue utile n'est pas le modle, c'est le cadre qu'on a construit autour. Un cadre qu'on ne savait pas crire le premier jour.\n\n--\n\nSezen Leblay - Le cycle de développement à l’ère de lIA\n\nl’ère de l’IA, ce n’est pas seulement notre façon de coder qui évolue, mais aussi notre manière d’aborder les problèmes et de documenter notre travail. La communication est devenue plus essentielle que jamais, notamment pour inspirer confiance dans la qualité de ce que nous construisons. Dans cette présentation, nous verrons comment une quipe Datadog structure et partage son cycle de développement afin de mieux choisir o concentrer ses efforts.\n\n--\n\nJérémy Guilpin & Hugo Monfouga - STH : ras-le-bol de copier-coller vos skills dans votre entreprise ?\n\nVos équipes utilisent Claude Code, Copilot, Cursor ou Codex ? Vous avez sûrement vécu ça : un dev crée un skill utile, il le partage, et deux semaines plus tard 4 versions différentes circulent en Slack sans savoir laquelle fait foi. STH (Skills Transfer Hub) résout ce problème. Un outil qui distribue vos skills entre vos IDE, vos agents de chats afin de mieux partager vos skills au sein de vos équipes. On vous partage le pourquoi, le comment, et la roadmap.\n\nPas possible de venir en présentiel ? Le meetup sera également diffus en live streaming : https://www.youtube.com/watch?v=OUUo5xFKFFY activez la cloche pour ne pas le manquer ! 😉",
-    "location": "Onepoint Bordeaux - Transformation Digital, Cit Numérique, 2 Rue Marc Sangnier, 33130 Bègles, France",
-    "is_online": false,
-    "communities": [
-      "dev-with-ai"
-    ]
-  },
-  {
     "title": "15 ans de Kotlin 🎂",
     "date": "2026-09-22T19:00:00",
     "url": "https://www.eventbrite.fr/e/15-ans-de-kotlin-tickets-1994958612914",
@@ -469,6 +458,17 @@
     "is_online": false,
     "communities": [
       "bordeauxkt"
+    ]
+  },
+  {
+    "title": "Dev With AI Meetup #19 @ OnePoint [Bordeaux]",
+    "date": "2026-09-22T19:00:00",
+    "url": "https://luma.com/dm19",
+    "description": "[⚠️ Inscription uniquement pour les participants en présentiel. Pour suivre le live stream, voir le lien plus bas 😉]\n\nAu programme de cette édition 👍\nNicolas Guérinet & Christophe Farges - Un projet, une IA : comment avons-nous fait équipe ?\n\nDe février à juin, plus de 600 commits, dont environ 80 % co-signés par une IA. Peut-on vraiment faire équipe avec elle ? Notre réponse est oui, mais ce qui l'a rendue utile n'est pas le modle, c'est le cadre qu'on a construit autour. Un cadre qu'on ne savait pas crire le premier jour.\n\n--\n\nSezen Leblay - Le cycle de développement à l’ère de lIA\n\nl’ère de l’IA, ce n’est pas seulement notre façon de coder qui évolue, mais aussi notre manière d’aborder les problèmes et de documenter notre travail. La communication est devenue plus essentielle que jamais, notamment pour inspirer confiance dans la qualité de ce que nous construisons. Dans cette présentation, nous verrons comment une quipe Datadog structure et partage son cycle de développement afin de mieux choisir o concentrer ses efforts.\n\n--\n\nJérémy Guilpin & Hugo Monfouga - STH : ras-le-bol de copier-coller vos skills dans votre entreprise ?\n\nVos équipes utilisent Claude Code, Copilot, Cursor ou Codex ? Vous avez sûrement vécu ça : un dev crée un skill utile, il le partage, et deux semaines plus tard 4 versions différentes circulent en Slack sans savoir laquelle fait foi. STH (Skills Transfer Hub) résout ce problème. Un outil qui distribue vos skills entre vos IDE, vos agents de chats afin de mieux partager vos skills au sein de vos équipes. On vous partage le pourquoi, le comment, et la roadmap.\n\nPas possible de venir en présentiel ? Le meetup sera également diffus en live streaming : https://www.youtube.com/watch?v=OUUo5xFKFFY activez la cloche pour ne pas le manquer ! 😉",
+    "location": "Onepoint Bordeaux - Transformation Digital, Cit Numérique, 2 Rue Marc Sangnier, 33130 Bègles, France",
+    "is_online": false,
+    "communities": [
+      "dev-with-ai"
     ]
   },
   {
@@ -645,9 +645,9 @@
     ]
   },
   {
-    "title": "Data & IA sous contrôle",
+    "title": "Data & IA sous Contrôle",
     "date": "2026-07-02T18:30:00+02:00",
-    "url": "https://www.meetup.com/mtg-bordeaux/events/315181282/",
+    "url": "https://www.meetup.com/bordeaux-aperops-dataops-mlops/events/315188016/",
     "description": "🍻 **Bordeaux ApérOps × Microsoft Tech Group × Thélio — l'édition crossover !**\nPour notre dernier meetup avant la pause estivale, on sort de nos quartiers habituels : on est reçus chez **Thélio Bordeaux** pour un événement conjoint avec le **Microsoft Tech Group** et **Bordeaux ApérOps**.\nTrois talks, trois angles complémentaires sur la data et l'IA en prod — du contrat d'ingestion à la gouvernance LLM, en passant par les outils Microsoft.\n**Au programme :**\n🎤 **\"Data Contracts : En finir avec les pannes d'ingestion\"** par **Youva Gharout**\n🎤 **\"15 minutes pour comprendre Microsoft Foundry\"** par **Iuliia Mazur**\n🎤 **\"Gouvernance et anonymisation des données dans les flux LLM\"** par **Pierre Chaumont**\nDu Microsoft Fabric, du Microsoft Foundry, de la data, de l'IA — bref, de quoi alimenter les discussions entre profils dev, ops et data.\nEt comme d'hab : après les talks, on prend le temps d'échanger autour d'un verre. C'est souvent là que les meilleures conversations démarrent.\n**📺 Pas dispo sur place ?** Le live YouTube est ouvert : [https://www.youtube.com/live/dGJ2v9Wyy-0](https://www.youtube.com/live/dGJ2v9Wyy-0)\n\n***\n\n**📆 Infos pratiques** 🗓️ Jeudi 2 juillet · à partir de 18h30 📍 Thélio Bordeaux — 235 rue Judaïque, Bordeaux 🤝 Co-organisé avec Microsoft Tech Group & Thélio\nÀ très vite pour clôturer la saison ! 🍻",
     "is_online": false,
     "venue": {
@@ -2103,17 +2103,6 @@
     ]
   },
   {
-    "title": "Oser, malgré la peur : quand confiance et collectif deviennent moteurs",
-    "date": "2025-09-30T18:30:00",
-    "url": "https://luma.com/17u8ysfd",
-    "description": "**​1️⃣ INFO PRATIQUES**\n\n​📍 Ippon Technologies Bordeaux – 44 Allée de Tourny, 33000 Bordeaux\n🕡 18h30 : accueil\n🎙 19h : talks\n🍸 20h30 : échanges + cocktail (végé friendly)\n👋 21h30 : fin de soirée\n\n​L’événement est gratuit mais les places sont limitées : inscris-toi ici pour réserver la tienne !\n\n​\n\n**​2️⃣ PRÉSENTATIONS**\n\n​🎤 « Osez sortir de votre zone de confort, grâce à la confiance et au collectif » par Bérengère ALART\n\n​Et si cette rentrée était l’occasion d’oser le pas de côté ? Décider d'un changement structurant, changer de rôle, élargir son champ d’action, quitter l’expertise pour un leadership plus global.\nSortir de sa zone de confort peut faire peur. Pourtant, c’est souvent en osant ces transitions qu’on découvre de nouvelles forces, en cultivant la confiance – en soi, en les autres, et dans le collectif.\nDans ce talk, je partagerai le témoignage de mon parcours dans la tech et le monde associatif et surtout ce que j’ai appris en chemin : la confiance et le collectif comme fil rouge.\n\n​——\n\n​🎤 « J’ai peur de ne plus avoir peur » par Clara MAMET\n\n​On a tou(te)s peur de quelque chose : parler en public, prendre une décision difficile ou parfois simplement dire non. On nous parle de la surmonter, la dépasser, comme si cette peur était un obstacle et qu’une fois ce dernier franchi, elle disparaîtrait.\nÇa n’est pas si facile, car non, on ne supprime pas la peur, on apprend à danser avec. Et parfois, il faut l’admettre, elle a un meilleur rythme que nous.\nEt si cette peur, ce cœur qui bat un peu trop vite, ce cerveau qui chauffe, était en fait le signe que nous sommes exactement là où nous devons être : sur le point d’oser quelque chose qui compte ?\nQu’elles viennent du syndrome de l’imposteur, du regard des autres ou de la crainte d’échouer, je souhaite vous partager l’idée selon laquelle vos peurs ne sont pas un frein au quotidien mais un véritable moteur. Action !\n\n​\n\n**​3️⃣ A PROPOS DES INTERVENANTES**\n\n​👤 Bérengère ALART :\n\n​Après un parcours dans des entreprises tech d’envergure comme Google et Uber, Bérengère rejoint HelloAsso en 2020 en tant que Chief Product Officer, avant de prendre la direction des équipes Techniques en tant que CPTO, puis la Direction Générale récemment.\nConvaincue qu’innovation, performance et utilité sociale peuvent se conjuguer, Bérengère défend un modèle d’entreprise fondé sur la responsabilité collective, la confiance et l’engagement. Elle œuvre aujourd’hui à faire de HelloAsso un acteur clé de l’économie associative, en garantissant sa performance économique et en préservant une culture de travail profondément ancrée dans les valeurs de l’engagement.\nEn tant que plateforme digitale et solidaire au service des associations françaises, HelloAsso accompagne plus de 400 000 associations et 15 Millions de citoyens engagés partout en France, avec un modèle unique basé sur la contribution volontaire, et ambitionne de rendre l’engagement simple et accessible à toutes et tous, sans barrières techniques ni économiques.\n\n​——\n\n​👤 Clara MAMET :\n\n​Clara a 29 ans et travaille dans le secteur de l’événementiel. Passionnée par la sociologie, elle aime particulièrement explorer les peurs et comprendre comment elles façonnent les choix des individus.\nIl y a un an, elle a fait ses premiers pas dans la tech, un univers où elle a découvert à quel point le partage de connaissances et la transmission sont essentiels. Cette culture du collectif lui parle profondément, car elle pense qu’il est l’un des piliers pour s’épanouir pleinement.\nAujourd’hui, elle a la chance de pouvoir elle aussi partager ses recherches et réflexions à travers des conférences, toujours sur des sujets de relations intra et inter-personnelles.",
-    "location": "Ippon Technologies Bordeaux, 44 Allée de Tourny, 33000 Bordeaux, France",
-    "is_online": false,
-    "communities": [
-      "women-in-tech-bordeaux"
-    ]
-  },
-  {
     "title": "K8S, SaaS, Leadership, Qualité de code, Happiness - Le Tremplin Bordelais 2025",
     "date": "2025-09-30T18:30:00",
     "url": "https://www.meetup.com/fr-FR/craftsrecords/events/310781062",
@@ -2122,6 +2111,17 @@
     "is_online": false,
     "communities": [
       "bdx-io, agile-tour-bordeaux"
+    ]
+  },
+  {
+    "title": "Oser, malgré la peur : quand confiance et collectif deviennent moteurs",
+    "date": "2025-09-30T18:30:00",
+    "url": "https://luma.com/17u8ysfd",
+    "description": "**​1️⃣ INFO PRATIQUES**\n\n​📍 Ippon Technologies Bordeaux – 44 Allée de Tourny, 33000 Bordeaux\n🕡 18h30 : accueil\n🎙 19h : talks\n🍸 20h30 : échanges + cocktail (végé friendly)\n👋 21h30 : fin de soirée\n\n​L’événement est gratuit mais les places sont limitées : inscris-toi ici pour réserver la tienne !\n\n​\n\n**​2️⃣ PRÉSENTATIONS**\n\n​🎤 « Osez sortir de votre zone de confort, grâce à la confiance et au collectif » par Bérengère ALART\n\n​Et si cette rentrée était l’occasion d’oser le pas de côté ? Décider d'un changement structurant, changer de rôle, élargir son champ d’action, quitter l’expertise pour un leadership plus global.\nSortir de sa zone de confort peut faire peur. Pourtant, c’est souvent en osant ces transitions qu’on découvre de nouvelles forces, en cultivant la confiance – en soi, en les autres, et dans le collectif.\nDans ce talk, je partagerai le témoignage de mon parcours dans la tech et le monde associatif et surtout ce que j’ai appris en chemin : la confiance et le collectif comme fil rouge.\n\n​——\n\n​🎤 « J’ai peur de ne plus avoir peur » par Clara MAMET\n\n​On a tou(te)s peur de quelque chose : parler en public, prendre une décision difficile ou parfois simplement dire non. On nous parle de la surmonter, la dépasser, comme si cette peur était un obstacle et qu’une fois ce dernier franchi, elle disparaîtrait.\nÇa n’est pas si facile, car non, on ne supprime pas la peur, on apprend à danser avec. Et parfois, il faut l’admettre, elle a un meilleur rythme que nous.\nEt si cette peur, ce cœur qui bat un peu trop vite, ce cerveau qui chauffe, était en fait le signe que nous sommes exactement là où nous devons être : sur le point d’oser quelque chose qui compte ?\nQu’elles viennent du syndrome de l’imposteur, du regard des autres ou de la crainte d’échouer, je souhaite vous partager l’idée selon laquelle vos peurs ne sont pas un frein au quotidien mais un véritable moteur. Action !\n\n​\n\n**​3️⃣ A PROPOS DES INTERVENANTES**\n\n​👤 Bérengère ALART :\n\n​Après un parcours dans des entreprises tech d’envergure comme Google et Uber, Bérengère rejoint HelloAsso en 2020 en tant que Chief Product Officer, avant de prendre la direction des équipes Techniques en tant que CPTO, puis la Direction Générale récemment.\nConvaincue qu’innovation, performance et utilité sociale peuvent se conjuguer, Bérengère défend un modèle d’entreprise fondé sur la responsabilité collective, la confiance et l’engagement. Elle œuvre aujourd’hui à faire de HelloAsso un acteur clé de l’économie associative, en garantissant sa performance économique et en préservant une culture de travail profondément ancrée dans les valeurs de l’engagement.\nEn tant que plateforme digitale et solidaire au service des associations françaises, HelloAsso accompagne plus de 400 000 associations et 15 Millions de citoyens engagés partout en France, avec un modèle unique basé sur la contribution volontaire, et ambitionne de rendre l’engagement simple et accessible à toutes et tous, sans barrières techniques ni économiques.\n\n​——\n\n​👤 Clara MAMET :\n\n​Clara a 29 ans et travaille dans le secteur de l’événementiel. Passionnée par la sociologie, elle aime particulièrement explorer les peurs et comprendre comment elles façonnent les choix des individus.\nIl y a un an, elle a fait ses premiers pas dans la tech, un univers où elle a découvert à quel point le partage de connaissances et la transmission sont essentiels. Cette culture du collectif lui parle profondément, car elle pense qu’il est l’un des piliers pour s’épanouir pleinement.\nAujourd’hui, elle a la chance de pouvoir elle aussi partager ses recherches et réflexions à travers des conférences, toujours sur des sujets de relations intra et inter-personnelles.",
+    "location": "Ippon Technologies Bordeaux, 44 Allée de Tourny, 33000 Bordeaux, France",
+    "is_online": false,
+    "communities": [
+      "women-in-tech-bordeaux"
     ]
   },
   {
@@ -2625,23 +2625,6 @@
     ]
   },
   {
-    "title": "Assemblée Générales 2025",
-    "date": "2025-03-13T19:00:00+01:00",
-    "url": "https://www.meetup.com/bordeauxjug/events/306640736/",
-    "description": "Les soirées du BordeauxJUG sont organisées par des bénévoles. **L'association a besoin de volontaire comme vous pour poursuivre ces activités**\nCe sera l'occasion pour l'équipe de faire une rétrospective sur l'année passée ainsi que d'élire un nouveau bureau.Nous rappelons que **l'AG est ouverte à tous**. Par contre, seules les personnes ayant fait un don ou ayant souscrit au BordeauxJUG cette année pourront prendre part aux votes, et notamment à l'élection du futur bureau.\n**N'hésitez donc pas à verser votre obole**\nVérifier que vous êtes à jour au niveau des cotisations sur la page [Membres](http://bordeauxjug.org/members) avant l'AG pour pouvoir voter !Le lieu exacte de l'assemblée est le 1er étage à coté des salles de TD\nPlus d'informations sur http://bordeauxjug.org/meetings/20250313-assemble_generale_2025",
-    "is_online": false,
-    "venue": {
-      "name": "ENSEIRB",
-      "address": "1 Avenue du Docteur Albert Schweitzer",
-      "city": "Talence",
-      "country": "France"
-    },
-    "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
-    "communities": [
-      "bordeauxjug"
-    ]
-  },
-  {
     "title": "Meetup #8 @BDX/IO @Deezer : Falco et Karpenter",
     "date": "2025-03-13T19:00:00+01:00",
     "url": "https://www.meetup.com/cloud-native-computing-bordeaux/events/306534174/",
@@ -2656,6 +2639,23 @@
     "location": "20 rue Saint-François, Bordeaux",
     "communities": [
       "cloud-native-bordeaux"
+    ]
+  },
+  {
+    "title": "Assemblée Générales 2025",
+    "date": "2025-03-13T19:00:00+01:00",
+    "url": "https://www.meetup.com/bordeauxjug/events/306640736/",
+    "description": "Les soirées du BordeauxJUG sont organisées par des bénévoles. **L'association a besoin de volontaire comme vous pour poursuivre ces activités**\nCe sera l'occasion pour l'équipe de faire une rétrospective sur l'année passée ainsi que d'élire un nouveau bureau.Nous rappelons que **l'AG est ouverte à tous**. Par contre, seules les personnes ayant fait un don ou ayant souscrit au BordeauxJUG cette année pourront prendre part aux votes, et notamment à l'élection du futur bureau.\n**N'hésitez donc pas à verser votre obole**\nVérifier que vous êtes à jour au niveau des cotisations sur la page [Membres](http://bordeauxjug.org/members) avant l'AG pour pouvoir voter !Le lieu exacte de l'assemblée est le 1er étage à coté des salles de TD\nPlus d'informations sur http://bordeauxjug.org/meetings/20250313-assemble_generale_2025",
+    "is_online": false,
+    "venue": {
+      "name": "ENSEIRB",
+      "address": "1 Avenue du Docteur Albert Schweitzer",
+      "city": "Talence",
+      "country": "France"
+    },
+    "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
+    "communities": [
+      "bordeauxjug"
     ]
   },
   {
@@ -2734,23 +2734,6 @@
     ]
   },
   {
-    "title": "#57 PHP et Mémoire : Découvrez les Coulisses avec le Zend Memory Manager",
-    "date": "2025-02-26T19:00:00+01:00",
-    "url": "https://www.meetup.com/bordeaux-php-meetup/events/306119819/",
-    "description": "Pour cet événement on se posera des questions sur la mémoire !Pas de jeux pour renforcer notre mémoire 😛 Certes PHP a 30 ans cette année mais quand même 😛\n**Un talk pour en découvrir plus sur la gestion mémoire en PHP par [Nicolas Perussel](https://www.linkedin.com/in/nicolas-perussel-php/), CTO chez [ekino](https://www.ekino.com/).**\n\\-\\-\\-Avant la présentation des talks, rappelez-vous que le meetup se termine par un **apéro collaboratif** 🍻🍿**Merci d'apporter de quoi manger et boire tous ensemble !**Cet apéro est l'occasion idéale de rencontrer de nouvelles personnes et d'échanger autour de PHP et son écosystème.\\-\\-\\-\nLa parole au speakeur 📣\n***\\#\\#\\# Une approche du ZMM \\(Zend Memory Manager\\)****Plongez dans les coulisses de la gestion mémoire en PHP*\n*Avez-vous déjà rencontré des problèmes de mémoire avec vos applications PHP ? Savez-vous vraiment comment PHP gère la mémoire en coulisses ?**Venez découvrir les secrets du Zend Memory Manager, le composant crucial qui gère l'allocation mémoire dans le moteur PHP.**Durant cette session technique, nous explorerons :*\n* *L'architecture interne du Zend Memory Manager et son rôle dans le cycle de vie des scripts PHP** *Les stratégies d'allocation et de libération de mémoire** *L'impact des différentes structures de données sur la consommation mémoire** *Les outils de profilage et de debugging pour traquer les fuites mémoire*\n*C'est relativement dense, mais l'approche restera simple et didactique.**J'espère ne rien avoir oublié !*\nAu plaisir de vous voir nombreux !\nL'équipe AFUP Bordeaux,\nPS : Et petit rappel sur le super apéro AFUP qui se déroule le 20 mars, réservez votre soirée dés maintenant !",
-    "is_online": false,
-    "venue": {
-      "name": "EKINO - 33000",
-      "address": "1 Cr Xavier Arnozan",
-      "city": "Bordeaux",
-      "country": "France"
-    },
-    "location": "1 Cr Xavier Arnozan, Bordeaux",
-    "communities": [
-      "afup-bordeaux"
-    ]
-  },
-  {
     "title": "La gestion d'erreurs en Javascript",
     "date": "2025-02-26T19:00:00+01:00",
     "url": "https://www.meetup.com/bordeauxjs/events/306025718/",
@@ -2766,6 +2749,23 @@
     "rsvp_count": 47,
     "communities": [
       "bordeauxjs"
+    ]
+  },
+  {
+    "title": "#57 PHP et Mémoire : Découvrez les Coulisses avec le Zend Memory Manager",
+    "date": "2025-02-26T19:00:00+01:00",
+    "url": "https://www.meetup.com/bordeaux-php-meetup/events/306119819/",
+    "description": "Pour cet événement on se posera des questions sur la mémoire !Pas de jeux pour renforcer notre mémoire 😛 Certes PHP a 30 ans cette année mais quand même 😛\n**Un talk pour en découvrir plus sur la gestion mémoire en PHP par [Nicolas Perussel](https://www.linkedin.com/in/nicolas-perussel-php/), CTO chez [ekino](https://www.ekino.com/).**\n\\-\\-\\-Avant la présentation des talks, rappelez-vous que le meetup se termine par un **apéro collaboratif** 🍻🍿**Merci d'apporter de quoi manger et boire tous ensemble !**Cet apéro est l'occasion idéale de rencontrer de nouvelles personnes et d'échanger autour de PHP et son écosystème.\\-\\-\\-\nLa parole au speakeur 📣\n***\\#\\#\\# Une approche du ZMM \\(Zend Memory Manager\\)****Plongez dans les coulisses de la gestion mémoire en PHP*\n*Avez-vous déjà rencontré des problèmes de mémoire avec vos applications PHP ? Savez-vous vraiment comment PHP gère la mémoire en coulisses ?**Venez découvrir les secrets du Zend Memory Manager, le composant crucial qui gère l'allocation mémoire dans le moteur PHP.**Durant cette session technique, nous explorerons :*\n* *L'architecture interne du Zend Memory Manager et son rôle dans le cycle de vie des scripts PHP** *Les stratégies d'allocation et de libération de mémoire** *L'impact des différentes structures de données sur la consommation mémoire** *Les outils de profilage et de debugging pour traquer les fuites mémoire*\n*C'est relativement dense, mais l'approche restera simple et didactique.**J'espère ne rien avoir oublié !*\nAu plaisir de vous voir nombreux !\nL'équipe AFUP Bordeaux,\nPS : Et petit rappel sur le super apéro AFUP qui se déroule le 20 mars, réservez votre soirée dés maintenant !",
+    "is_online": false,
+    "venue": {
+      "name": "EKINO - 33000",
+      "address": "1 Cr Xavier Arnozan",
+      "city": "Bordeaux",
+      "country": "France"
+    },
+    "location": "1 Cr Xavier Arnozan, Bordeaux",
+    "communities": [
+      "afup-bordeaux"
     ]
   },
   {
@@ -4930,23 +4930,6 @@
     ]
   },
   {
-    "title": "JOOQ, joy of SQL",
-    "date": "2023-02-23T19:00:00+01:00",
-    "url": "https://www.meetup.com/bordeauxjug/events/291725364/",
-    "description": "Et si l'on reprenait le contrôle de nos interactions avec notre base de données préférée? Car en vrai, nos BDD sont des monstres de puissance qui sont souvent sous exploitées 😓.\nNous verrons, avec JOOQ comment écrire des requêtes SQL simples ou évoluées, le tout facilement et de manière type-safe !\nVenez découvrir cette superbe librairie OpenSource, compatible Java, Kotlin & Scala, qui va vous permettre de vous simplifier la vie et d'améliorer votre code... et même de découvrir de super fonctionnalités SQL que vous n'imaginiez même pas..",
-    "is_online": false,
-    "venue": {
-      "name": "ENSEIRB",
-      "address": "1 Avenue du Docteur Albert Schweitzer",
-      "city": "Talence",
-      "country": "France"
-    },
-    "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
-    "communities": [
-      "bordeauxjug"
-    ]
-  },
-  {
     "title": "Manuel de sabotage du partage de connaissances",
     "date": "2023-02-23T19:00:00+01:00",
     "url": "https://www.meetup.com/bordeauxjs/events/291437327/",
@@ -4962,6 +4945,23 @@
     "rsvp_count": 22,
     "communities": [
       "bordeauxjs"
+    ]
+  },
+  {
+    "title": "JOOQ, joy of SQL",
+    "date": "2023-02-23T19:00:00+01:00",
+    "url": "https://www.meetup.com/bordeauxjug/events/291725364/",
+    "description": "Et si l'on reprenait le contrôle de nos interactions avec notre base de données préférée? Car en vrai, nos BDD sont des monstres de puissance qui sont souvent sous exploitées 😓.\nNous verrons, avec JOOQ comment écrire des requêtes SQL simples ou évoluées, le tout facilement et de manière type-safe !\nVenez découvrir cette superbe librairie OpenSource, compatible Java, Kotlin & Scala, qui va vous permettre de vous simplifier la vie et d'améliorer votre code... et même de découvrir de super fonctionnalités SQL que vous n'imaginiez même pas..",
+    "is_online": false,
+    "venue": {
+      "name": "ENSEIRB",
+      "address": "1 Avenue du Docteur Albert Schweitzer",
+      "city": "Talence",
+      "country": "France"
+    },
+    "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
+    "communities": [
+      "bordeauxjug"
     ]
   },
   {
@@ -5131,23 +5131,6 @@
     ]
   },
   {
-    "title": "Micronaut Test Resources",
-    "date": "2022-10-18T19:00:00+02:00",
-    "url": "https://www.meetup.com/bordeauxjug/events/289013582/",
-    "description": "Tester vos microservices sans peine avec **Micronaut Test Resources** Micronaut est un framework full-stack moderne, **basé sur la JVM**, permettant de construire des microservices ou applications serverless facilement.\nDe part son emphase sur la compilation ahead-of-time, il s'intègre particulièrement bien avec **GraalVM**, poussant les limites de ce qu'on peut faire avec le langage Java.\nCependant, le développement d'applications modernes est aussi synonyme de multiples intégrations qui sont parfois difficiles à configurer. Par exemple, votre application peut avoir besoin d'une base de données, d'un serveur Kafka, d'un broker MQTT ou autre. **Micronaut Test Resources** permet de grandement simplifier le développement de telles applications: sans aucune configuration, il est capable de démarrer des conteneurs de test pendant le développement ou les tests, réduisant considérablement l'effort nécessaire pour obtenir une excellente productivité développeur.Dans cette session, nous montrerons les bases d'une application **Micronaut** et comment il s'intègre, en partculier, avec les outils de builds et **Testcontainers**.\n**Micronaut Test Resources** est aussi un framework extensible, rendant relativement simple l'ajout de vos propres ressources de test: il est par exemple possible d'exposer un conteneur Docker avec quelques lignes de configuration. En dernier recours, il est toujours possible d'implémenter vos propres ressources de test.\nEnfin, il est intéressant de savoir que **Micronaut Test Resources** est conçu de façon à ce que les ressources de test puissent être partagées entre différents projets, même s'ils utilisent des outils de build différent ! Cerise sur le gâteau, nous montrerons comment les images natives peuvent bénéficier de ce mécanisme.\nPlus d'informations sur http://www.bordeauxjug.org",
-    "is_online": false,
-    "venue": {
-      "name": "ENSEIRB",
-      "address": "1 Avenue du Docteur Albert Schweitzer",
-      "city": "Talence",
-      "country": "France"
-    },
-    "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
-    "communities": [
-      "bordeauxjug"
-    ]
-  },
-  {
     "title": "Comment favoriser l’inclusion ? (feat. Women In Tech Bordeaux)",
     "date": "2022-10-18T19:00:00+02:00",
     "url": "https://www.meetup.com/bordeauxjs/events/289042639/",
@@ -5163,6 +5146,23 @@
     "rsvp_count": 23,
     "communities": [
       "bordeauxjs"
+    ]
+  },
+  {
+    "title": "Micronaut Test Resources",
+    "date": "2022-10-18T19:00:00+02:00",
+    "url": "https://www.meetup.com/bordeauxjug/events/289013582/",
+    "description": "Tester vos microservices sans peine avec **Micronaut Test Resources** Micronaut est un framework full-stack moderne, **basé sur la JVM**, permettant de construire des microservices ou applications serverless facilement.\nDe part son emphase sur la compilation ahead-of-time, il s'intègre particulièrement bien avec **GraalVM**, poussant les limites de ce qu'on peut faire avec le langage Java.\nCependant, le développement d'applications modernes est aussi synonyme de multiples intégrations qui sont parfois difficiles à configurer. Par exemple, votre application peut avoir besoin d'une base de données, d'un serveur Kafka, d'un broker MQTT ou autre. **Micronaut Test Resources** permet de grandement simplifier le développement de telles applications: sans aucune configuration, il est capable de démarrer des conteneurs de test pendant le développement ou les tests, réduisant considérablement l'effort nécessaire pour obtenir une excellente productivité développeur.Dans cette session, nous montrerons les bases d'une application **Micronaut** et comment il s'intègre, en partculier, avec les outils de builds et **Testcontainers**.\n**Micronaut Test Resources** est aussi un framework extensible, rendant relativement simple l'ajout de vos propres ressources de test: il est par exemple possible d'exposer un conteneur Docker avec quelques lignes de configuration. En dernier recours, il est toujours possible d'implémenter vos propres ressources de test.\nEnfin, il est intéressant de savoir que **Micronaut Test Resources** est conçu de façon à ce que les ressources de test puissent être partagées entre différents projets, même s'ils utilisent des outils de build différent ! Cerise sur le gâteau, nous montrerons comment les images natives peuvent bénéficier de ce mécanisme.\nPlus d'informations sur http://www.bordeauxjug.org",
+    "is_online": false,
+    "venue": {
+      "name": "ENSEIRB",
+      "address": "1 Avenue du Docteur Albert Schweitzer",
+      "city": "Talence",
+      "country": "France"
+    },
+    "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
+    "communities": [
+      "bordeauxjug"
     ]
   },
   {
@@ -10374,23 +10374,6 @@
     ]
   },
   {
-    "title": "Retour d'XP et perspectives sur le développement de projets Open Source",
-    "date": "2017-09-21T19:00:00+02:00",
-    "url": "https://www.meetup.com/software-craftsmanship-bdx/events/240001683/",
-    "description": "Deux figures majeures de la communauté Open Source .Net/F# viennent nous parler de leur chemin dans l'eco-système Open Source, de leur retour d'expérience et des perspectives futures.\nCes talks seront en anglais, et ont une portée plus large que le monde .Net, même si c'est cet eco-système qui sera utilisé comme exemple.\nLe premier talk de la soirée sera :\nPath to happiness with Open Source, par Krzysztof Cieslak\nOpen Source Software has already changed the world, it powers our phones, computers, Internet. Even big, conservative companies, that couple of years ago stated that OSS is dangerous, nowadays are building their products in the open, and are trying to more deeply cooperate with communities using those products.  In this talk I’ll try to show why investing into Open Source is really good, pragmatic way of building a software. I’ll describe the problem from 3 different point of views – company building its projects in the open, company using OSS to build its projects and single developer that wants to participate in this global OSS movement – and I’ll try to show what advantages can OSS bring in those cases.\nBio: \nChris is software developer, consultant, founder of Lambda Factory (http://lambdafactory.io). He's author of Ionide (http://ionide.io/), Forge (http://forge.run), Fornax (https://gitlab.com/Krzysztof-Cieslak/Fornax), project owner and maintainer of VSCode-Elm(https://marketplace.visualstudio.com/items?itemName=sbrink.elm) and contributor to many OSS projects. Chris is also international speaker, that tries to convince developers around the world that OSS and FP are good, pragmatic choices for writing software. You can find him on Twitter as @k_cieslak, GitHub - @Krzysztof-Cieslak and read his blog.\nEt le second :\nSurviving OSS success, par Alfonso Garcia-Caro\nThere it is, finally, your OSS project is ready for a release. You’ve put a lot of time, effort and love in it and now you see with satisfaction the “Build Pass” green tick. You write a tweet to announce it to the world and then the worst thing that can happen happens: Success! People start using the project, Github notifications never stop, you get invited to talk about it at conferences... but like Uncle Ben used to say: “With great power comes great responsibility”. Suddenly the project becomes a big part of your life, people start using it in production and you discover you’ve to learn how do HR, PR, IT Support and may other acronyms you didn’t know about to deal everyday with competitors, contributors and users sometimes enthusiastic and sometimes demanding.\nAlfonso García-Caro, author of Fable (an F# to JS compiler), has tasted a bit this kind of success. One day before FableConf the first conference dedicated to his project (he still wonders how this happened), Alfonso will explain how he managed to elude a sanity break (so far). Obviously he won’t have time to prepare any slide, so the talk will mostly be incoherent rambling. Come to watch a show of bad English with some broken French, and certify Alfonso has zero improvisation skills!",
-    "is_online": false,
-    "venue": {
-      "name": "le node",
-      "address": "12 rue des Faussets",
-      "city": "Bordeaux",
-      "country": "France"
-    },
-    "location": "12 rue des Faussets, Bordeaux",
-    "communities": [
-      "okiwi"
-    ]
-  },
-  {
     "title": "AperoJS",
     "date": "2017-09-21T19:00:00+02:00",
     "url": "https://www.meetup.com/bordeauxjs/events/243276773/",
@@ -10406,6 +10389,23 @@
     "rsvp_count": 21,
     "communities": [
       "bordeauxjs"
+    ]
+  },
+  {
+    "title": "Retour d'XP et perspectives sur le développement de projets Open Source",
+    "date": "2017-09-21T19:00:00+02:00",
+    "url": "https://www.meetup.com/software-craftsmanship-bdx/events/240001683/",
+    "description": "Deux figures majeures de la communauté Open Source .Net/F# viennent nous parler de leur chemin dans l'eco-système Open Source, de leur retour d'expérience et des perspectives futures.\nCes talks seront en anglais, et ont une portée plus large que le monde .Net, même si c'est cet eco-système qui sera utilisé comme exemple.\nLe premier talk de la soirée sera :\nPath to happiness with Open Source, par Krzysztof Cieslak\nOpen Source Software has already changed the world, it powers our phones, computers, Internet. Even big, conservative companies, that couple of years ago stated that OSS is dangerous, nowadays are building their products in the open, and are trying to more deeply cooperate with communities using those products.  In this talk I’ll try to show why investing into Open Source is really good, pragmatic way of building a software. I’ll describe the problem from 3 different point of views – company building its projects in the open, company using OSS to build its projects and single developer that wants to participate in this global OSS movement – and I’ll try to show what advantages can OSS bring in those cases.\nBio: \nChris is software developer, consultant, founder of Lambda Factory (http://lambdafactory.io). He's author of Ionide (http://ionide.io/), Forge (http://forge.run), Fornax (https://gitlab.com/Krzysztof-Cieslak/Fornax), project owner and maintainer of VSCode-Elm(https://marketplace.visualstudio.com/items?itemName=sbrink.elm) and contributor to many OSS projects. Chris is also international speaker, that tries to convince developers around the world that OSS and FP are good, pragmatic choices for writing software. You can find him on Twitter as @k_cieslak, GitHub - @Krzysztof-Cieslak and read his blog.\nEt le second :\nSurviving OSS success, par Alfonso Garcia-Caro\nThere it is, finally, your OSS project is ready for a release. You’ve put a lot of time, effort and love in it and now you see with satisfaction the “Build Pass” green tick. You write a tweet to announce it to the world and then the worst thing that can happen happens: Success! People start using the project, Github notifications never stop, you get invited to talk about it at conferences... but like Uncle Ben used to say: “With great power comes great responsibility”. Suddenly the project becomes a big part of your life, people start using it in production and you discover you’ve to learn how do HR, PR, IT Support and may other acronyms you didn’t know about to deal everyday with competitors, contributors and users sometimes enthusiastic and sometimes demanding.\nAlfonso García-Caro, author of Fable (an F# to JS compiler), has tasted a bit this kind of success. One day before FableConf the first conference dedicated to his project (he still wonders how this happened), Alfonso will explain how he managed to elude a sanity break (so far). Obviously he won’t have time to prepare any slide, so the talk will mostly be incoherent rambling. Come to watch a show of bad English with some broken French, and certify Alfonso has zero improvisation skills!",
+    "is_online": false,
+    "venue": {
+      "name": "le node",
+      "address": "12 rue des Faussets",
+      "city": "Bordeaux",
+      "country": "France"
+    },
+    "location": "12 rue des Faussets, Bordeaux",
+    "communities": [
+      "okiwi"
     ]
   },
   {
@@ -11146,23 +11146,6 @@
     ]
   },
   {
-    "title": "CQRS, Fonctionnel, Event Sourcing & Domain Driven Design",
-    "date": "2017-05-23T18:45:00+02:00",
-    "url": "https://www.meetup.com/software-craftsmanship-bdx/events/239156476/",
-    "description": "Avec autant de buzzwords dans le titre, explicitons le menu :\n– Nous commencerons avec une étude des principes du CQRS et la notion de projection pour construire les modèles de données dédiées à la lecture, le tout avec un datastore traditionnel (relationnel).– Nous continuerons avec le concept d’état en programmation fonctionnelle, et comment les gérer au sein d’une application tout en respectant le principe d’immutabilité. Et comment ils ont transformé la gestion d’états pour la construction d’interface utilisateur. – Dans un troisième temps, nous nous intéresserons aux évènements du domaine-métier dans le Domain Driven Design et comment ceux-ci s’intègrent dans la mécanique de construction des projections.– Enfin, nous assemblerons toutes ces notions pour faire apparaitre l’« event sourcing » comme modèle de persistance pour nos données.– Pour clôturer, nous verrons les erreurs les plus courantes rencontrées lors de l’implémentation d’un modèle en event sourcing.\nTake away:– Utiliser CQRS (sans event-sourcing) pour simplifier la gestion de la persistance dans son application.– Comprendre comment gérer des états dans un contexte fonctionnel– Gérer facilement les évènements-métier au sein d’une architecture DDD.– Savoir comment implémenter correctement un système basé sur l’event sourcing.\nCette présentation sera assurée par Arnaud LEMAIRE (@lilobase)",
-    "is_online": false,
-    "venue": {
-      "name": "le node",
-      "address": "12 rue des Faussets",
-      "city": "Bordeaux",
-      "country": "France"
-    },
-    "location": "12 rue des Faussets, Bordeaux",
-    "communities": [
-      "okiwi"
-    ]
-  },
-  {
     "title": "Meetup hors-série : CQRS, FP, ES et DDD (Okiwi)",
     "date": "2017-05-23T18:45:00+02:00",
     "url": "https://www.meetup.com/bordeaux-php-meetup/events/239873606/",
@@ -11177,6 +11160,23 @@
     "location": "12 rue des Faussets, Bordeaux",
     "communities": [
       "afup-bordeaux"
+    ]
+  },
+  {
+    "title": "CQRS, Fonctionnel, Event Sourcing & Domain Driven Design",
+    "date": "2017-05-23T18:45:00+02:00",
+    "url": "https://www.meetup.com/software-craftsmanship-bdx/events/239156476/",
+    "description": "Avec autant de buzzwords dans le titre, explicitons le menu :\n– Nous commencerons avec une étude des principes du CQRS et la notion de projection pour construire les modèles de données dédiées à la lecture, le tout avec un datastore traditionnel (relationnel).– Nous continuerons avec le concept d’état en programmation fonctionnelle, et comment les gérer au sein d’une application tout en respectant le principe d’immutabilité. Et comment ils ont transformé la gestion d’états pour la construction d’interface utilisateur. – Dans un troisième temps, nous nous intéresserons aux évènements du domaine-métier dans le Domain Driven Design et comment ceux-ci s’intègrent dans la mécanique de construction des projections.– Enfin, nous assemblerons toutes ces notions pour faire apparaitre l’« event sourcing » comme modèle de persistance pour nos données.– Pour clôturer, nous verrons les erreurs les plus courantes rencontrées lors de l’implémentation d’un modèle en event sourcing.\nTake away:– Utiliser CQRS (sans event-sourcing) pour simplifier la gestion de la persistance dans son application.– Comprendre comment gérer des états dans un contexte fonctionnel– Gérer facilement les évènements-métier au sein d’une architecture DDD.– Savoir comment implémenter correctement un système basé sur l’event sourcing.\nCette présentation sera assurée par Arnaud LEMAIRE (@lilobase)",
+    "is_online": false,
+    "venue": {
+      "name": "le node",
+      "address": "12 rue des Faussets",
+      "city": "Bordeaux",
+      "country": "France"
+    },
+    "location": "12 rue des Faussets, Bordeaux",
+    "communities": [
+      "okiwi"
     ]
   },
   {
@@ -12664,23 +12664,6 @@
     ]
   },
   {
-    "title": "De Zéro à Héros avec Spring Boot",
-    "date": "2016-03-31T19:00:00+02:00",
-    "url": "https://www.meetup.com/bordeauxjug/events/229566440/",
-    "description": "Jeudi 31 mars 2016 à 19h00 dans l'amphi A de l'ENSEIRB MATMECA, Stéphane NICOLL<a href=\"http://www.bordeauxjug.org/speakers#mathieuancelin\"></a>, viendra nous présenter Spring Boot.\nSpring Boot, the new convention-over-configuration centric framework from the Spring team at Pivotal, marries Spring's flexibility with conventional, common sense defaults to make application development move swiftly and enjoyable.\nIt's ideally suited for building microservices and distributed systems and makes streamlining devops practices simple.\nJoin Spring Boot committer Stéphane Nicoll for a look at what Spring Boot is, why it's turning heads, why you should consider it for your next application (REST, web, batch, big-data, integration, whatever!) and how to get started.!",
-    "is_online": false,
-    "venue": {
-      "name": "ENSEIRB",
-      "address": "1 Avenue du Docteur Albert Schweitzer",
-      "city": "Talence",
-      "country": "France"
-    },
-    "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
-    "communities": [
-      "bordeauxjug"
-    ]
-  },
-  {
     "title": "Migrer une application React de MObservable vers Redux",
     "date": "2016-03-31T19:00:00+02:00",
     "url": "https://www.meetup.com/bordeauxjs/events/229812115/",
@@ -12697,6 +12680,23 @@
     "rsvp_count": 14,
     "communities": [
       "bordeauxjs"
+    ]
+  },
+  {
+    "title": "De Zéro à Héros avec Spring Boot",
+    "date": "2016-03-31T19:00:00+02:00",
+    "url": "https://www.meetup.com/bordeauxjug/events/229566440/",
+    "description": "Jeudi 31 mars 2016 à 19h00 dans l'amphi A de l'ENSEIRB MATMECA, Stéphane NICOLL<a href=\"http://www.bordeauxjug.org/speakers#mathieuancelin\"></a>, viendra nous présenter Spring Boot.\nSpring Boot, the new convention-over-configuration centric framework from the Spring team at Pivotal, marries Spring's flexibility with conventional, common sense defaults to make application development move swiftly and enjoyable.\nIt's ideally suited for building microservices and distributed systems and makes streamlining devops practices simple.\nJoin Spring Boot committer Stéphane Nicoll for a look at what Spring Boot is, why it's turning heads, why you should consider it for your next application (REST, web, batch, big-data, integration, whatever!) and how to get started.!",
+    "is_online": false,
+    "venue": {
+      "name": "ENSEIRB",
+      "address": "1 Avenue du Docteur Albert Schweitzer",
+      "city": "Talence",
+      "country": "France"
+    },
+    "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
+    "communities": [
+      "bordeauxjug"
     ]
   },
   {
