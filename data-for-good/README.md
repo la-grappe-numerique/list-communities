@@ -1,7 +1,7 @@
 # Data for Good Bordeaux ![Logo](./logo-dataforgood-bordeaux.jpeg ':size=100')
 ![Photo évènement D4G Bdx](./dataforgoodbdx_accueil.jpg)
 
-**📍 Data For Good Bordeaux & Pays Basque : la tech engagée, au plus près des territoires**
+**📍 Data For Good Bordeaux, mettre les données au profit du bien communs**
 
 Data For Good est une association loi 1901 (100% bénévole, 100% open-source, 100% citoyenne) créée en 2014 qui rassemble une communauté de **8000+ volontaires** tech (Data Scientists, Data Analysts, Data Engineers, Developers, UX/UI Designers, Product & Project Owners) souhaitant mettre leurs compétences au profit d'associations, d'ONG, et de l'ESS - et de s'engager pour l'intérêt général.
 
@@ -10,21 +10,24 @@ Nous sommes fervents **critiques des risques et des dérives de la technologie**
 Nous réalisons également chaque année des **saisons d'accélération où une dizaine de projets sont accompagnés par les bénévoles sur des thématiques sociales, sociétales et environnementales**. Nous avons ainsi accompagné, accéléré et co-construits plus de 100 projets depuis 2014 (🔗 https://dataforgood.fr/projects).
 
 
-**L’antenne Bordeaux et celle du Pays Basque de Data For Good** participent activement à faire vivre la tech au service de l’intérêt général en région Nouvelle Aquitaine. Ces communautés locales, dynamiques et engagées, organisent régulièrement :
-- 🎉 Des afterworks réguliers (lancements de saisons, clôtures, webinaires, événements networking…)
-- 🧑‍💻 Des sessions de peer programming entre bénévoles bordelais contribuant aux mêmes projets
-- 💬 Un canal Slack "antenne_bordeaux", pour partager les actus locales autour de la data et de la tech à impact
-- 🤝 Des projets locaux hors-saison, parfois en collaboration avec d’autres antennes – comme le projet Algoboost
+**L’antenne Bordeaux de Data For Good** participe activement à faire vivre la tech au service de l’intérêt général en région Nouvelle Aquitaine. Nous organisons :
+- 🎉 Des temps forts à chaque saison : lancement, rentrée, Demo Day
+- 🧑‍💻 Des hackathons ouverts à toutes et tous, comme le hackathon Euros for Docs sur les conflits d'intérêt dans la santé (avec Le Wagon Bordeaux)
+- 🎤 Des conférences-ateliers pour produire des ressources ouvertes, comme la soirée sur les données genrées (Journées internationales des droits numériques)
+- 🌱 Des ateliers de sensibilisation : Fresque du Numérique, Fresque de la Biodiversité…
+- 🤝 Des équipes bordelaises sur les projets de saison, avec des coordinateur·ices basé·es à Bordeaux
+- 💬 Un canal Mattermost dédié à l'antenne, pour partager les actus locales autour de la data et de la tech à impact
 
 
-Quelques réalisations de saisons avec la participation de nos bénévoles bordelais et basques en 2024 et 2025 :
+Quelques réalisations de saisons avec la participation de nos bénévoles bordelais et basques depuis 2024 :
 - Pinkbombs : https://dataforgood.fr/projects/pinkbombs/
 - OD&IS : https://dataforgood.fr/projects/odis/
 - Potentiel S(c)olaire : https://dataforgood.fr/projects/potentielscolaire
 - Stop Cyberviolences : https://dataforgood.fr/projects/stopcyberviolence/
+- Euros for Docs : https://www.eurosfordocs.fr/
 
 | ------------------------------ | --- |
-| ✉️ Qui contacter ?              | Gaëlle Nordström-Schüler, Valentin Defour, Azra Hamidović |
+| ✉️ Qui contacter ?              | Azra Hamidović, Christophe Goudet |
 | 💻 Linkedin             | https://www.linkedin.com/company/data-for-good-bordeaux/ |
 | 🌍 Site web                    | https://dataforgood.fr/ |
 | Notion Calendrier       | https://dataforgood.notion.site/calendrier |
