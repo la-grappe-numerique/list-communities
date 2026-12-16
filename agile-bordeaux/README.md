@@ -5,7 +5,7 @@
 Nos événements sont généralement hébergés par des entreprises bordelaises, avec la volonté assumée de créer des opportunités de connexions.
  
 
-| Agile Bordeaux              |    |
+| Agile Bordeaux | Contact ou lien |
 | ------------------------------ | --- |
 | ✉️ Qui contacter ?              | [Chris Deniaud](mailto:agilite@deniaud.eu) |
 | 🌍 Site web                    | https://www.linkedin.com/company/agile-bordeaux |

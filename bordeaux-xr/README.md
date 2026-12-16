@@ -14,7 +14,7 @@ Une ou deux présentations par des **experts du secteur** pour explorer des suje
 Un moment **détente et convivial** autour de pizzas et boissons pour échanger, partager des idées et créer des collaborations.
 
 
-|                                |     |
+| Rubrique | Contact ou lien |
 | ------------------------------ | --- |
 | ✉️ Qui contacter ?             | [Barbara Schiavi](https://www.linkedin.com/in/barbara-schiavi-phd-a1028272/), [Francois Espagnet](https://www.linkedin.com/in/francois-espagnet/), [Light LESCORNEZ](https://www.linkedin.com/in/light-lescornez-46531a28b/) et [Rémy Mellet](https://www.linkedin.com/in/remymellet/) |
 | 🌍 Le site web                 | https://linktr.ee/bordeaux_xr |

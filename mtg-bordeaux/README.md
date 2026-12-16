@@ -2,7 +2,7 @@
 
 ![Photo d'un événement Meetup MTG à Betclic](./Cover_01.jpg ':size=600')
 
-|                     |                                                                   |
+| Rubrique | Contact ou lien |
 | ------------------- | ----------------------------------------------------------------- |
 | ✉️ Qui contacter ?  | bordeaux@mtg-france.org                                           |
 | 🌍 Meetup           | https://www.meetup.com/mtg-bordeaux/                              |

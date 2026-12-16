@@ -1,6 +1,6 @@
 # AFUP Bordeaux ![Logo](./logo-afup-bordeaux.svg ':size=100')
 
-|                                |     |
+| Rubrique | Contact ou lien |
 | ------------------------------ | --- |
 | ✉️ Qui contacter ?             | Adrien Roches ou l'équipe via antenne-bordeaux@afup.org |
 | 🌍 Site web                    | https://www.meetup.com/fr-FR/bordeaux-php-meetup/ |

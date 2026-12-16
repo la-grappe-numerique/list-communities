@@ -1,6 +1,6 @@
 # Women in Product
 
-|                                |     |
+| Rubrique | Contact ou lien |
 | ------------------------------ | --- |
 | ✉️ Paula Struncova (Community Lead) |
 | ✉️ Alexandra Joliclerc (Co-organizatrice) |

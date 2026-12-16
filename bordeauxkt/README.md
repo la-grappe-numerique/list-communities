@@ -4,7 +4,7 @@ BordeauxKt est un user group au service du langage Kotlin et son écosystème, �
 
 Nous organisons des soirées autour de présentations techniques pour discuter des différentes utilisations de Kotlin : développement côté serveur, mobile, web, ou encore natif.
 
-|                    |                                                                                                           |
+| Rubrique | Contact ou lien |
 |--------------------|-----------------------------------------------------------------------------------------------------------|
 | ✉️ Contacter | [team@bordeauxkt.io](mailto:team@bordeauxkt.io)                                              |
 | 🌍 Site web        | [BordeauxKt.io](https://bordeauxkt.io)                                                                    |

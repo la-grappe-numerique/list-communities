@@ -1,6 +1,6 @@
 # Women in Tech Bordeaux ![Logo](./logo-wit-bordeaux.jpeg ':size=100')
 
-|                                |     |
+| Rubrique | Contact ou lien |
 | ------------------------------ | --- |
 | ✉️ Qui contacter ?              | Amélie Benoit, Noémie R., Coralie B. |
 | 🌍 Site web                    | https://wit-bdx.com/ |

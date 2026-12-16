@@ -5,7 +5,7 @@ Aquilenet est une association 1901 depuis 2010, Fournisseur d'Accès Internet, e
 
 Aquilenet fournit des services à ses membres, tels que l'accès internet fibre ou 4G, de l'hébergement de sites et de machines virtuelles, des réseaux privés virtuels (VPN), des outils libres en ligne, etc.
 
-|                                |     |
+| Rubrique | Contact ou lien |
 | ------------------------------ | --- |
 | ✉️ Qui contacter ?             | [Xavier Maso](https://www.xaviermaso.com/) |
 | 🌍 Site web                    | https://www.aquilenet.fr/ |

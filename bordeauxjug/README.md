@@ -8,7 +8,7 @@
 L'objectif du **Bordeaux** **J**ava **U**ser **G**roup est de permettre à des acteurs et utilisateurs du langage Java (professionnels, communautés open source, universitaires, étudiants) de se rencontrer et d'échanger autour des technologies Java.
             .
 
-|                                |     |
+| Rubrique | Contact ou lien |
 | ------------------------------ | --- |
 | ✉️ Qui contacter ?              | [Lilian BENOIT](https://www.linkedin.com/in/lilianbenoit/), [Bruno LACOMBE](@piradix@framapiaf.org), [Olivier VANRUMEBEKE](https://www.linkedin.com/in/vanrumbeke/) |
 | 🌍 Site web                    | https://www.bordeauxjug.org/ |

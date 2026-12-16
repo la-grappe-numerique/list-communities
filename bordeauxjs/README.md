@@ -4,7 +4,7 @@
 
 Rejoignez-nous pour explorer l'univers JavaScript sous toutes ses facettes ! Nos meetups couvrent le développement front-end, back-end et l'écosystème des frameworks modernes. Que vous soyez passionné par React, Angular, Svelte, Vue.js côté client, Node.js côté serveur, ou curieux des dernières innovations du monde JS, BordeauxJS est votre rendez-vous mensuel pour apprendre, partager et networker avec la communauté bordelaise.
 
-|                                |     |
+| Rubrique | Contact ou lien |
 | ------------------------------ | --- |
 | ✉️  Qui contacter ?             | [Florian Vander Put](https://www.linkedin.com/in/florian-vanderput/), [Jérôme Béhuet](https://www.linkedin.com/in/jbehuet/), [Michael](https://www.linkedin.com/in/bonfilsmichael/), [Ludwig Vantours](https://www.linkedin.com/in/ludwig-vantours/) |
 | 🌍 Site Web                    | https://bordeauxjs.com/ |

@@ -1,6 +1,6 @@
 # Google Developer Group Bordeaux
 
-|                                |     |
+| Rubrique | Contact ou lien |
 | ------------------------------ | --- |
 | ✉️ [Enzo Conty](https://www.linkedin.com/in/enzoconty/) |
 | 🌐 Site web | https://gdgbordeaux.fr/ |
