@@ -1,7 +1,8 @@
-# No Women No Tech
+# No Women No Tech ![Logo](./logo-no-women-no-tech.jpg ':size=100')
 
 |                                |     |
 | ------------------------------ | --- |
+| ✉️ Qui contacter ? | Vanessa Portois Wermter (co-fondatrice) |
 | 💼 LinkedIn | https://www.linkedin.com/company/no-women-no-tech/ |
 | 📸 Instagram | https://www.instagram.com/nowomennotech/ |
 
