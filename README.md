@@ -77,6 +77,7 @@ Cette page permet de retrouver l'ensemble des communautés et d'accéder à notr
 - [Café IA](cafe-ia/)
 - [La boussole de la tech](la-boussole-de-la-tech/)
 - [Le Nom Lieu](le-nom-lieu/)
+- [No Women No Tech](no-women-no-tech/)
 - [Women in Tech Bordeaux](women-in-tech-bordeaux/)
 
 ### Communautés transverses
