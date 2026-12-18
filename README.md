@@ -100,9 +100,9 @@ Voici son URL : [https://www.lagrappenumerique.fr/events.ics](events.ics ':ignor
 <!-- ALL-EVENTS-LIST:START -->
 | Date | Community(ies) | Event | Location |
 |------|------------|--------|-----------|
-| Jeudi 17 décembre 2026 à 18:30 | [agile-bordeaux](agile-bordeaux/) | [𝐔𝐧 𝐛𝐨𝐧 "𝐜𝐨𝐦𝐦𝐞𝐧𝐭" 𝐬𝐮𝐫 𝐮𝐧 𝐦𝐚𝐮𝐯𝐚𝐢𝐬 "𝐩𝐨𝐮𝐫𝐪𝐮𝐨𝐢"](https://the-playground.fr/m/un-bon-comment-sur-un-mauvais-pourquoi) | Le Node - 12 Rue des Faussets, 33000 Bordeaux |
 | Lundi 04 janvier 2027 à 18:30 | [okiwi](okiwi/) | [Coding dojo](https://www.meetup.com/software-crafters-bdx/events/pkmrktykccbgb/) | 9 Rue de Condé, Bordeaux |
 | Lundi 04 janvier 2027 à 18:30 | [okiwi](okiwi/) | [Coding dojo](https://www.meetup.com/software-crafters-bdx/events/317729052/) | 9 Rue de Condé, Bordeaux |
+| Lundi 01 février 2027 à 18:30 | [okiwi](okiwi/) | [Coding dojo](https://www.meetup.com/software-crafters-bdx/events/pkmrktykcdbcb/) | 9 Rue de Condé, Bordeaux |
 <!-- ALL-EVENTS-LIST:END -->
 <!-- ALL-EVENTS:END - Do not remove or modify this section -->
 
