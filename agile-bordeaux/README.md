@@ -15,12 +15,6 @@ Le calendrier des évènements est disponible au format iCal.
 Voici son URL : [https://www.lagrappenumerique.fr/agile-bordeaux/events.ics](/agile-bordeaux/events.ics ':ignore')
 
 <!-- EVENTS:START -->
-## 📅 Upcoming Events
-
-| Date | Event | Location | Link |
-|------|--------|----------|------|
-| Jeudi 17 décembre 2026 à 18:30 | 𝐔𝐧 𝐛𝐨𝐧 "𝐜𝐨𝐦𝐦𝐞𝐧𝐭" 𝐬𝐮𝐫 𝐮𝐧 𝐦𝐚𝐮𝐯𝐚𝐢𝐬 "𝐩𝐨𝐮𝐫𝐪𝐮𝐨𝐢" | Le Node - 12 Rue des Faussets, 33000 Bordeaux | https://the-playground.fr/m/un-bon-comment-sur-un-mauvais-pourquoi |
-
 ## 📆 Past Events
 
 <details>
@@ -28,6 +22,7 @@ Voici son URL : [https://www.lagrappenumerique.fr/agile-bordeaux/events.ics](/ag
 
 | Date | Event | Location | Link |
 |------|--------|----------|------|
+| Jeudi 17 décembre 2026 à 18:30 | 𝐔𝐧 𝐛𝐨𝐧 "𝐜𝐨𝐦𝐦𝐞𝐧𝐭" 𝐬𝐮𝐫 𝐮𝐧 𝐦𝐚𝐮𝐯𝐚𝐢𝐬 "𝐩𝐨𝐮𝐫𝐪𝐮𝐨𝐢" | Le Node - 12 Rue des Faussets, 33000 Bordeaux | https://the-playground.fr/m/un-bon-comment-sur-un-mauvais-pourquoi |
 | Samedi 10 octobre 2026 à 10:30 | Club de lecture 26.6 - Factfulness | Le Node, 12 Rue des Faussets, Bordeaux, France | https://the-playground.fr/m/club-de-lecture-26-6-factfulness |
 | Samedi 05 septembre 2026 à 10:30 | Club de lecture 26.5 - Les livres de l’été | Le Node, 12 Rue des Faussets, Bordeaux, France | https://the-playground.fr/m/club-de-lecture-26-5-les-livres-de-l-ete |
 | Samedi 27 juin 2026 à 10:00 | Club de lecture 26.4 - L’éloge de la fuite | Le Node, 12 rue des Faussets, 33000 BORDEAUX | https://the-playground.fr/m/club-de-lecture-26-4-l-eloge-de-la-fuite |
