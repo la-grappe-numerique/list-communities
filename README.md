@@ -2,7 +2,7 @@
 
 [![All Contributors](https://img.shields.io/github/all-contributors/la-grappe-numerique/list-communities?color=ee8449&style=flat-square)](#contributors)
 
-<div class="logo"><img src="docs/la_grappe.png"  width="400"/></div>
+<div class="logo"><img src="docs/la_grappe.png" alt="La Grappe numérique" width="400"/></div>
 
 La grappe numérique, c'est plus d'une trentaine de communautés du numérique bordelais. 
 
@@ -111,7 +111,7 @@ Voici son URL : [https://www.lagrappenumerique.fr/events.ics](events.ics ':ignor
 
 Afin de partager rapidement ces informations, voici un QR code menant au site dédié à ce projet : [https://www.lagrappenumerique.fr/ ](https://www.lagrappenumerique.fr/#/)
 
-<img src="docs/qrcode.png" width="200" height="200" />
+<img src="docs/qrcode.png" alt="QR code menant au site www.lagrappenumerique.fr" width="200" height="200" />
 
 ## Nous rejoindre numériquement
 
