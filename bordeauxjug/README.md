@@ -1,14 +1,14 @@
 # BordeauxJug ![Logo](./logo-bordeaux-jug.png ':size=100')
 
 
-<img src="https://www.lagrappenumerique.fr/bordeauxjug/session-ia-generative.jpeg" width="49%"> <img src="https://www.lagrappenumerique.fr/bordeauxjug/session-ia-gemini.jpeg" width="49%">
+<img src="https://www.lagrappenumerique.fr/bordeauxjug/session-ia-generative.jpeg" alt="Amphithéâtre vu du fond pendant une soirée du BordeauxJUG, le public face à l'écran de présentation" width="400" style="width: 49%"> <img src="https://www.lagrappenumerique.fr/bordeauxjug/session-ia-gemini.jpeg" alt="Deux intervenants devant le public, le programme de la soirée sur l'IA générative en Java affiché à l'écran" width="400" style="width: 49%">
 
 **BordeauxJUG**
 
 L'objectif du **Bordeaux** **J**ava **U**ser **G**roup est de permettre à des acteurs et utilisateurs du langage Java (professionnels, communautés open source, universitaires, étudiants) de se rencontrer et d'échanger autour des technologies Java.
             .
 
-|                                |     |
+| Rubrique | Contact ou lien |
 | ------------------------------ | --- |
 | ✉️ Qui contacter ?              | [Lilian BENOIT](https://www.linkedin.com/in/lilianbenoit/), [Bruno LACOMBE](@piradix@framapiaf.org), [Olivier VANRUMEBEKE](https://www.linkedin.com/in/vanrumbeke/) |
 | 🌍 Site web                    | https://www.bordeauxjug.org/ |

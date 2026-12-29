@@ -5,7 +5,7 @@ Rencontrons-nous pour échanger sur les pratiques de programmation créative, d'
 
 Développeur·se, artiste, simplement curieux·se, ou tout ça à la fois ? Ce groupe est ouvert à tous·tes, peu importe l'expérience ou le médium.
 
-|                                |     |
+| Rubrique | Contact ou lien |
 | ------------------------------ | --- |
 | 🌍 Site web                    | https://plgrnd.cc/ |
 | 🌍 Inscription                   | https://www.meetup.com/fr-FR/creative-coding-bordeaux/ |

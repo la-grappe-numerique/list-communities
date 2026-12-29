@@ -1,6 +1,6 @@
 # Women in Tech Bordeaux ![Logo](./logo-wit-bordeaux.jpeg ':size=100')
 
-|                                |     |
+| Rubrique | Contact ou lien |
 | ------------------------------ | --- |
 | ✉️ Qui contacter ?              | Amélie Benoit, Noémie R., Coralie B. |
 | 🌍 Site web                    | https://wit-bdx.com/ |
@@ -11,7 +11,7 @@
 Nos évènements ont pour vocation d'apporter plus de visibilité aux femmes et aux minorités de genre dans la tech, de leur offrir un espace d’échange bienveillant et de partager leur expérience et leur expertise à travers la prise de parole.
 **Les évènements sont ouverts à toutes et tous.**
 
-### Nos objectifs et nos valeurs
+## Nos objectifs et nos valeurs
 
 Les WIT sont avant tout là pour rassembler les femmes et leur donner plus de visibilité sur la scène de la Tech. En leur offrant un espace de discussion bienveillant, l’opportunité de travailler ensemble et de partager leur expérience et leur expertise à travers des talks - qu’ils soient techniques ou non. Peu importe votre niveau de connaissance, que vous travailliez dans la tech ou non, vous êtes les bienvenu(e)s !
 

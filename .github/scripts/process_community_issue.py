@@ -94,7 +94,7 @@ def generate_readme(data: Dict) -> str:
     
     # Add contact and social info table if any information exists
     if contact_lines or social_links:
-        readme += "|                                |     |\n"
+        readme += "| Rubrique                       | Contact ou lien |\n"
         readme += "| ------------------------------ | --- |\n"
         readme += "\n".join(contact_lines + social_links) + "\n\n"
 

@@ -7,7 +7,7 @@ L'association est notamment reconnue pour l'organisation :
 * de l'[Agile Tour Bordeaux](https://agiletourbordeaux.fr/), une conférence autour de l'agilité ;
 * et des [Geek Camps](https://okiwi.org/geek-camp/), retraites bi-annuelles à la campagne entre membres de la communautés.
 
-|                                |     |
+| Rubrique | Contact ou lien |
 | ------------------------------ | --- |
 | ✉️ Qui contacter ?             | [Sam Cranford](mailto:sam@cranford.fr), Stéfanie Loiseleur, [Ludwig Vaan](mailto:contact@ludwigvantours.dev), [Xavier Maso](https://www.xaviermaso.com/) |
 | 🌍 Site web                    | https://okiwi.org/ |

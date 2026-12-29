@@ -36,7 +36,7 @@ Cela signifie que :
 Venez découvrir de nouvelles techniques, apprendre sur des sujets complexes avec une approche ludique et positive !
 
 
-| Nous rejoindre |  |
+| Nous rejoindre | Contact ou lien |
 | ------------------------------ | --- |
 | ✉️ Qui contacter ?             | Nicolas Pascaud |
 | 🌍 Site web                    | https://www.eventbrite.fr/o/seriousgamers-bordeaux-114307463111 |

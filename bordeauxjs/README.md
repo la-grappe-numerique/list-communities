@@ -4,7 +4,7 @@
 
 Rejoignez-nous pour explorer l'univers JavaScript sous toutes ses facettes ! Nos meetups couvrent le développement front-end, back-end et l'écosystème des frameworks modernes. Que vous soyez passionné par React, Angular, Svelte, Vue.js côté client, Node.js côté serveur, ou curieux des dernières innovations du monde JS, BordeauxJS est votre rendez-vous mensuel pour apprendre, partager et networker avec la communauté bordelaise.
 
-|                                |     |
+| Rubrique | Contact ou lien |
 | ------------------------------ | --- |
 | ✉️  Qui contacter ?             | [Florian Vander Put](https://www.linkedin.com/in/florian-vanderput/), [Jérôme Béhuet](https://www.linkedin.com/in/jbehuet/), [Michael](https://www.linkedin.com/in/bonfilsmichael/), [Ludwig Vantours](https://www.linkedin.com/in/ludwig-vantours/) |
 | 🌍 Site Web                    | https://bordeauxjs.com/ |
@@ -22,7 +22,7 @@ Voici son URL : [https://www.lagrappenumerique.fr/bordeauxjs/events.ics](/bordea
 | Date | Event | Location | Link |
 |------|--------|----------|------|
 | Mardi 17 novembre 2026 à 19:00 | BordeauxJS × Vue.js : soirée Nuxt avec Sébastien Chopin, créateur de Nuxt | HelloAsso, Cité Numérique, 2 rue Marc Sangnier, 33130 Bègles | https://luma.com/f02mwx8f |
-| Mardi 30 juin 2026 à 19:00 | Vue.js, Nuxt & AI | Cité Numérique - Locaux de HelloAsso, 2 Rue Marc Sangnier, 33130 Bègles, France | https://luma.com/kim18lag |
+| Mardi 30 juin 2026 à 19:00 | Vue.js, Nuxt & AI | Cité Numérique - Locaux de HelloAsso, 2 Rue Marc Sangnier, 33130 Bègles, France |  |
 | Mardi 12 mai 2026 à 18:30 | Et si vous arrêtiez de coder votre API avant de l'avoir pensée ? | Le Node, 12 rue des Faussets 33000 Bordeaux | https://luma.com/r2vnp9kp |
 | Jeudi 23 avril 2026 à 19:00 | Automatiser ses mises en production avec GitHub Actions | 5 Quai Lawton 33300 Bordeaux | https://luma.com/f11067ro |
 | Jeudi 12 mars 2026 à 19:00 | jq - deal with JSON like a boss | Le node, 12 Rue des Faussets, 33000 Bordeaux | https://luma.com/w3tdxut2 |

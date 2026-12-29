@@ -1,6 +1,6 @@
 # La Grappe Numérique
 
-|                                |     |
+| Rubrique | Contact ou lien |
 | ------------------------------ | --- |
 | ✉️ Pierre Benayoun |
 | 🌐 Site web | https://www.lagrappenumerique.fr/#/ |

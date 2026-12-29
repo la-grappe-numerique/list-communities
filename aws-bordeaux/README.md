@@ -2,7 +2,7 @@
 
 Groupe bordelais qui se réunit pour apprendre et discuter d'AWS, lors de réunions régulières. Les meetups AWS sont des réunions informelles, centrées sur le cloud AWS, ses services et la façon dont ils sont mis en place dans différents environnements.
 
-|                                |     |
+| Rubrique | Contact ou lien |
 | ------------------------------ | --- |
 | 🌍 Site web                    | https://aws.amazon.com/fr/developer/community/usergroups/france/ |
 | 🌍 Meetup                      | https://www.meetup.com/fr-FR/bordeaux-amazon-web-services/       |
