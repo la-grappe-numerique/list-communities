@@ -20,10 +20,10 @@ Nous réalisons également chaque année des **saisons d'accélération où une 
 
 
 Quelques réalisations de saisons avec la participation de nos bénévoles bordelais et basques depuis 2024 :
-- Pinkbombs : https://dataforgood.fr/projects/pinkbombs/
-- OD&IS : https://dataforgood.fr/projects/odis/
-- Potentiel S(c)olaire : https://dataforgood.fr/projects/potentielscolaire
-- Stop Cyberviolences : https://dataforgood.fr/projects/stopcyberviolence/
+- Pinkbombs : https://dataforgood.fr/projets/pink-bombs
+- OD&IS : https://dataforgood.fr/projets/od-and-is
+- Potentiel S(c)olaire : https://dataforgood.fr/projets/potentiel-s-c-olaire
+- Stop Cyberviolences : https://dataforgood.fr/projets/stop-cyberviolences
 - Euros for Docs : https://www.eurosfordocs.fr/
 
 | ------------------------------ | --- |
