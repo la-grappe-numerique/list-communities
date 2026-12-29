@@ -5,8 +5,6 @@ Notre but est d'organisons régulièrement des événements à Bordeaux sous for
 
 En 2025, nous prenons un nouveau départ : n'hésitez pas à nous suivre pour connaitre le premier event !
 
-🌍 Site web : https://community.cncf.io/cloud-native-bordeaux/ 
-
 Meetup :  https://www.meetup.com/fr-FR/cloud-native-computing-bordeaux/
 
 Le calendrier des évènements est disponible au format iCal.

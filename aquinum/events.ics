@@ -21,21 +21,21 @@ BEGIN:VEVENT
 SUMMARY:Édition d'avril – Afterwork convivial
 DTSTART;TZID=Europe/Paris:20260422T183000
 DTEND;TZID=Europe/Paris:20260422T203000
-UID:https://www.aquinum.fr/l-association-aquinum/@community-events
-DESCRIPTION:🔗 https://www.aquinum.fr/l-association-aquinum/\n📍 Le No
- de\, 12 Rue des Faussets\, 33000 Bordeaux\n\nHappyNum du mois 🍷\n\nOn s
- e retrouve pour un HappyNum en mode afterwork convivial !\n\nLe principe :
-  une auberge espagnole\, chacun ramène ce qu’il veut (à boire\, à man
- ger) et on partage le tout dans une ambiance simple et sympa.\n🍷 Une d
- égustation de vin est aussi proposée pour ceux qui veulent participer (p
- laces limitées).\n👉 Pour s’inscrire\, envoyez un message à contact@
- aquinum.fr\n\nPas besoin d’inscription pour le reste de la soirée : vou
- s venez comme vous êtes\, avec quelque chose à partager.\nL’idée\, c
- ’est juste de se retrouver\, échanger et passer un bon moment ensemble.
-  Alors on vous attend :)\n\nCommunauté: aquinum
+UID:https://aquinum.fr/a-propos-daquinum/@community-events
+DESCRIPTION:🔗 https://aquinum.fr/a-propos-daquinum/\n📍 Le Node\, 12 
+ Rue des Faussets\, 33000 Bordeaux\n\nHappyNum du mois 🍷\n\nOn se retrou
+ ve pour un HappyNum en mode afterwork convivial !\n\nLe principe : une aub
+ erge espagnole\, chacun ramène ce qu’il veut (à boire\, à manger) et 
+ on partage le tout dans une ambiance simple et sympa.\n🍷 Une dégustati
+ on de vin est aussi proposée pour ceux qui veulent participer (places lim
+ itées).\n👉 Pour s’inscrire\, envoyez un message à contact@aquinum.f
+ r\n\nPas besoin d’inscription pour le reste de la soirée : vous venez c
+ omme vous êtes\, avec quelque chose à partager.\nL’idée\, c’est jus
+ te de se retrouver\, échanger et passer un bon moment ensemble. Alors on 
+ vous attend :)\n\nCommunauté: aquinum
 LOCATION:Le Node\, 12 Rue des Faussets\, 33000 Bordeaux
 TZID:Europe/Paris
-URL:https://www.aquinum.fr/l-association-aquinum/
+URL:https://aquinum.fr/a-propos-daquinum/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Créer ton premier agent IA

@@ -110,17 +110,25 @@ class ICalendarGenerator:
         
         return event
 
+    @staticmethod
+    def announces_calendar(folder_path: Path) -> bool:
+        """Tell whether the community page links to its own events.ics"""
+        readme = folder_path / 'README.md'
+        return readme.exists() and f"/{folder_path.name}/events.ics" in readme.read_text(encoding='utf-8')
+
     def process_community_folder(self, folder_path: Path, global_calendar: Calendar) -> None:
         """Process a community folder and create its calendar"""
         events_file = folder_path / 'events.json'
-        if not events_file.exists():
+        if not events_file.exists() and not self.announces_calendar(folder_path):
             return
             
-        # Read events
+        # Read events (none yet: the announced calendar is written empty)
         try:
-            with open(events_file, 'r', encoding='utf-8') as f:
-                events_data = json.load(f)
-                print(f"Found {len(events_data)} events in {folder_path}")  # Debug info
+            events_data = []
+            if events_file.exists():
+                with open(events_file, 'r', encoding='utf-8') as f:
+                    events_data = json.load(f)
+            print(f"Found {len(events_data)} events in {folder_path}")  # Debug info
         except Exception as e:
             print(f"Error reading events file {events_file}: {e}")
             return

@@ -1,0 +1,9 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Événements bordeaux-machine-learning//Bordeaux Community Event
+ s//FR
+X-WR-CALDESC:Calendrier des événements de la communauté bordeaux-machin
+ e-learning
+X-WR-CALNAME:Événements bordeaux-machine-learning
+X-WR-TIMEZONE:Europe/Paris
+END:VCALENDAR

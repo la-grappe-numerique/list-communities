@@ -1,7 +1,7 @@
 # BordeauxJug ![Logo](./logo-bordeaux-jug.png ':size=100')
 
 
-<img src="https://www.lagrappenumerique.fr/bordeauxjug/session-ia-generative.jpeg" width="49%"> <img src="https://www.lagrappenumerique.fr/bordeauxjug/session-ia-gemini.jpeg" width="49%">
+<img src="https://www.lagrappenumerique.fr/bordeauxjug/session-ia-generative.jpeg" alt="Amphithéâtre vu du fond pendant une soirée du BordeauxJUG, le public face à l'écran de présentation" width="400" style="width: 49%"> <img src="https://www.lagrappenumerique.fr/bordeauxjug/session-ia-gemini.jpeg" alt="Deux intervenants devant le public, le programme de la soirée sur l'IA générative en Java affiché à l'écran" width="400" style="width: 49%">
 
 **BordeauxJUG**
 
