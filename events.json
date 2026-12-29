@@ -162,17 +162,6 @@
     ]
   },
   {
-    "title": "Et si on arrêtait de se mettre des barrières ?",
-    "date": "2026-11-24T18:30:00",
-    "url": "https://luma.com/l1dpia2c",
-    "description": "​1️⃣ INFOS PRATIQUES\n\n​📍AUBAY Bordeaux, 38 rue des Maraîchers 33800 Bordeaux\n🕡18h30 : Accueil des participant-e-s\n🎙 19h : Début des talks\n🗣️ 20h30 : Networking et échange\n👋 21h30 : Fin de soirée\nL’événement est gratuit, mais les places sont limitées : inscris-toi ici pour réserver la tienne !\n\n​2️⃣ AU PROGRAMME\n\n​« Postuler sans tout cocher » par Jessica Encinas\n« Vous ne voulez pas vraiment de feedback », par Vanessa Stchogoleff\n\n\nPlus d'informations sur l'évènement Luma !\n\n### S'agit-il d'un événement en ligne ?\n\nNo",
-    "location": "Aubay, 38 Rue des Maraîchers, 33800 Bordeaux",
-    "is_online": false,
-    "communities": [
-      "women-in-tech-bordeaux"
-    ]
-  },
-  {
     "title": "DataForGood Bordeaux - Hackathon : révéler les conflits d'intérêt dans la santé grâce aux données",
     "date": "2026-11-24T18:30:00",
     "url": "https://www.eventbrite.fr/e/hackathon-reveler-les-conflits-dinteret-dans-la-sante-grace-aux-donnees-tickets-2003211167527",
@@ -181,6 +170,17 @@
     "is_online": false,
     "communities": [
       "data-for-good"
+    ]
+  },
+  {
+    "title": "Et si on arrêtait de se mettre des barrières ?",
+    "date": "2026-11-24T18:30:00",
+    "url": "https://luma.com/l1dpia2c",
+    "description": "​1️⃣ INFOS PRATIQUES\n\n​📍AUBAY Bordeaux, 38 rue des Maraîchers 33800 Bordeaux\n🕡18h30 : Accueil des participant-e-s\n🎙 19h : Début des talks\n🗣️ 20h30 : Networking et échange\n👋 21h30 : Fin de soirée\nL’événement est gratuit, mais les places sont limitées : inscris-toi ici pour réserver la tienne !\n\n​2️⃣ AU PROGRAMME\n\n​« Postuler sans tout cocher » par Jessica Encinas\n« Vous ne voulez pas vraiment de feedback », par Vanessa Stchogoleff\n\n\nPlus d'informations sur l'évènement Luma !\n\n### S'agit-il d'un événement en ligne ?\n\nNo",
+    "location": "Aubay, 38 Rue des Maraîchers, 33800 Bordeaux",
+    "is_online": false,
+    "communities": [
+      "women-in-tech-bordeaux"
     ]
   },
   {
@@ -450,17 +450,6 @@
     ]
   },
   {
-    "title": "Dev With AI Meetup #19 @ OnePoint [Bordeaux]",
-    "date": "2026-09-22T19:00:00",
-    "url": "https://luma.com/dm19",
-    "description": "[⚠️ Inscription uniquement pour les participants en présentiel. Pour suivre le live stream, voir le lien plus bas 😉]\n\nAu programme de cette édition 👍\nNicolas Guérinet & Christophe Farges - Un projet, une IA : comment avons-nous fait équipe ?\n\nDe février à juin, plus de 600 commits, dont environ 80 % co-signés par une IA. Peut-on vraiment faire équipe avec elle ? Notre réponse est oui, mais ce qui l'a rendue utile n'est pas le modle, c'est le cadre qu'on a construit autour. Un cadre qu'on ne savait pas crire le premier jour.\n\n--\n\nSezen Leblay - Le cycle de développement à l’ère de lIA\n\nl’ère de l’IA, ce n’est pas seulement notre façon de coder qui évolue, mais aussi notre manière d’aborder les problèmes et de documenter notre travail. La communication est devenue plus essentielle que jamais, notamment pour inspirer confiance dans la qualité de ce que nous construisons. Dans cette présentation, nous verrons comment une quipe Datadog structure et partage son cycle de développement afin de mieux choisir o concentrer ses efforts.\n\n--\n\nJérémy Guilpin & Hugo Monfouga - STH : ras-le-bol de copier-coller vos skills dans votre entreprise ?\n\nVos équipes utilisent Claude Code, Copilot, Cursor ou Codex ? Vous avez sûrement vécu ça : un dev crée un skill utile, il le partage, et deux semaines plus tard 4 versions différentes circulent en Slack sans savoir laquelle fait foi. STH (Skills Transfer Hub) résout ce problème. Un outil qui distribue vos skills entre vos IDE, vos agents de chats afin de mieux partager vos skills au sein de vos équipes. On vous partage le pourquoi, le comment, et la roadmap.\n\nPas possible de venir en présentiel ? Le meetup sera également diffus en live streaming : https://www.youtube.com/watch?v=OUUo5xFKFFY activez la cloche pour ne pas le manquer ! 😉",
-    "location": "Onepoint Bordeaux - Transformation Digital, Cit Numérique, 2 Rue Marc Sangnier, 33130 Bègles, France",
-    "is_online": false,
-    "communities": [
-      "dev-with-ai"
-    ]
-  },
-  {
     "title": "15 ans de Kotlin 🎂",
     "date": "2026-09-22T19:00:00",
     "url": "https://www.eventbrite.fr/e/15-ans-de-kotlin-tickets-1994958612914",
@@ -469,6 +458,17 @@
     "is_online": false,
     "communities": [
       "bordeauxkt"
+    ]
+  },
+  {
+    "title": "Dev With AI Meetup #19 @ OnePoint [Bordeaux]",
+    "date": "2026-09-22T19:00:00",
+    "url": "https://luma.com/dm19",
+    "description": "[⚠️ Inscription uniquement pour les participants en présentiel. Pour suivre le live stream, voir le lien plus bas 😉]\n\nAu programme de cette édition 👍\nNicolas Guérinet & Christophe Farges - Un projet, une IA : comment avons-nous fait équipe ?\n\nDe février à juin, plus de 600 commits, dont environ 80 % co-signés par une IA. Peut-on vraiment faire équipe avec elle ? Notre réponse est oui, mais ce qui l'a rendue utile n'est pas le modle, c'est le cadre qu'on a construit autour. Un cadre qu'on ne savait pas crire le premier jour.\n\n--\n\nSezen Leblay - Le cycle de développement à l’ère de lIA\n\nl’ère de l’IA, ce n’est pas seulement notre façon de coder qui évolue, mais aussi notre manière d’aborder les problèmes et de documenter notre travail. La communication est devenue plus essentielle que jamais, notamment pour inspirer confiance dans la qualité de ce que nous construisons. Dans cette présentation, nous verrons comment une quipe Datadog structure et partage son cycle de développement afin de mieux choisir o concentrer ses efforts.\n\n--\n\nJérémy Guilpin & Hugo Monfouga - STH : ras-le-bol de copier-coller vos skills dans votre entreprise ?\n\nVos équipes utilisent Claude Code, Copilot, Cursor ou Codex ? Vous avez sûrement vécu ça : un dev crée un skill utile, il le partage, et deux semaines plus tard 4 versions différentes circulent en Slack sans savoir laquelle fait foi. STH (Skills Transfer Hub) résout ce problème. Un outil qui distribue vos skills entre vos IDE, vos agents de chats afin de mieux partager vos skills au sein de vos équipes. On vous partage le pourquoi, le comment, et la roadmap.\n\nPas possible de venir en présentiel ? Le meetup sera également diffus en live streaming : https://www.youtube.com/watch?v=OUUo5xFKFFY activez la cloche pour ne pas le manquer ! 😉",
+    "location": "Onepoint Bordeaux - Transformation Digital, Cit Numérique, 2 Rue Marc Sangnier, 33130 Bègles, France",
+    "is_online": false,
+    "communities": [
+      "dev-with-ai"
     ]
   },
   {
@@ -2033,16 +2033,6 @@
     ]
   },
   {
-    "title": "DataOps & MLOps : de la Qualité des Données à l’Impact Environnemental de l’IA",
-    "date": "2025-10-15T18:30:00",
-    "url": "https://www.meetup.com/bordeaux-aperops-dataops-mlops/events/311033035/?utm_medium=referral&utm_campaign=share-btn_savedevents_share_modal&utm_source=link&utm_version=v2",
-    "description": "### Événement Bordeaux ApérOps #2\n\nDescription :\nPour ce deuxième rendez-vous Bordeaux ApérOps, nous vous proposons une soirée double thématique autour de la data et de l’IA :\n\n### ⚙️dbt : Garantissez la Qualité de vos Données Grâce à des Tests Robustes\n\n🎤 Jérémy Nadal - Data Engineer @Ippon Technologies\n\n### 🪴 Comment estimer l'empreinte carbone d'un modèle d'IA de l'entraînement à la mise en production\n\n🎤 Sonia Tabti, PhD - Computer Vision & VLM Expert\n\n🍻 Comme toujours, échanges, retours d’expérience et convivialité autour d’un apéro !\nRejoignez-nous pour une soirée qui mêle rigueur technique et réflexion responsable, à l’image de la communauté DataOps & MLOps bordelaise.",
-    "is_online": false,
-    "communities": [
-      "aperops-dataops-mlops"
-    ]
-  },
-  {
     "title": "Bière Agile de Bordeaux",
     "date": "2025-10-15T18:30:00",
     "url": "https://www.linkedin.com/events/bi-reagiledebordeaux7380175331695087616/",
@@ -2051,6 +2041,16 @@
     "is_online": false,
     "communities": [
       "agile-bordeaux"
+    ]
+  },
+  {
+    "title": "DataOps & MLOps : de la Qualité des Données à l’Impact Environnemental de l’IA",
+    "date": "2025-10-15T18:30:00",
+    "url": "https://www.meetup.com/bordeaux-aperops-dataops-mlops/events/311033035/?utm_medium=referral&utm_campaign=share-btn_savedevents_share_modal&utm_source=link&utm_version=v2",
+    "description": "### Événement Bordeaux ApérOps #2\n\nDescription :\nPour ce deuxième rendez-vous Bordeaux ApérOps, nous vous proposons une soirée double thématique autour de la data et de l’IA :\n\n### ⚙️dbt : Garantissez la Qualité de vos Données Grâce à des Tests Robustes\n\n🎤 Jérémy Nadal - Data Engineer @Ippon Technologies\n\n### 🪴 Comment estimer l'empreinte carbone d'un modèle d'IA de l'entraînement à la mise en production\n\n🎤 Sonia Tabti, PhD - Computer Vision & VLM Expert\n\n🍻 Comme toujours, échanges, retours d’expérience et convivialité autour d’un apéro !\nRejoignez-nous pour une soirée qui mêle rigueur technique et réflexion responsable, à l’image de la communauté DataOps & MLOps bordelaise.",
+    "is_online": false,
+    "communities": [
+      "aperops-dataops-mlops"
     ]
   },
   {
@@ -2103,17 +2103,6 @@
     ]
   },
   {
-    "title": "Oser, malgré la peur : quand confiance et collectif deviennent moteurs",
-    "date": "2025-09-30T18:30:00",
-    "url": "https://luma.com/17u8ysfd",
-    "description": "**​1️⃣ INFO PRATIQUES**\n\n​📍 Ippon Technologies Bordeaux – 44 Allée de Tourny, 33000 Bordeaux\n🕡 18h30 : accueil\n🎙 19h : talks\n🍸 20h30 : échanges + cocktail (végé friendly)\n👋 21h30 : fin de soirée\n\n​L’événement est gratuit mais les places sont limitées : inscris-toi ici pour réserver la tienne !\n\n​\n\n**​2️⃣ PRÉSENTATIONS**\n\n​🎤 « Osez sortir de votre zone de confort, grâce à la confiance et au collectif » par Bérengère ALART\n\n​Et si cette rentrée était l’occasion d’oser le pas de côté ? Décider d'un changement structurant, changer de rôle, élargir son champ d’action, quitter l’expertise pour un leadership plus global.\nSortir de sa zone de confort peut faire peur. Pourtant, c’est souvent en osant ces transitions qu’on découvre de nouvelles forces, en cultivant la confiance – en soi, en les autres, et dans le collectif.\nDans ce talk, je partagerai le témoignage de mon parcours dans la tech et le monde associatif et surtout ce que j’ai appris en chemin : la confiance et le collectif comme fil rouge.\n\n​——\n\n​🎤 « J’ai peur de ne plus avoir peur » par Clara MAMET\n\n​On a tou(te)s peur de quelque chose : parler en public, prendre une décision difficile ou parfois simplement dire non. On nous parle de la surmonter, la dépasser, comme si cette peur était un obstacle et qu’une fois ce dernier franchi, elle disparaîtrait.\nÇa n’est pas si facile, car non, on ne supprime pas la peur, on apprend à danser avec. Et parfois, il faut l’admettre, elle a un meilleur rythme que nous.\nEt si cette peur, ce cœur qui bat un peu trop vite, ce cerveau qui chauffe, était en fait le signe que nous sommes exactement là où nous devons être : sur le point d’oser quelque chose qui compte ?\nQu’elles viennent du syndrome de l’imposteur, du regard des autres ou de la crainte d’échouer, je souhaite vous partager l’idée selon laquelle vos peurs ne sont pas un frein au quotidien mais un véritable moteur. Action !\n\n​\n\n**​3️⃣ A PROPOS DES INTERVENANTES**\n\n​👤 Bérengère ALART :\n\n​Après un parcours dans des entreprises tech d’envergure comme Google et Uber, Bérengère rejoint HelloAsso en 2020 en tant que Chief Product Officer, avant de prendre la direction des équipes Techniques en tant que CPTO, puis la Direction Générale récemment.\nConvaincue qu’innovation, performance et utilité sociale peuvent se conjuguer, Bérengère défend un modèle d’entreprise fondé sur la responsabilité collective, la confiance et l’engagement. Elle œuvre aujourd’hui à faire de HelloAsso un acteur clé de l’économie associative, en garantissant sa performance économique et en préservant une culture de travail profondément ancrée dans les valeurs de l’engagement.\nEn tant que plateforme digitale et solidaire au service des associations françaises, HelloAsso accompagne plus de 400 000 associations et 15 Millions de citoyens engagés partout en France, avec un modèle unique basé sur la contribution volontaire, et ambitionne de rendre l’engagement simple et accessible à toutes et tous, sans barrières techniques ni économiques.\n\n​——\n\n​👤 Clara MAMET :\n\n​Clara a 29 ans et travaille dans le secteur de l’événementiel. Passionnée par la sociologie, elle aime particulièrement explorer les peurs et comprendre comment elles façonnent les choix des individus.\nIl y a un an, elle a fait ses premiers pas dans la tech, un univers où elle a découvert à quel point le partage de connaissances et la transmission sont essentiels. Cette culture du collectif lui parle profondément, car elle pense qu’il est l’un des piliers pour s’épanouir pleinement.\nAujourd’hui, elle a la chance de pouvoir elle aussi partager ses recherches et réflexions à travers des conférences, toujours sur des sujets de relations intra et inter-personnelles.",
-    "location": "Ippon Technologies Bordeaux, 44 Allée de Tourny, 33000 Bordeaux, France",
-    "is_online": false,
-    "communities": [
-      "women-in-tech-bordeaux"
-    ]
-  },
-  {
     "title": "K8S, SaaS, Leadership, Qualité de code, Happiness - Le Tremplin Bordelais 2025",
     "date": "2025-09-30T18:30:00",
     "url": "https://www.meetup.com/fr-FR/craftsrecords/events/310781062",
@@ -2122,6 +2111,17 @@
     "is_online": false,
     "communities": [
       "bdx-io, agile-tour-bordeaux"
+    ]
+  },
+  {
+    "title": "Oser, malgré la peur : quand confiance et collectif deviennent moteurs",
+    "date": "2025-09-30T18:30:00",
+    "url": "https://luma.com/17u8ysfd",
+    "description": "**​1️⃣ INFO PRATIQUES**\n\n​📍 Ippon Technologies Bordeaux – 44 Allée de Tourny, 33000 Bordeaux\n🕡 18h30 : accueil\n🎙 19h : talks\n🍸 20h30 : échanges + cocktail (végé friendly)\n👋 21h30 : fin de soirée\n\n​L’événement est gratuit mais les places sont limitées : inscris-toi ici pour réserver la tienne !\n\n​\n\n**​2️⃣ PRÉSENTATIONS**\n\n​🎤 « Osez sortir de votre zone de confort, grâce à la confiance et au collectif » par Bérengère ALART\n\n​Et si cette rentrée était l’occasion d’oser le pas de côté ? Décider d'un changement structurant, changer de rôle, élargir son champ d’action, quitter l’expertise pour un leadership plus global.\nSortir de sa zone de confort peut faire peur. Pourtant, c’est souvent en osant ces transitions qu’on découvre de nouvelles forces, en cultivant la confiance – en soi, en les autres, et dans le collectif.\nDans ce talk, je partagerai le témoignage de mon parcours dans la tech et le monde associatif et surtout ce que j’ai appris en chemin : la confiance et le collectif comme fil rouge.\n\n​——\n\n​🎤 « J’ai peur de ne plus avoir peur » par Clara MAMET\n\n​On a tou(te)s peur de quelque chose : parler en public, prendre une décision difficile ou parfois simplement dire non. On nous parle de la surmonter, la dépasser, comme si cette peur était un obstacle et qu’une fois ce dernier franchi, elle disparaîtrait.\nÇa n’est pas si facile, car non, on ne supprime pas la peur, on apprend à danser avec. Et parfois, il faut l’admettre, elle a un meilleur rythme que nous.\nEt si cette peur, ce cœur qui bat un peu trop vite, ce cerveau qui chauffe, était en fait le signe que nous sommes exactement là où nous devons être : sur le point d’oser quelque chose qui compte ?\nQu’elles viennent du syndrome de l’imposteur, du regard des autres ou de la crainte d’échouer, je souhaite vous partager l’idée selon laquelle vos peurs ne sont pas un frein au quotidien mais un véritable moteur. Action !\n\n​\n\n**​3️⃣ A PROPOS DES INTERVENANTES**\n\n​👤 Bérengère ALART :\n\n​Après un parcours dans des entreprises tech d’envergure comme Google et Uber, Bérengère rejoint HelloAsso en 2020 en tant que Chief Product Officer, avant de prendre la direction des équipes Techniques en tant que CPTO, puis la Direction Générale récemment.\nConvaincue qu’innovation, performance et utilité sociale peuvent se conjuguer, Bérengère défend un modèle d’entreprise fondé sur la responsabilité collective, la confiance et l’engagement. Elle œuvre aujourd’hui à faire de HelloAsso un acteur clé de l’économie associative, en garantissant sa performance économique et en préservant une culture de travail profondément ancrée dans les valeurs de l’engagement.\nEn tant que plateforme digitale et solidaire au service des associations françaises, HelloAsso accompagne plus de 400 000 associations et 15 Millions de citoyens engagés partout en France, avec un modèle unique basé sur la contribution volontaire, et ambitionne de rendre l’engagement simple et accessible à toutes et tous, sans barrières techniques ni économiques.\n\n​——\n\n​👤 Clara MAMET :\n\n​Clara a 29 ans et travaille dans le secteur de l’événementiel. Passionnée par la sociologie, elle aime particulièrement explorer les peurs et comprendre comment elles façonnent les choix des individus.\nIl y a un an, elle a fait ses premiers pas dans la tech, un univers où elle a découvert à quel point le partage de connaissances et la transmission sont essentiels. Cette culture du collectif lui parle profondément, car elle pense qu’il est l’un des piliers pour s’épanouir pleinement.\nAujourd’hui, elle a la chance de pouvoir elle aussi partager ses recherches et réflexions à travers des conférences, toujours sur des sujets de relations intra et inter-personnelles.",
+    "location": "Ippon Technologies Bordeaux, 44 Allée de Tourny, 33000 Bordeaux, France",
+    "is_online": false,
+    "communities": [
+      "women-in-tech-bordeaux"
     ]
   },
   {
@@ -2202,7 +2202,7 @@
   {
     "title": "Soirée Serious Game",
     "date": "2025-09-16T18:30:00",
-    "url": "https://www.meetup.com/fr-FR/agile-bordeaux/events/309810368/",
+    "url": "https://www.meetup.com/agile-bordeaux/events/309810368/",
     "description": "Que diriez-vous d'une soirée Serious Game ?\nC'est exactement ce que nous vous proposons en partenariat avec Serious Gamers in Bordeaux (https://www.meetup.com/seriousgamers-bordeaux).\nPour cette belle occasion, c'est Capgemini qui nous accueille, et c'est Alain qui nous a concocté un atelier : **l'usine des animaux en briques**.\n\n_Notre usine fabrique des animaux en briques pour le plus grand plaisir des petits et des grands depuis plus de 50 ans.\nDepuis quelques temps nos clients trouvent que nos délais de fabrications sont trop importants. Et nous cherchons des solutions pour leur livrer plus vite leurs commandes.\nPour cela nous avons besoin d'un équipe de professionnels experts en assemblages de briques.\nToi qui lit cela : sauras tu relever le défi et nous sauver de la banqueroute ?\nNous désespérons de trouver une solution. Sera tu la bonne personne ?\nAu travers de la manipulation des briques LEGO nous allons explorer le flux et ces aléas pour en tirer de précieux enseignements qui nous aiderons certainement dans notre quotidien de professionnels_\n\nMais n'attendez pas plus : réservez dores et déjà votre soirée !\n\nOn vous attend donc le 16 septembre à 18h30, entrée D du bâtiment, 2ème étage.",
     "location": "Capgemini, 19 All. James Watt · MERIGNAC - Bâtiment D - 2e étage",
     "is_online": false,
@@ -2591,23 +2591,6 @@
     ]
   },
   {
-    "title": "Super-Apéro 2025",
-    "date": "2025-03-20T19:00:00+01:00",
-    "url": "https://www.meetup.com/bordeaux-php-meetup/events/306530360/",
-    "description": "Le 20 mars se tient **THE Super Apéro 2025** de l'AFUP 🎉\nCet événement a lieu dans plusieurs antennes de l’AFUP en même temps !Vous pouvez découvrir la liste en ligne ici : [https://afup.org/association/super-apero](https://afup.org/association/super-apero)\nAu programme :\n* Fêtez les 25 ans de l'AFUP et les 30 ans de PHP ! 🎉🎊* à boire 🍻🥤🍹* à manger 🍕🥙🥗* des discussions endiablés et super intéressantes 😄 🤓",
-    "is_online": false,
-    "venue": {
-      "name": "The Frog & Rosbif, Bordeaux",
-      "address": "23 Rue Ausone",
-      "city": "Bordeaux",
-      "country": "France"
-    },
-    "location": "23 Rue Ausone, Bordeaux",
-    "communities": [
-      "afup-bordeaux"
-    ]
-  },
-  {
     "title": "Elasticsearch Query Language: ES|QL",
     "date": "2025-03-20T19:00:00+01:00",
     "url": "https://www.meetup.com/bordeauxjug/events/306640938/",
@@ -2622,6 +2605,23 @@
     "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
     "communities": [
       "bordeauxjug"
+    ]
+  },
+  {
+    "title": "Super-Apéro 2025",
+    "date": "2025-03-20T19:00:00+01:00",
+    "url": "https://www.meetup.com/bordeaux-php-meetup/events/306530360/",
+    "description": "Le 20 mars se tient **THE Super Apéro 2025** de l'AFUP 🎉\nCet événement a lieu dans plusieurs antennes de l’AFUP en même temps !Vous pouvez découvrir la liste en ligne ici : [https://afup.org/association/super-apero](https://afup.org/association/super-apero)\nAu programme :\n* Fêtez les 25 ans de l'AFUP et les 30 ans de PHP ! 🎉🎊* à boire 🍻🥤🍹* à manger 🍕🥙🥗* des discussions endiablés et super intéressantes 😄 🤓",
+    "is_online": false,
+    "venue": {
+      "name": "The Frog & Rosbif, Bordeaux",
+      "address": "23 Rue Ausone",
+      "city": "Bordeaux",
+      "country": "France"
+    },
+    "location": "23 Rue Ausone, Bordeaux",
+    "communities": [
+      "afup-bordeaux"
     ]
   },
   {
@@ -3229,23 +3229,6 @@
     ]
   },
   {
-    "title": "#53 : StandAAArdisez vos tests & La goutte d'eau qui fait déborder le Cloud",
-    "date": "2024-09-26T19:00:00+02:00",
-    "url": "https://www.meetup.com/bordeaux-php-meetup/events/303353062/",
-    "description": "Fini les vacances d'été ! C'est le moment de se préparer pour la rentrée !\nPour l'occasion, nous aurons le plaisir d'accueillir 2 speakeurs•euses qui nous présenterons en avant première avant le grand jour au [Forum PHP 2024](https://event.afup.org/) leurs talks respectifs 🎉\nAvant la présentation des talks, rappelez-vous que le meetup se termine par un **apéro collaboratif** 🍻🍿**Merci d'apporter de quoi manger et boire tous ensemble !**Cet apéro est l'occasion idéale de rencontrer de nouvelles personnes et d'échanger autour de PHP et son écosystème.\nLa parole aux speakeurs•euses 📣\n**\\#\\#\\#\\# StandAAArdisez vos tests \\!**Par **Nerea Enrique**, ingénieure PHP chez **ekino**\n*Une bonne partie de notre travail consiste à lire et écrire des tests. Mais comment les unifier tout en gardant la maintenabilité et la robustesse ?**Une partie de la réponse pourrait bien se trouver dans le pattern AAA !*\n*Le pattern AAA (Arrange, Act, Assert) est une approche qui permet de structurer l’écriture de tests unitaires. Cela peut améliorer la qualité de notre code en nous forçant à écrire des tests concis et focalisés, ce qui rend le code plus facile à comprendre et à déboguer. Cependant, comme toute approche, le pattern AAA a aussi ses défis. Par exemple, il peut être difficile d’appliquer ce pattern dans des scénarios complexes.*\n*Voyons comment ce pattern peut simplifier notre écriture de tests !*\n**\\#\\#\\#\\# La goutte d’eau qui fait déborder le Cloud**Par **Julien Joye**, ingénieur PHP chez **ekino**\n*Vous déployez votre application Symfony bien architecturée en micro-services sur une infra kubernetes, trop bien !*\n*Mais avez-vous déjà essayé de faire tourner Drupal sur le même type d’infra ?*\n*Ça peut paraître trivial ; pourtant deux mentalités bien différentes viennent se confronter l’une à l’autre. Quand Drupal peut envoyer 800 requêtes SQL sur un cold start, ou faire transiter des téraoctets de données redis sur le réseau par mois, est-ce que k8s est toujours la solution ?*\n*Dans cette conférence, je vous fais un petit rappel de ce qu’est k8s, vous montre pourquoi Drupal (ou l’infra) peut devenir votre pire ennemi dans ce contexte, et comment éviter certains pièges.*",
-    "is_online": false,
-    "venue": {
-      "name": "HEMERA",
-      "address": "1 cours Xavier Arnozan, ",
-      "city": "Bordeaux",
-      "country": "France"
-    },
-    "location": "1 cours Xavier Arnozan, , Bordeaux",
-    "communities": [
-      "afup-bordeaux"
-    ]
-  },
-  {
     "title": "Design First : OpenApi et AsyncApi en action !",
     "date": "2024-09-26T19:00:00+02:00",
     "url": "https://www.meetup.com/bordeauxjug/events/303373620/",
@@ -3260,6 +3243,23 @@
     "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
     "communities": [
       "bordeauxjug"
+    ]
+  },
+  {
+    "title": "#53 : StandAAArdisez vos tests & La goutte d'eau qui fait déborder le Cloud",
+    "date": "2024-09-26T19:00:00+02:00",
+    "url": "https://www.meetup.com/bordeaux-php-meetup/events/303353062/",
+    "description": "Fini les vacances d'été ! C'est le moment de se préparer pour la rentrée !\nPour l'occasion, nous aurons le plaisir d'accueillir 2 speakeurs•euses qui nous présenterons en avant première avant le grand jour au [Forum PHP 2024](https://event.afup.org/) leurs talks respectifs 🎉\nAvant la présentation des talks, rappelez-vous que le meetup se termine par un **apéro collaboratif** 🍻🍿**Merci d'apporter de quoi manger et boire tous ensemble !**Cet apéro est l'occasion idéale de rencontrer de nouvelles personnes et d'échanger autour de PHP et son écosystème.\nLa parole aux speakeurs•euses 📣\n**\\#\\#\\#\\# StandAAArdisez vos tests \\!**Par **Nerea Enrique**, ingénieure PHP chez **ekino**\n*Une bonne partie de notre travail consiste à lire et écrire des tests. Mais comment les unifier tout en gardant la maintenabilité et la robustesse ?**Une partie de la réponse pourrait bien se trouver dans le pattern AAA !*\n*Le pattern AAA (Arrange, Act, Assert) est une approche qui permet de structurer l’écriture de tests unitaires. Cela peut améliorer la qualité de notre code en nous forçant à écrire des tests concis et focalisés, ce qui rend le code plus facile à comprendre et à déboguer. Cependant, comme toute approche, le pattern AAA a aussi ses défis. Par exemple, il peut être difficile d’appliquer ce pattern dans des scénarios complexes.*\n*Voyons comment ce pattern peut simplifier notre écriture de tests !*\n**\\#\\#\\#\\# La goutte d’eau qui fait déborder le Cloud**Par **Julien Joye**, ingénieur PHP chez **ekino**\n*Vous déployez votre application Symfony bien architecturée en micro-services sur une infra kubernetes, trop bien !*\n*Mais avez-vous déjà essayé de faire tourner Drupal sur le même type d’infra ?*\n*Ça peut paraître trivial ; pourtant deux mentalités bien différentes viennent se confronter l’une à l’autre. Quand Drupal peut envoyer 800 requêtes SQL sur un cold start, ou faire transiter des téraoctets de données redis sur le réseau par mois, est-ce que k8s est toujours la solution ?*\n*Dans cette conférence, je vous fais un petit rappel de ce qu’est k8s, vous montre pourquoi Drupal (ou l’infra) peut devenir votre pire ennemi dans ce contexte, et comment éviter certains pièges.*",
+    "is_online": false,
+    "venue": {
+      "name": "HEMERA",
+      "address": "1 cours Xavier Arnozan, ",
+      "city": "Bordeaux",
+      "country": "France"
+    },
+    "location": "1 cours Xavier Arnozan, , Bordeaux",
+    "communities": [
+      "afup-bordeaux"
     ]
   },
   {
@@ -11146,23 +11146,6 @@
     ]
   },
   {
-    "title": "Meetup hors-série : CQRS, FP, ES et DDD (Okiwi)",
-    "date": "2017-05-23T18:45:00+02:00",
-    "url": "https://www.meetup.com/bordeaux-php-meetup/events/239873606/",
-    "description": "Hello à tous, \nje voulais ici faire la promotion d'un meetup organisé par Okiwi, qui va traiter de \nCQRS, Fonctionnel, Event Sourcing & Domain Driven Design, présenté par Arnaud Lemaire : \nhttps://www.meetup.com/fr-FR/software-craftsmanship-bdx/events/239156476/\nLe descriptif complet est dans le lien - il s'agit d'une présentation qui permettra de prendre un peu de hauteur sur des concepts qui sortent des spécificités des langages, et que je vous promet être très intéressante !\nPour faciliter la gestion de l'événement, inscrivez-vous de préférence via le lien ci-dessus :) \nTrès bonne journée à tous,",
-    "is_online": false,
-    "venue": {
-      "name": "le node",
-      "address": "12 rue des Faussets",
-      "city": "Bordeaux",
-      "country": "France"
-    },
-    "location": "12 rue des Faussets, Bordeaux",
-    "communities": [
-      "afup-bordeaux"
-    ]
-  },
-  {
     "title": "CQRS, Fonctionnel, Event Sourcing & Domain Driven Design",
     "date": "2017-05-23T18:45:00+02:00",
     "url": "https://www.meetup.com/software-craftsmanship-bdx/events/239156476/",
@@ -11177,6 +11160,23 @@
     "location": "12 rue des Faussets, Bordeaux",
     "communities": [
       "okiwi"
+    ]
+  },
+  {
+    "title": "Meetup hors-série : CQRS, FP, ES et DDD (Okiwi)",
+    "date": "2017-05-23T18:45:00+02:00",
+    "url": "https://www.meetup.com/bordeaux-php-meetup/events/239873606/",
+    "description": "Hello à tous, \nje voulais ici faire la promotion d'un meetup organisé par Okiwi, qui va traiter de \nCQRS, Fonctionnel, Event Sourcing & Domain Driven Design, présenté par Arnaud Lemaire : \nhttps://www.meetup.com/fr-FR/software-craftsmanship-bdx/events/239156476/\nLe descriptif complet est dans le lien - il s'agit d'une présentation qui permettra de prendre un peu de hauteur sur des concepts qui sortent des spécificités des langages, et que je vous promet être très intéressante !\nPour faciliter la gestion de l'événement, inscrivez-vous de préférence via le lien ci-dessus :) \nTrès bonne journée à tous,",
+    "is_online": false,
+    "venue": {
+      "name": "le node",
+      "address": "12 rue des Faussets",
+      "city": "Bordeaux",
+      "country": "France"
+    },
+    "location": "12 rue des Faussets, Bordeaux",
+    "communities": [
+      "afup-bordeaux"
     ]
   },
   {
@@ -11559,23 +11559,6 @@
     ]
   },
   {
-    "title": "Python Bordeaux #7 : données géospatiales",
-    "date": "2017-03-23T19:00:00+01:00",
-    "url": "https://www.meetup.com/py-bdx/events/238293674/",
-    "description": "Nous accueillons pour ce meetup Yassine qui viendra nous parler de données géospatiales et de SIG (Système d'Information Géographique) en Python.\nFaisons du SIG avec Python !\nTravailler avec des données géolocalisées est une tâche difficile. En effet, entre apprendre la manipulation de logiciels propriétaires (pensez Arcgis) et trouver la meilleure façon de les intégrer à votre « stack » technologique actuelle n'est jamais facile. Heureusement, Python possède un ensemble de bibliothèques SIG qui rend le travail avec des données géolocalisées plus facile et agréable. Dans cette présentation, je vous montrerais rapidement les outils SIG qu’offre Python et comment s’en servir pour effectuer une analyse de données. Il y aura une démo interactive à la fin.\nLet’s do some GIS with Python!\nWorking with geolocated data can be a hard task. In fact, between learning proprietary software (think Arcgis) and finding the best way to integrate them with your current technology stack is no easy feat. Fortunately, Python has a complete GIS stack that makes working with geolocated data a breeze. In this talk, I will quickly present the Python GIS stack and how to use it to perform a simple data analysis. There will be a live demo at the end of the talk.\nUne présentation \"légère\" suivra sur le thème \"il existe une fonction pour ça !\". Et comme d'habitude, nous finirons par un apéro convivial !!",
-    "is_online": false,
-    "venue": {
-      "name": "Le Node",
-      "address": "12 rue des Faussets",
-      "city": "Bordeaux",
-      "country": "France"
-    },
-    "location": "12 rue des Faussets, Bordeaux",
-    "communities": [
-      "bordeaux-python-meetup"
-    ]
-  },
-  {
     "title": "TypeScript : dès lundi sur votre App Legacy",
     "date": "2017-03-23T19:00:00+01:00",
     "url": "https://www.meetup.com/bordeauxjug/events/238356406/",
@@ -11590,6 +11573,23 @@
     "location": "1 Avenue du Docteur Albert Schweitzer, Talence",
     "communities": [
       "bordeauxjug"
+    ]
+  },
+  {
+    "title": "Python Bordeaux #7 : données géospatiales",
+    "date": "2017-03-23T19:00:00+01:00",
+    "url": "https://www.meetup.com/py-bdx/events/238293674/",
+    "description": "Nous accueillons pour ce meetup Yassine qui viendra nous parler de données géospatiales et de SIG (Système d'Information Géographique) en Python.\nFaisons du SIG avec Python !\nTravailler avec des données géolocalisées est une tâche difficile. En effet, entre apprendre la manipulation de logiciels propriétaires (pensez Arcgis) et trouver la meilleure façon de les intégrer à votre « stack » technologique actuelle n'est jamais facile. Heureusement, Python possède un ensemble de bibliothèques SIG qui rend le travail avec des données géolocalisées plus facile et agréable. Dans cette présentation, je vous montrerais rapidement les outils SIG qu’offre Python et comment s’en servir pour effectuer une analyse de données. Il y aura une démo interactive à la fin.\nLet’s do some GIS with Python!\nWorking with geolocated data can be a hard task. In fact, between learning proprietary software (think Arcgis) and finding the best way to integrate them with your current technology stack is no easy feat. Fortunately, Python has a complete GIS stack that makes working with geolocated data a breeze. In this talk, I will quickly present the Python GIS stack and how to use it to perform a simple data analysis. There will be a live demo at the end of the talk.\nUne présentation \"légère\" suivra sur le thème \"il existe une fonction pour ça !\". Et comme d'habitude, nous finirons par un apéro convivial !!",
+    "is_online": false,
+    "venue": {
+      "name": "Le Node",
+      "address": "12 rue des Faussets",
+      "city": "Bordeaux",
+      "country": "France"
+    },
+    "location": "12 rue des Faussets, Bordeaux",
+    "communities": [
+      "bordeaux-python-meetup"
     ]
   },
   {
