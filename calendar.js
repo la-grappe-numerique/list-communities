@@ -21,6 +21,16 @@ function createGoogleMapsLink(location) {
     return `https://www.google.com/maps/search/?api=1&query=${encodedLocation}`;
 }
 
+// Escape a value before writing it into HTML
+function escapeHtml(value) {
+    return String(value).replace(/[&<>"']/g, character => `&#${character.charCodeAt(0)};`);
+}
+
+// Only web addresses can become links
+function isWebAddress(url) {
+    return /^\s*https?:\/\//i.test(url);
+}
+
 // Create community link with proper base URL handling
 function createCommunityLink(community) {
     if (!community) return null;
@@ -44,29 +54,28 @@ function formatCommunities(extendedProps) {
 
     // Handle array of communities
     if (extendedProps.communities && Array.isArray(extendedProps.communities)) {
-        return extendedProps.communities.map(community => {
-            const communityLink = createCommunityLink(community);
-            return communityLink 
-                ? `<a href="${communityLink}">${community}</a>`
-                : community;
-        }).join(' & ');
+        return extendedProps.communities.map(formatCommunity).join(' & ');
     }
 
     // Fallback for single community (backward compatibility)
-    const community = extendedProps.community || 'N/A';
+    return formatCommunity(extendedProps.community || 'N/A');
+}
+
+function formatCommunity(community) {
     const communityLink = createCommunityLink(community);
     return communityLink 
-        ? `<a href="${communityLink}">${community}</a>`
-        : community;
+        ? `<a href="${escapeHtml(communityLink)}">${escapeHtml(community)}</a>`
+        : escapeHtml(community ?? '');
 }
 
 // Create popover content with event details
 function createPopoverContent(event) {
     const mapsLink = createGoogleMapsLink(event.extendedProps.location);
+    const location = escapeHtml(event.extendedProps.location || '');
 
     return `
         <div class="event-details">
-            <div class="event-title">${event.title}</div>
+            <div class="event-title">${escapeHtml(event.title)}</div>
             <div class="event-info">
                 <i class="bi bi-calendar"></i> ${formatDateTime(event.extendedProps.rawDate)}
             </div>
@@ -75,13 +84,13 @@ function createPopoverContent(event) {
             </div>
             <div class="event-info">
                 <i class="bi bi-geo-alt"></i> Location: ${
-                    mapsLink && event.extendedProps.location
-                    ? `<a href="${mapsLink}" class="location-link" target="_blank">${event.extendedProps.location}</a>`
-                    : event.extendedProps.location || 'N/A'
+                    mapsLink && location
+                    ? `<a href="${mapsLink}" class="location-link" target="_blank">${location}</a>`
+                    : location || 'N/A'
                 }
             </div>
             ${event.url ? `
-                <a href="${event.url}" class="event-link" target="_blank">
+                <a href="${escapeHtml(event.url)}" class="event-link" target="_blank">
                     <i class="bi bi-calendar-check"></i> S'inscrire à l'événement
                 </a>
             ` : ''}
@@ -123,7 +132,7 @@ function loadCalendar() {
         // Setup event popovers
         eventDidMount: function(info) {
             const popover = new bootstrap.Popover(info.el, {
-                title: info.event.title,
+                title: escapeHtml(info.event.title),
                 content: createPopoverContent(info.event),
                 html: true,
                 trigger: 'click',
@@ -160,7 +169,8 @@ function loadCalendar() {
             const formattedEvents = events.map(event => ({
                 title: event.title,
                 start: event.date,  // FullCalendar will handle timezone conversion
-                url: event.url || null,
+                // An address which is not a web address is left out: no url key at all
+                ...(!event.url ? { url: null } : isWebAddress(event.url) ? { url: event.url } : {}),
                 extendedProps: {
                     communities: event.communities || [event.community],
                     location: event.location || '',

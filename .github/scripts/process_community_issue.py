@@ -9,6 +9,7 @@ import re
 current_dir = Path(os.path.dirname(os.path.abspath(__file__)))
 sys.path.append(str(current_dir))
 from utils.issue_parser import IssueParser
+from utils.texte_sur import en_ligne, paragraphes, texte
 
 def create_community_folder(repo, base_branch: str, community_data: Dict) -> tuple[str, str]:
     """Create a new branch and initialize community structure"""
@@ -66,18 +67,16 @@ def generate_readme(data: Dict) -> str:
     """Generate README.md content for the community"""
     social_links = []
     
-    if data.get('website'):
-        social_links.append(f"| 🌐 Site web | {data['website']} |")
-    if data.get('meetup_url'):
-        social_links.append(f"| 👥 Meetup | {data['meetup_url']} |")
-    if data.get('linkedin_url'):
-        social_links.append(f"| 💼 LinkedIn | {data['linkedin_url']} |")
-    if data.get('x/twitter_url'):
-        social_links.append(f"| 🐦 X/Twitter | {data['x/twitter_url']} |")
-    if data.get('mastodon_url'):
-        social_links.append(f"| 🐘 Mastodon | {data['mastodon_url']} |")
-    if data.get('bluesky_url'):
-        social_links.append(f"| ☁️ Bluesky | {data['bluesky_url']} |")
+    for field, label in (
+        ('website', '🌐 Site web'),
+        ('meetup_url', '👥 Meetup'),
+        ('linkedin_url', '💼 LinkedIn'),
+        ('x/twitter_url', '🐦 X/Twitter'),
+        ('mastodon_url', '🐘 Mastodon'),
+        ('bluesky_url', '☁️ Bluesky'),
+    ):
+        if data.get(field):
+            social_links.append(f"| {label} | {en_ligne(data[field])} |")
 
     # Get contacts from contact_persons field
     contact_text = data.get('contact_persons', '').strip()
@@ -85,12 +84,12 @@ def generate_readme(data: Dict) -> str:
     if contact_text:
         # Split on actual newlines and handle potential carriage returns
         contact_lines = [
-            f"| ✉️ {contact.strip()} |" 
+            f"| ✉️ {en_ligne(contact.strip())} |" 
             for contact in contact_text.split('\n') 
             if contact.strip()
         ]
 
-    readme = f"# {data['display_name']}\n\n"
+    readme = f"# {texte(data['display_name'])}\n\n"
     
     # Add contact and social info table if any information exists
     if contact_lines or social_links:
@@ -100,7 +99,7 @@ def generate_readme(data: Dict) -> str:
 
     # Add description if provided
     if data.get('description'):
-        readme += f"{data['description']}\n\n"
+        readme += f"{paragraphes(data['description'])}\n\n"
 
     # Add iCal info
     readme += (f"Le calendrier des évènements est disponible au format iCal.\n"
