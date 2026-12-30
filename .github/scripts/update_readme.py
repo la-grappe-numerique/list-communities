@@ -7,6 +7,11 @@ from collections import defaultdict
 from typing import List, Dict, Optional
 import re
 
+import os,sys
+current_dir = Path(os.path.dirname(os.path.abspath(__file__)))
+sys.path.append(str(current_dir))
+from utils.texte_sur import adresse, texte
+
 class ReadmeUpdater:
     """Updates README files with event information"""
     
@@ -63,7 +68,10 @@ class ReadmeUpdater:
         date = self.parse_date(event['date'])
         formatted_date = self.format_date_for_display(date)
         location = event.get('location', 'Online' if event.get('is_online') else 'TBD')
-        return f"| {formatted_date} | {event['title']} | {location} | {event['url']} |"
+        url = event['url']
+        if url:
+            url = adresse(url) or texte(url)
+        return f"| {formatted_date} | {texte(event['title'])} | {texte(location)} | {url} |"
 
     def format_event_row_global(self, event: Dict) -> str:
         """Format event for global README table"""
@@ -79,16 +87,29 @@ class ReadmeUpdater:
                 key=lambda x: (not x['primary'], x['name'])
             )
             community_links = [
-                f"[{comm['name']}]({comm['name']}/)"
+                self.format_community_link(comm['name'])
                 for comm in sorted_communities
             ]
             community_cell = ' & '.join(community_links)
         else:
             # Backward compatibility for single community events
             community = event.get('community', '')
-            community_cell = f"[{community}]({community}/)"
+            community_cell = self.format_community_link(community)
 
-        return f"| {formatted_date} | {community_cell} | [{event['title']}]({event['url']}) | {location} |"
+        title = texte(event['title'])
+        url = event['url']
+        if url:
+            url = adresse(url, dans_un_lien=True)
+        # An address which is not a web address gives no link
+        event_cell = title if url is None and event['url'] else f"[{title}]({url})"
+
+        return f"| {formatted_date} | {community_cell} | {event_cell} | {texte(location)} |"
+
+    def format_community_link(self, community: str) -> str:
+        """Link to a community folder, plain text if the name is not a folder name"""
+        if re.fullmatch(r"[\w-]*", str(community)):
+            return f"[{community}]({community}/)"
+        return texte(community)
 
     def group_events_by_year(self, events: List[Dict]) -> Dict[int, List[Dict]]:
         """Group events by year"""
@@ -150,7 +171,7 @@ class ReadmeUpdater:
             if re.search(marker_pattern, current_content, re.DOTALL):
                 new_content = re.sub(
                     marker_pattern,
-                    "<!-- EVENTS:START -->\n" + full_content + "<!-- EVENTS:END -->",
+                    lambda _: "<!-- EVENTS:START -->\n" + full_content + "<!-- EVENTS:END -->",
                     current_content,
                     flags=re.DOTALL
                 )
@@ -189,7 +210,7 @@ class ReadmeUpdater:
         pattern = r"<!-- ALL-EVENTS-LIST:START -->.*?<!-- ALL-EVENTS-LIST:END -->"
         new_content = re.sub(
             pattern,
-            "<!-- ALL-EVENTS-LIST:START -->\n" + events_table + "\n<!-- ALL-EVENTS-LIST:END -->",
+            lambda _: "<!-- ALL-EVENTS-LIST:START -->\n" + events_table + "\n<!-- ALL-EVENTS-LIST:END -->",
             content,
             flags=re.DOTALL
         )

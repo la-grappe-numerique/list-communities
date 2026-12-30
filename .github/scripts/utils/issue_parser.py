@@ -13,22 +13,7 @@ class IssueParser:
             'Description': 'description',
             'Community': 'community',
             'Location': 'location',
-            'Is this an online event?': 'is_this_an_online_event'
-        },
-        'community': {
-            'Community name (as folder name)': 'community_name',
-            'Display name': 'display_name',
-            'Contact persons': 'contact_persons',
-            'Website': 'website',
-            'Meetup URL': 'meetup_url',
-            'LinkedIn URL': 'linkedin_url',
-            'X/Twitter URL': 'x/twitter_url',
-            'Mastodon URL': 'mastodon_url',
-            'Bluesky URL': 'bluesky_url',
-            'Event source': 'event_source',
-            'Event statuses to sync': 'event_statuses_to_sync',
-            'Description': 'description',
-            'Additional information': 'additional_information'
+            "S'agit-il d'un événement en ligne ?": 'is_this_an_online_event'
         }
     }
 
@@ -39,7 +24,7 @@ class IssueParser:
         
         Args:
             body: The issue body text to parse
-            issue_type: Type of issue to parse ('event' or 'community')
+            issue_type: Type of issue to parse ('event')
         
         Returns:
             Dictionary containing the parsed form data
@@ -62,9 +47,6 @@ class IssueParser:
         def is_new_field(line: str) -> bool:
             """Check if a line is a new field header"""
             if not line.startswith('### '):
-                return False
-            # Skip confirmation section for community issues
-            if line.strip('# ').lower() == 'confirmation':
                 return False
             # Check if field exists in mappings
             field = line.replace('### ', '').strip()

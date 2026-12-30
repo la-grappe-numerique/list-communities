@@ -38,9 +38,28 @@
 
     <!-- Configuration Docsify -->
     <script>
+        // La recherche affiche le texte des fiches tel qu'il est écrit : les codes numériques (&#91;) y
+        // sont d'abord rendus en signes. Seule la recherche lit par window.Docsify.get (les pages non),
+        // et elle neutralise elle-même le HTML de ce qu'elle affiche.
+        function rendreLesSignesALaRecherche() {
+            const lire = window.Docsify && window.Docsify.get;
+            if (typeof lire !== 'function') {
+                return;
+            }
+            // Une seule passe. Dans un tableau, la barre verticale reste échappée pour ne pas couper la case.
+            const decoder = (texte) => typeof texte !== 'string' ? texte : texte.replace(/&#(\d{2,3});/g,
+                (code, n) => n === '124' ? '\\|' : String.fromCharCode(Number(n)));
+            window.Docsify.get = function () {
+                const requete = lire.apply(this, arguments);
+                return {
+                    then: (succes, echec) => requete.then((texte, opt) => succes(decoder(texte), opt), echec),
+                    abort: requete.abort
+                };
+            };
+        }
+
         window.$docsify = {
             name: 'La Grappe Numerique',
-            repo: 'la-grappe-numerique/list-communities',
             homepage: 'https://raw.githubusercontent.com/la-grappe-numerique/list-communities/main/README.md',
             search: ['/'],
             // Une adresse de communauté sans barre finale (#/staff42) ouvre la page de son dossier (#/staff42/)
@@ -50,6 +69,7 @@
             executeScript: true,
             plugins: [
                 function(hook) {
+                    hook.init(rendreLesSignesALaRecherche);
                     hook.doneEach(function() {
                         const calendarEl = document.getElementById('calendar');
                         if (calendarEl) {

@@ -11,6 +11,15 @@ sys.path.append(str(current_dir))
 from utils.event_matcher import EventMatcher
 from utils.issue_parser import IssueParser
 
+ROOT_DIR = current_dir.parents[1]
+
+def known_communities() -> set:
+    """Names of the community folders of the repository"""
+    return {
+        readme.parent.name for readme in ROOT_DIR.glob('*/README.md')
+        if not readme.parent.name.startswith('.') and readme.parent.name not in ['docs', 'template']
+    }
+
 def validate_event_data(data: dict) -> tuple[bool, str]:
     """Validate the event data"""
     required_fields = ['event_title', 'event_date', 'event_url', 'community', 'location']
@@ -19,6 +28,10 @@ def validate_event_data(data: dict) -> tuple[bool, str]:
     for field in required_fields:
         if field not in data or not data[field]:
             return False, f"Missing required field: {field}"
+
+    # The community names a folder of the repository: only existing ones
+    if data['community'] not in known_communities():
+        return False, "Unknown community: use the folder name of an existing community"
 
     # Validate date format
     try:
