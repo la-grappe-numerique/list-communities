@@ -13,7 +13,7 @@ class IssueParser:
             'Description': 'description',
             'Community': 'community',
             'Location': 'location',
-            'Is this an online event?': 'is_this_an_online_event'
+            "S'agit-il d'un événement en ligne ?": 'is_this_an_online_event'
         }
     }
 
