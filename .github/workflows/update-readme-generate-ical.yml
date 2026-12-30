@@ -25,6 +25,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Setup locale
         run: |
@@ -39,7 +40,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          python -m pip install --upgrade pip
+          python -m pip install --upgrade pip==26.3.1
           pip install -r requirements.txt
 
       - name: Run iCal generator script
@@ -64,8 +65,14 @@ jobs:
         run: |
           git diff --staged --quiet || echo "has_changes=true" >> $GITHUB_OUTPUT
 
-      - name: Commit and push if there are changes
+      - name: Commit if there are changes
         if: steps.check_changes.outputs.has_changes == 'true'
         run: |
           git commit -m "Update iCal files and READMEs"
-          git push
+
+      - name: Push changes
+        if: steps.check_changes.outputs.has_changes == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}" "HEAD:${GITHUB_REF}"
