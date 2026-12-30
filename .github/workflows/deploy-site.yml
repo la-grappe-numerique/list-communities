@@ -22,6 +22,11 @@ on:
   # Allow manual trigger
   workflow_dispatch:
 
+# One publication at a time: the next one waits, the running one is never cancelled
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
