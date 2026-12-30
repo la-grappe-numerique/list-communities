@@ -1,5 +1,14 @@
 [
   {
+    "title": "Essai du robot, ne pas merger",
+    "date": "2027-01-15T18:30:00",
+    "url": "https://www.lagrappenumerique.fr",
+    "description": "Essai technique, sera fermé aussitôt\n\n### S'agit-il d'un événement en ligne ?\n\nNo",
+    "community": "grappe-numerique",
+    "location": "Bordeaux",
+    "is_online": false
+  },
+  {
     "title": "Soirée de lancement de la grappe numérique",
     "date": "2025-09-10T18:30:00",
     "url": "https://www.linkedin.com/events/7361051227616362499/",
