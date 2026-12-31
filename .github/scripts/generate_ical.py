@@ -114,14 +114,30 @@ class ICalendarGenerator:
     def announces_calendar(folder_path: Path) -> bool:
         """Tell whether the community page links to its own events.ics"""
         readme = folder_path / 'README.md'
-        return readme.exists() and f"/{folder_path.name}/events.ics" in readme.read_text(encoding='utf-8')
+        try:
+            return readme.exists() and f"/{folder_path.name}/events.ics" in readme.read_text(encoding='utf-8')
+        except UnicodeDecodeError as e:
+            print(f"Error reading {readme}, not in UTF-8: {e}")
+            return False
+
+    @staticmethod
+    def has_published_events(folder_path: Path) -> bool:
+        """Tell whether the calendar already published for the community contains events"""
+        calendar_file = folder_path / 'events.ics'
+        return calendar_file.exists() and b'BEGIN:VEVENT' in calendar_file.read_bytes()
 
     def process_community_folder(self, folder_path: Path, global_calendar: Calendar) -> None:
         """Process a community folder and create its calendar"""
         events_file = folder_path / 'events.json'
-        if not events_file.exists() and not self.announces_calendar(folder_path):
-            return
-            
+        if not events_file.exists():
+            announced = self.announces_calendar(folder_path)
+            if self.has_published_events(folder_path):
+                # The events file is lost: never replace a filled calendar by an empty one
+                print(f"Error: {events_file} is missing, the published calendar is kept as is")
+                return
+            if not announced:
+                return
+
         # Read events (none yet: the announced calendar is written empty)
         try:
             events_data = []
