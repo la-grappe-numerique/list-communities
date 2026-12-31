@@ -20,9 +20,9 @@ Notre objectif : partager expériences et bonnes pratiques autour de l’IA gén
 
 | Date | Event | Location | Link |
 |------|--------|----------|------|
-| Mardi 01 décembre 2026 à 19:00 | Dev With AI Meetup #20 @ Mirakl [Bordeaux] | Mirakl Bordeaux, Cité Mondiale, 23 Parvis des Chartrons, 33000 Bordeaux | https://luma.com/dm24 |
-| Mardi 22 septembre 2026 à 19:00 | Dev With AI Meetup #19 @ OnePoint [Bordeaux] | Onepoint Bordeaux - Transformation Digital, Cit Numérique, 2 Rue Marc Sangnier, 33130 Bègles, France | https://luma.com/dm19 |
-| Mercredi 01 juillet 2026 à 19:00 | Dev With AI Meetup #16 @ Cap Sciences [Bordeaux] | Cap Sciences, Hangar 20, Quai de Bacalan, 33300 Bordeaux, France | https://luma.com/dm16 |
+| Mardi 01 décembre 2026 à 19:00 | Dev With AI Meetup #20 @ Mirakl &#91;Bordeaux&#93; | Mirakl Bordeaux, Cité Mondiale, 23 Parvis des Chartrons, 33000 Bordeaux | https://luma.com/dm24 |
+| Mardi 22 septembre 2026 à 19:00 | Dev With AI Meetup #19 @ OnePoint &#91;Bordeaux&#93; | Onepoint Bordeaux - Transformation Digital, Cit Numérique, 2 Rue Marc Sangnier, 33130 Bègles, France | https://luma.com/dm19 |
+| Mercredi 01 juillet 2026 à 19:00 | Dev With AI Meetup #16 @ Cap Sciences &#91;Bordeaux&#93; | Cap Sciences, Hangar 20, Quai de Bacalan, 33300 Bordeaux, France | https://luma.com/dm16 |
 </details>
 
 <details>

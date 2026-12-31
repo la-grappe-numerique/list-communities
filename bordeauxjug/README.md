@@ -47,7 +47,7 @@ Voici son URL : [https://www.lagrappenumerique.fr/bordeauxjug/events.ics](/borde
 | Jeudi 20 novembre 2025 à 18:50 | Spring Boot: Chapitre 4 | TBD | https://bordeauxjug.org/meetings/20251120-Spring_Boot__Chapitre_4 |
 | Jeudi 16 octobre 2025 à 19:00 | Karate Connect : votre partenaire de combat dans l’arène des tests API | TBD | https://www.meetup.com/bordeauxjug/events/311318217/ |
 | Jeudi 12 juin 2025 à 19:00 | Les super pouvoirs du package java.util.function | TBD | https://www.bordeauxjug.org/ |
-| Jeudi 20 mars 2025 à 19:00 | Elasticsearch Query Language: ES|QL | 1 Avenue du Docteur Albert Schweitzer, Talence | https://www.meetup.com/bordeauxjug/events/306640938/ |
+| Jeudi 20 mars 2025 à 19:00 | Elasticsearch Query Language: ES&#124;QL | 1 Avenue du Docteur Albert Schweitzer, Talence | https://www.meetup.com/bordeauxjug/events/306640938/ |
 | Jeudi 13 mars 2025 à 19:00 | Assemblée Générales 2025 | 1 Avenue du Docteur Albert Schweitzer, Talence | https://www.meetup.com/bordeauxjug/events/306640736/ |
 | Jeudi 13 février 2025 à 19:00 | Tabby & Continue.dev : la dream team pour un IA coding assistant | 1 Avenue du Docteur Albert Schweitzer, Talence | https://www.meetup.com/bordeauxjug/events/306028825/ |
 | Jeudi 16 janvier 2025 à 19:00 | Optimisation des images Docker Java avec Jdeps, Jlink et les layers Docker | 1 Avenue du Docteur Albert Schweitzer, Talence | https://www.meetup.com/bordeauxjug/events/305522695/ |

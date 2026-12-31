@@ -20,7 +20,7 @@ Voici son URL : [https://www.lagrappenumerique.fr/aws-bordeaux/events.ics](/aws-
 
 | Date | Event | Location | Link |
 |------|--------|----------|------|
-| Mercredi 04 février 2026 à 18:30 | Meetup AWS re:Invent re:Cap 2025 | Betclic Group 117 Quai de Bacalan Bordeaux, Nouvelle-Aquitaine 33300, Bordeaux | https://www.meetup.com/bordeaux-amazon-web-services/events/313077203/ |
+| Mercredi 04 février 2026 à 18:30 | Meetup AWS re&#58;Invent re&#58;Cap 2025 | Betclic Group 117 Quai de Bacalan Bordeaux, Nouvelle-Aquitaine 33300, Bordeaux | https://www.meetup.com/bordeaux-amazon-web-services/events/313077203/ |
 </details>
 
 <details>
@@ -30,7 +30,7 @@ Voici son URL : [https://www.lagrappenumerique.fr/aws-bordeaux/events.ics](/aws-
 |------|--------|----------|------|
 | Jeudi 09 octobre 2025 à 18:00 | AWS GameDay Francophone 2025 - Going serverless | TBD | https://www.meetup.com/bordeaux-amazon-web-services/events/311306392/ |
 | Lundi 15 septembre 2025 à 18:30 | Meetup AWS de rentrée : entre IA, développement et créativité | TBD | https://www.meetup.com/bordeaux-amazon-web-services/events/310813673/ |
-| Jeudi 20 février 2025 à 18:30 | Meetup AWS re:Invent re:Cap | Betclic Group 117 Quai de Bacalan Bordeaux, Nouvelle-Aquitaine 33300, Bordeaux | https://www.meetup.com/bordeaux-amazon-web-services/events/306133089/ |
+| Jeudi 20 février 2025 à 18:30 | Meetup AWS re&#58;Invent re&#58;Cap | Betclic Group 117 Quai de Bacalan Bordeaux, Nouvelle-Aquitaine 33300, Bordeaux | https://www.meetup.com/bordeaux-amazon-web-services/events/306133089/ |
 </details>
 
 <details>
@@ -46,7 +46,7 @@ Voici son URL : [https://www.lagrappenumerique.fr/aws-bordeaux/events.ics](/aws-
 
 | Date | Event | Location | Link |
 |------|--------|----------|------|
-| Mercredi 11 mai 2022 à 19:00 | [Présentiel !] Meetup AWS Bordeaux #8 | 132 Rue Fondaudège, Bordeaux | https://www.meetup.com/bordeaux-amazon-web-services/events/285568376/ |
+| Mercredi 11 mai 2022 à 19:00 | &#91;Présentiel !&#93; Meetup AWS Bordeaux #8 | 132 Rue Fondaudège, Bordeaux | https://www.meetup.com/bordeaux-amazon-web-services/events/285568376/ |
 </details>
 
 <details>
@@ -61,14 +61,14 @@ Voici son URL : [https://www.lagrappenumerique.fr/aws-bordeaux/events.ics](/aws-
 | Mercredi 19 mai 2021 à 18:30 | Meetup virtuel AWS #8 - La gestion de la scalabilité et des pics de charge | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/278017587/ |
 | Mercredi 31 mars 2021 à 18:00 | Meetup Special - Participez à une expérience d'apprentissage entre pairs | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/277242569/ |
 | Mardi 30 mars 2021 à 09:00 | AWS Community Day France | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/277030683/ |
-| Jeudi 28 janvier 2021 à 17:00 | AWS re:Invent 20 re:Cap - résumé des résumés pour les décideurs IT | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/275581480/ |
-| Mercredi 27 janvier 2021 à 17:00 | AWS re:Invent 20 re:Cap - Informatique industrielle & technologies émergentes | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/275581471/ |
-| Mardi 26 janvier 2021 à 17:00 | AWS re:Invent 20 re:Cap - pour les responsables de la sécurité | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/275581452/ |
-| Lundi 25 janvier 2021 à 17:00 | AWS re:Invent 20 re:Cap - pour les administrateurs/trices de systèmes | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/275581450/ |
-| Jeudi 21 janvier 2021 à 17:00 | AWS re:Invent 20 re:Cap - pour les développeurs / euses | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/275581443/ |
-| Mercredi 20 janvier 2021 à 17:00 | AWS re:Invent 20 re:Cap - pour les ingénieurs de données (AIML) | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/275581433/ |
-| Mardi 19 janvier 2021 à 17:00 | AWS re:Invent 20 re:Cap - pour les analystes de données | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/275581425/ |
-| Lundi 18 janvier 2021 à 17:00 | AWS re:Invent 20 re:Cap - pour les architectes IT | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/275581417/ |
+| Jeudi 28 janvier 2021 à 17:00 | AWS re&#58;Invent 20 re&#58;Cap - résumé des résumés pour les décideurs IT | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/275581480/ |
+| Mercredi 27 janvier 2021 à 17:00 | AWS re&#58;Invent 20 re&#58;Cap - Informatique industrielle & technologies émergentes | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/275581471/ |
+| Mardi 26 janvier 2021 à 17:00 | AWS re&#58;Invent 20 re&#58;Cap - pour les responsables de la sécurité | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/275581452/ |
+| Lundi 25 janvier 2021 à 17:00 | AWS re&#58;Invent 20 re&#58;Cap - pour les administrateurs/trices de systèmes | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/275581450/ |
+| Jeudi 21 janvier 2021 à 17:00 | AWS re&#58;Invent 20 re&#58;Cap - pour les développeurs / euses | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/275581443/ |
+| Mercredi 20 janvier 2021 à 17:00 | AWS re&#58;Invent 20 re&#58;Cap - pour les ingénieurs de données (AIML) | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/275581433/ |
+| Mardi 19 janvier 2021 à 17:00 | AWS re&#58;Invent 20 re&#58;Cap - pour les analystes de données | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/275581425/ |
+| Lundi 18 janvier 2021 à 17:00 | AWS re&#58;Invent 20 re&#58;Cap - pour les architectes IT | Online | https://www.meetup.com/bordeaux-amazon-web-services/events/275581417/ |
 </details>
 
 <details>
@@ -102,7 +102,7 @@ Voici son URL : [https://www.lagrappenumerique.fr/aws-bordeaux/events.ics](/aws-
 
 | Date | Event | Location | Link |
 |------|--------|----------|------|
-| Jeudi 19 décembre 2019 à 19:00 | Meetup AWS Bordeaux #6 - re:Invent 2019 re:Cap | 16 Rue Théodore Blanc, Bruges | https://www.meetup.com/bordeaux-amazon-web-services/events/265659080/ |
+| Jeudi 19 décembre 2019 à 19:00 | Meetup AWS Bordeaux #6 - re&#58;Invent 2019 re&#58;Cap | 16 Rue Théodore Blanc, Bruges | https://www.meetup.com/bordeaux-amazon-web-services/events/265659080/ |
 | Jeudi 17 octobre 2019 à 19:00 | Meetup AWS Bordeaux #5 - Architectures modernes & Serverless | 132 Rue Fondaudège, Bordeaux | https://www.meetup.com/bordeaux-amazon-web-services/events/265467974/ |
 | Jeudi 13 juin 2019 à 19:00 | Meetup AWS Bordeaux #4 - Retours d'expériences AT Internet & Betclic | 16 Rue Théodore Blanc, Bruges | https://www.meetup.com/bordeaux-amazon-web-services/events/261322618/ |
 | Jeudi 09 mai 2019 à 19:30 | Meetup AWS Bordeaux #3 - Les piliers de l'observabilité appliqués au Serverless | 132 Rue Fondaudège, Bordeaux | https://www.meetup.com/bordeaux-amazon-web-services/events/260941625/ |

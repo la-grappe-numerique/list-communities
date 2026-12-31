@@ -97,8 +97,8 @@ Voici son URL : [https://www.lagrappenumerique.fr/bordeauxjs/events.ics](/bordea
 
 | Date | Event | Location | Link |
 |------|--------|----------|------|
-| Jeudi 26 novembre 2020 à 19:00 | [LIVE] Des channels Go en JS ? Inutile donc indispensable ! | Online | https://www.meetup.com/bordeauxjs/events/274509520/ |
-| Mardi 21 avril 2020 à 19:00 | [LIVE] Monorepo et JavaScript : à la découverte de NX | Online | https://www.meetup.com/bordeauxjs/events/270063441/ |
+| Jeudi 26 novembre 2020 à 19:00 | &#91;LIVE&#93; Des channels Go en JS ? Inutile donc indispensable ! | Online | https://www.meetup.com/bordeauxjs/events/274509520/ |
+| Mardi 21 avril 2020 à 19:00 | &#91;LIVE&#93; Monorepo et JavaScript : à la découverte de NX | Online | https://www.meetup.com/bordeauxjs/events/270063441/ |
 | Mardi 18 février 2020 à 19:00 | Build the future with Typescript and NestJS | 12 rue des faussets, Bordeaux | https://www.meetup.com/bordeauxjs/events/267901148/ |
 </details>
 

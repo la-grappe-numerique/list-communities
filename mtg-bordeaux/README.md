@@ -26,11 +26,11 @@ Voici son URL : [https://www.lagrappenumerique.fr/mtg-bordeaux/events.ics](/mtg-
 
 | Date | Event | Location | Link |
 |------|--------|----------|------|
-| Jeudi 08 octobre 2026 à 18:30 | GitHub Copilot Dev Days | Bordeaux | 55 Cours Georges Clemenceau, Bordeaux | https://luma.com/grtkilkz |
-| Jeudi 08 octobre 2026 à 18:30 | GitHub Copilot Dev Days | Bordeaux | 55 Cours Georges Clemenceau, Bordeaux | https://www.meetup.com/mtg-bordeaux/events/316642284/ |
+| Jeudi 08 octobre 2026 à 18:30 | GitHub Copilot Dev Days &#124; Bordeaux | 55 Cours Georges Clemenceau, Bordeaux | https://luma.com/grtkilkz |
+| Jeudi 08 octobre 2026 à 18:30 | GitHub Copilot Dev Days &#124; Bordeaux | 55 Cours Georges Clemenceau, Bordeaux | https://www.meetup.com/mtg-bordeaux/events/316642284/ |
 | Jeudi 02 juillet 2026 à 18:30 | Data & IA sous contrôle | 235 rue Judaïque, Bordeaux | https://www.meetup.com/mtg-bordeaux/events/315181282/ |
-| Lundi 08 juin 2026 à 17:30 | Microsoft Build 2026 //localhost:bordeaux | 353 Boulevard du Président Wilson 7ème étage, Bordeaux | https://www.meetup.com/mtg-bordeaux/events/314984774/ |
-| Jeudi 30 avril 2026 à 18:00 | GitHub Copilot Dev Days | Bordeaux | 55 Cours Georges Clemenceau, Bordeaux | https://www.meetup.com/mtg-bordeaux/events/314271013/ |
+| Lundi 08 juin 2026 à 17:30 | Microsoft Build 2026 //localhost&#58;bordeaux | 353 Boulevard du Président Wilson 7ème étage, Bordeaux | https://www.meetup.com/mtg-bordeaux/events/314984774/ |
+| Jeudi 30 avril 2026 à 18:00 | GitHub Copilot Dev Days &#124; Bordeaux | 55 Cours Georges Clemenceau, Bordeaux | https://www.meetup.com/mtg-bordeaux/events/314271013/ |
 | Mercredi 04 février 2026 à 18:00 | IA : Productivité, Données et réalité | 353 Boulevard du Président Wilson 7ème étage, Bordeaux | https://www.meetup.com/mtg-bordeaux/events/312868461/ |
 | Jeudi 08 janvier 2026 à 18:30 | MTG x GitHub x JUG x Betclic #8 | 117 Quai de Bacalan, Bordeaux | https://www.meetup.com/mtg-bordeaux/events/312635439/ |
 </details>
@@ -41,9 +41,9 @@ Voici son URL : [https://www.lagrappenumerique.fr/mtg-bordeaux/events.ics](/mtg-
 | Date | Event | Location | Link |
 |------|--------|----------|------|
 | Lundi 29 septembre 2025 à 18:00 | VS Code Dev Days Bordeaux | TBD | https://www.meetup.com/mtg-bordeaux/events/310407674 |
-| Mardi 03 juin 2025 à 18:30 | Meetup MTG:Bordeaux #7 | TBD | https://www.meetup.com/mtg-bordeaux/events/307780893/?utm_medium=email&utm_campaign=group-new-rsvps |
-| Jeudi 10 avril 2025 à 18:30 | Meetup MTG:Bordeaux #6 | 198 Av. du Haut Lévêque, 33600 Pessac, Pessac | https://www.meetup.com/mtg-bordeaux/events/306572236/ |
-| Jeudi 06 février 2025 à 18:30 | Meetup MTG:Bordeaux #5 | 5 Rue de Condé, Bordeaux | https://www.meetup.com/mtg-bordeaux/events/305136888/ |
+| Mardi 03 juin 2025 à 18:30 | Meetup MTG&#58;Bordeaux #7 | TBD | https://www.meetup.com/mtg-bordeaux/events/307780893/?utm_medium=email&utm_campaign=group-new-rsvps |
+| Jeudi 10 avril 2025 à 18:30 | Meetup MTG&#58;Bordeaux #6 | 198 Av. du Haut Lévêque, 33600 Pessac, Pessac | https://www.meetup.com/mtg-bordeaux/events/306572236/ |
+| Jeudi 06 février 2025 à 18:30 | Meetup MTG&#58;Bordeaux #5 | 5 Rue de Condé, Bordeaux | https://www.meetup.com/mtg-bordeaux/events/305136888/ |
 </details>
 
 <details>
@@ -51,9 +51,9 @@ Voici son URL : [https://www.lagrappenumerique.fr/mtg-bordeaux/events.ics](/mtg-
 
 | Date | Event | Location | Link |
 |------|--------|----------|------|
-| Jeudi 03 octobre 2024 à 18:30 | Meetup MTG:Bordeaux #4 | 117 Quai de Bacalan, Bordeaux | https://www.meetup.com/mtg-bordeaux/events/302549137/ |
-| Mardi 11 juin 2024 à 18:30 | Meetup MTG:Bordeaux #3 | 2 Rue Marc Sangnier, Bègles | https://www.meetup.com/mtg-bordeaux/events/300232411/ |
-| Jeudi 04 avril 2024 à 18:30 | Meetup MTG:Bordeaux #2 | 44 All. de Tourny, Bordeaux | https://www.meetup.com/mtg-bordeaux/events/298989875/ |
-| Jeudi 01 février 2024 à 18:30 | Lancement du MTG:Bordeaux | 107 Cr Balguerie Stuttenberg, Bordeaux | https://www.meetup.com/mtg-bordeaux/events/298066350/ |
+| Jeudi 03 octobre 2024 à 18:30 | Meetup MTG&#58;Bordeaux #4 | 117 Quai de Bacalan, Bordeaux | https://www.meetup.com/mtg-bordeaux/events/302549137/ |
+| Mardi 11 juin 2024 à 18:30 | Meetup MTG&#58;Bordeaux #3 | 2 Rue Marc Sangnier, Bègles | https://www.meetup.com/mtg-bordeaux/events/300232411/ |
+| Jeudi 04 avril 2024 à 18:30 | Meetup MTG&#58;Bordeaux #2 | 44 All. de Tourny, Bordeaux | https://www.meetup.com/mtg-bordeaux/events/298989875/ |
+| Jeudi 01 février 2024 à 18:30 | Lancement du MTG&#58;Bordeaux | 107 Cr Balguerie Stuttenberg, Bordeaux | https://www.meetup.com/mtg-bordeaux/events/298066350/ |
 </details>
 <!-- EVENTS:END -->

@@ -171,7 +171,7 @@ Voici son URL : [https://www.lagrappenumerique.fr/okiwi/events.ics](/okiwi/event
 | Mercredi 28 février 2018 à 07:45 | Code & Coffee | 41 Rue du Château d'Eau, Bordeaux | https://www.meetup.com/software-craftsmanship-bdx/events/xlqsqmyxdblc/ |
 | Mercredi 21 février 2018 à 07:45 | Code & Coffee | 41 Rue du Château d'Eau, Bordeaux | https://www.meetup.com/software-craftsmanship-bdx/events/xlqsqmyxdbcc/ |
 | Mercredi 14 février 2018 à 07:45 | Code & Coffee | 41 Rue du Château d'Eau, Bordeaux | https://www.meetup.com/software-craftsmanship-bdx/events/xlqsqmyxdbsb/ |
-| Mercredi 07 février 2018 à 07:45 | Code & Coffee découverte F# | 41 Rue du Château d'Eau, Bordeaux | https://www.meetup.com/software-craftsmanship-bdx/events/xlqsqmyxdbkb/ |
+| Mercredi 07 février 2018 à 07:45 | Code & Coffee découverte F&#35; | 41 Rue du Château d'Eau, Bordeaux | https://www.meetup.com/software-craftsmanship-bdx/events/xlqsqmyxdbkb/ |
 | Lundi 05 février 2018 à 18:30 | Coding dojo | 9 rue de Condé, Bordeaux | https://www.meetup.com/software-craftsmanship-bdx/events/xlgcjlyxdbhb/ |
 | Mercredi 31 janvier 2018 à 07:45 | Code & Coffee | 41 Rue du Château d'Eau, Bordeaux | https://www.meetup.com/software-craftsmanship-bdx/events/xlqsqmyxcbpc/ |
 | Mercredi 24 janvier 2018 à 07:45 | Code & Coffee | 41 Rue du Château d'Eau, Bordeaux | https://www.meetup.com/software-craftsmanship-bdx/events/xlqsqmyxcbgc/ |
@@ -228,7 +228,7 @@ Voici son URL : [https://www.lagrappenumerique.fr/okiwi/events.ics](/okiwi/event
 | Lundi 26 juin 2017 à 18:45 | TDD & Event Sourcing dans la vraie vie | 12 rue des Faussets, Bordeaux | https://www.meetup.com/software-craftsmanship-bdx/events/239929002/ |
 | Mercredi 21 juin 2017 à 07:45 | Code & Coffee | 41 Rue du Château d'Eau, Bordeaux | https://www.meetup.com/software-craftsmanship-bdx/events/xlqsqmywjbcc/ |
 | Mercredi 14 juin 2017 à 07:45 | Code & Coffee | 41 Rue du Château d'Eau, Bordeaux | https://www.meetup.com/software-craftsmanship-bdx/events/xlqsqmywjbsb/ |
-| Mardi 13 juin 2017 à 19:00 | Découverte du langage F# | 9 rue de Condé, Bordeaux | https://www.meetup.com/software-craftsmanship-bdx/events/240204501/ |
+| Mardi 13 juin 2017 à 19:00 | Découverte du langage F&#35; | 9 rue de Condé, Bordeaux | https://www.meetup.com/software-craftsmanship-bdx/events/240204501/ |
 | Lundi 12 juin 2017 à 19:00 | Security workshop | 9 rue de Condé, Bordeaux | https://www.meetup.com/software-craftsmanship-bdx/events/bnlcdnywjbqb/ |
 | Mercredi 07 juin 2017 à 07:45 | Code & Coffee | 41 Rue du Château d'Eau, Bordeaux | https://www.meetup.com/software-craftsmanship-bdx/events/xlqsqmywjbkb/ |
 | Lundi 05 juin 2017 à 18:30 | Coding dojo | 9 rue de Condé, Bordeaux | https://www.meetup.com/software-craftsmanship-bdx/events/xlgcjlywjbhb/ |
