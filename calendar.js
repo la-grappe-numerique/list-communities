@@ -89,7 +89,7 @@ function createPopoverContent(event) {
                     : location || 'N/A'
                 }
             </div>
-            ${event.url ? `
+            ${isWebAddress(event.url) ? `
                 <a href="${escapeHtml(event.url)}" class="event-link" target="_blank">
                     <i class="bi bi-calendar-check"></i> S'inscrire à l'événement
                 </a>
@@ -103,22 +103,8 @@ function getInitialView() {
     return window.innerWidth < 768 ? 'listMonth' : 'dayGridMonth';
 }
 
-// In the month view, the theme gives an event without a url the plain text color: give it the link colors
-function styleEventsWithoutUrl() {
-    if (document.getElementById('event-without-url-style')) return;
-    const style = document.createElement('style');
-    style.id = 'event-without-url-style';
-    style.textContent = `
-        .fc-theme-bootstrap5 a.fc-daygrid-event.event-without-url:not([href]) { color: var(--theme-color, #42b983); }
-        .fc-theme-bootstrap5 a.fc-daygrid-event.event-without-url:not([href]):hover { color: #0a58ca; }
-        .event-without-url:focus-visible, .event-without-url a:focus-visible { outline-offset: 1px; }
-    `;
-    document.head.appendChild(style);
-}
-
 // Initialize and load the calendar
 function loadCalendar() {
-    styleEventsWithoutUrl();
     const calendarEl = document.getElementById('calendar');
     let currentPopover = null;
     
@@ -165,10 +151,6 @@ function loadCalendar() {
         },
         eventClick: function(info) {
             info.jsEvent.preventDefault();
-            // Without a url the event is not a link, so Enter makes no click by itself
-            if (info.jsEvent.type === 'keydown' && info.jsEvent.key === 'Enter') {
-                info.el.click();
-            }
         }
     });
 
@@ -187,10 +169,8 @@ function loadCalendar() {
             const formattedEvents = events.map(event => ({
                 title: event.title,
                 start: event.date,  // FullCalendar will handle timezone conversion
-                // No address, or not a web address: no url key at all
-                ...(event.url && isWebAddress(event.url) ? { url: event.url } : {}),
-                // No address at all: keep the look of a link (fc-event-forced-url underlines it in the list)
-                ...(!event.url ? { classNames: ['event-without-url', 'fc-event-forced-url'] } : {}),
+                // Not a web address: null, as without an address
+                url: event.url && isWebAddress(event.url) ? event.url : null,
                 extendedProps: {
                     communities: event.communities || [event.community],
                     location: event.location || '',
