@@ -169,8 +169,8 @@ function loadCalendar() {
             const formattedEvents = events.map(event => ({
                 title: event.title,
                 start: event.date,  // FullCalendar will handle timezone conversion
-                // An address which is not a web address is left out: no url key at all
-                ...(!event.url ? { url: null } : isWebAddress(event.url) ? { url: event.url } : {}),
+                // No address, or not a web address: no url key at all
+                ...(event.url && isWebAddress(event.url) ? { url: event.url } : {}),
                 extendedProps: {
                     communities: event.communities || [event.community],
                     location: event.location || '',
