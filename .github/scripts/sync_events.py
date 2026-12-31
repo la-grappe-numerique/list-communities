@@ -10,6 +10,11 @@ from typing import List, Optional, Dict, Tuple
 import pytz
 from teemup import parse as teemup_parse
 
+import os
+current_dir = Path(os.path.dirname(os.path.abspath(__file__)))
+sys.path.append(str(current_dir))
+from utils.event_matcher import EventMatcher
+
 @dataclass
 class EventVenue:
     """Represents a venue location"""
@@ -234,35 +239,32 @@ class CommunityEventManager:
             if event not in kept_events:
                 print(f"Removed from Meetup: {event.get('title', '')} ({event['date']})")
 
-        if len(kept_events) < len(existing_events) or not self.already_saved(existing_events, new_events):
-            # Merge with existing events to preserve manually added events
-            merged_events = self.merge_events(kept_events, new_events)
+        # Merge with existing events to preserve manually added events
+        merged_events = self.merge_events(kept_events, new_events)
+        if len(merged_events) != len(existing_events) or any(event not in existing_events for event in merged_events):
             self.write_events(events_file, merged_events)
             print(f"Updated events for {community_name}: {len(new_events)} from Meetup, {len(merged_events)} total")
         else:
             print(f"Nothing to change for {community_name}")
 
     @staticmethod
-    def is_withdrawn(event: Dict, new_events: List[Event], limit: Optional[datetime]) -> bool:
-        """Tell whether a saved event is an upcoming Meetup event withdrawn from the page. If in doubt: False."""
-        if limit is None or event.get('url') in {new_event.url for new_event in new_events}:
-            return False
-        # This script always writes a timezone, and a venue or is_online: otherwise the event was added manually
+    def is_written_by_robot(event: Dict) -> bool:
+        """
+        Tell whether a saved event was written by this script. If in doubt: False.
+        It always writes a timezone, and a venue or is_online: otherwise the event was added manually.
+        """
         if not re.search(r'meetup\.com/.+/events/\w', str(event.get('url'))):
             return False
         if not event.get('venue') and not event.get('is_online'):
             return False
-        try:
-            date = datetime.fromisoformat(event['date'])
-        except (KeyError, TypeError, ValueError):
-            return False
-        return date.tzinfo is not None and datetime.now(pytz.utc) < date < limit
+        return EventMatcher.has_timezone(event)
 
-    def already_saved(self, existing: List[Dict], new_events: List[Event]) -> bool:
-        """Tell whether the events from Meetup are already in the file, unchanged"""
-        new_urls = {event.url for event in new_events}
-        saved = [event for event in existing if event.get('url', '') in new_urls]
-        return len(saved) == len(new_events) and all(self.format_event(event) in saved for event in new_events)
+    @classmethod
+    def is_withdrawn(cls, event: Dict, new_events: List[Event], limit: Optional[datetime]) -> bool:
+        """Tell whether a saved event is an upcoming Meetup event withdrawn from the page. If in doubt: False."""
+        if limit is None or event.get('url') in {new_event.url for new_event in new_events}:
+            return False
+        return cls.is_written_by_robot(event) and datetime.now(pytz.utc) < datetime.fromisoformat(event['date']) < limit
 
     def read_existing_events(self, file_path: Path) -> List[Dict]:
         """Read existing events from JSON file. Raises OSError or ValueError if it is unreadable."""
@@ -274,59 +276,50 @@ class CommunityEventManager:
             raise ValueError("content is not a list of events")
         return events
 
-    def merge_events(self, existing: List[Dict], new_events: List[Event]) -> List[Event]:
+    def merge_events(self, existing: List[Dict], new_events: List[Event]) -> List[Dict]:
         """
         Merge existing events with new events from Meetup.
-        - Keep ALL existing events (history)
-        - Add/update new Meetup events (avoid duplicates by URL)
+        - Existing events which are not on Meetup are kept exactly as they are (history, manually added events)
+        - For the others the Meetup version is kept, completed with what only the existing one knows
         """
-        # Get URLs from new Meetup events for duplicate detection
-        new_urls = {event.url for event in new_events}
-
-        # Convert existing events to Event objects, keeping all of them
+        meetup_events = [self.format_event(event) for event in new_events]
         preserved_events = []
         for event in existing:
-            url = event.get('url', '')
+            meetup_event = self.find_on_meetup(event, meetup_events)
+            if meetup_event is None:
+                preserved_events.append(event)
+            else:
+                self.complete(meetup_event, event)
+        return preserved_events + meetup_events
 
-            # Skip if this URL is in the new events (will be replaced with fresh data)
-            if url in new_urls:
+    @classmethod
+    def find_on_meetup(cls, event: Dict, meetup_events: List[Dict]) -> Optional[Dict]:
+        """Find the Meetup version of a saved event: same page or, if it was added manually, same event"""
+        page = EventMatcher.normalize_url(event.get('url') or '')
+        for meetup_event in meetup_events:
+            if page and EventMatcher.normalize_url(meetup_event['url']) == page:
+                return meetup_event
+        if cls.is_written_by_robot(event):
+            return None
+        return EventMatcher.find_matching_event(event, meetup_events)
+
+    @classmethod
+    def complete(cls, meetup_event: Dict, event: Dict):
+        """Add to a Meetup event what it lacks and the saved event has, except a former Meetup venue"""
+        venue = event.get('venue')
+        for key, value in event.items():
+            if key == 'venue' or (key == 'location' and venue and value == cls.venue_location(venue)):
                 continue
-
-            # Convert dict to Event object
-            venue = None
-            if 'venue' in event:
-                v = event['venue']
-                venue = EventVenue(
-                    name=v.get('name', ''),
-                    address=v.get('address', ''),
-                    city=v.get('city', ''),
-                    country=v.get('country', '')
-                )
-            try:
-                date_str = event.get('date', '')
-                if date_str:
-                    date = datetime.fromisoformat(date_str)
-                else:
-                    continue
-
-                preserved_event = Event(
-                    title=event.get('title', ''),
-                    date=date,
-                    url=url,
-                    description=event.get('description', ''),
-                    community=event.get('community', ''),
-                    venue=venue,
-                    is_online=event.get('is_online', False)
-                )
-                preserved_events.append(preserved_event)
-            except Exception as e:
-                print(f"Error converting existing event: {e}")
-
-        # Combine preserved events with new Meetup events
-        return preserved_events + new_events
+            if value not in (None, '') and meetup_event.get(key) in (None, ''):
+                meetup_event[key] = value
 
     @staticmethod
-    def format_event(event: Event) -> Dict:
+    def venue_location(venue: Dict) -> str:
+        """Location string of a venue"""
+        return ", ".join(part for part in (venue.get('address'), venue.get('city')) if part)
+
+    @classmethod
+    def format_event(cls, event: Event) -> Dict:
         event_dict = {
             'title': event.title,
             'date': event.date.isoformat(),
@@ -343,21 +336,15 @@ class CommunityEventManager:
                 'city': event.venue.city,
                 'country': event.venue.country
             }
-            # Build location string
-            location_parts = []
-            if event.venue.address:
-                location_parts.append(event.venue.address)
-            if event.venue.city:
-                location_parts.append(event.venue.city)
-            if location_parts:
-                event_dict['location'] = ", ".join(location_parts)
+            location = cls.venue_location(event_dict['venue'])
+            if location:
+                event_dict['location'] = location
 
         return event_dict
 
-    def write_events(self, file_path: Path, events: List[Event]):
+    def write_events(self, file_path: Path, events: List[Dict]):
         """Write events to a JSON file with proper formatting"""
-        formatted_events = [self.format_event(event) for event in events]
-        formatted_events.sort(key=lambda x: x['date'], reverse=True)
+        formatted_events = sorted(events, key=lambda x: str(x.get('date') or ''), reverse=True)
 
         # Encode everything before opening the file: a failure must not leave it truncated
         content = json.dumps(formatted_events, indent=2, ensure_ascii=False).encode('utf-8')
