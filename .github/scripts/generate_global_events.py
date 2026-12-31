@@ -33,7 +33,9 @@ class GlobalEventsGenerator:
         """
         Merge events that are the same across different communities.
         Uses EventMatcher to detect same events even with different URLs.
+        The version from Meetup is kept, an event added manually only completes it.
         """
+        events = sorted(events, key=self.event_matcher.has_timezone, reverse=True)
         print(f"\nStarting merge process with {len(events)} total events")
         merged_events = []
         processed_events = set()  # Keep track of processed events by their index
@@ -58,15 +60,13 @@ class GlobalEventsGenerator:
                     processed_events.add(j)
                     print(f"  Updated communities after merge: {current_communities}")
                     
-                    # Use the most complete information from either event
-                    if len(other_event.get('description', '')) > len(current_event.get('description', '')):
-                        current_event['description'] = other_event['description']
-                        print("  Updated description from matching event")
-                    
-                    # Keep the most detailed location
-                    if len(other_event.get('location', '')) > len(current_event.get('location', '')):
-                        current_event['location'] = other_event['location']
-                        print("  Updated location from matching event")
+                    # Keep the most complete information, but never replace the Meetup one with a manual one
+                    same_origin = self.event_matcher.has_timezone(event) == self.event_matcher.has_timezone(other_event)
+                    for key in ('description', 'location'):
+                        known, other = current_event.get(key) or '', other_event.get(key) or ''
+                        if len(other) > len(known) and (same_origin or not known):
+                            current_event[key] = other
+                            print(f"  Updated {key} from matching event")
 
             # Update communities in the merged event
             current_event['communities'] = sorted(list(current_communities))
