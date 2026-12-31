@@ -15323,38 +15323,37 @@ UID:https://guild.host/events/karpenter-ragir-temps-evmpkp@community-event
  s
 DESCRIPTION:🔗 https://guild.host/events/karpenter-ragir-temps-evmpkp\n
  📍 Deezer Bordeaux\, 20 Rue Saint-François\, 33000 Bordeaux\n\nSeconde 
- Vague 🤝 [CNCF Bordeaux](https://community.cncf.io/cloud-native-bordeaux
- /)\n\n### Lieu\n[Deezer Bordeaux](https://deezer.com/) 20 Rue Saint-Franç
- ois\, 33000 Bordeaux\n\n### Détails\n18:30 - Accueil des participantes et
-  participants\n\n19:00 - Début des talks\n\n20:15 - Discussions et échan
- ges\n\n21:00 - Fermeture des locaux\n\n### Présentations\n#### "Réagir 
- à temps aux menaces dans vos clusters Kubernetes avec Falco et son écosy
- stème" par Thomas Labarussias\nLes applications et clusters Kubernetes so
- nt de plus en plus exposés aux menaces extérieures. Bien que l'écosyst
- ème CNCF offre des outils de protection\, ceux-ci peuvent ne pas être su
- ffisants. Se pose alors la question: Comment détecter et réagir aux comp
- ortements suspects au sein de nos systèmes ?\n\nC'est là qu'intervient F
- alco\, un projet "Graduated" de la CNCF\, qui sert de caméra de sécurit
- é en temps réel pour les applications\, les conteneurs\, les clusters Ku
- bernetes et autres technologies cloud natives. Reconnaissant le besoin d'u
- ne réponse rapide\, l'équipe derrière Falco a récemment introduit Falc
- o Talon: un puissant moteur no-code de réponse automatisée.\n\nDans cett
- e session\, nous explorerons comment Falco détecte les actions suspectes 
- et comment Talon permet aux utilisateurs de se défendre avec ses actions 
- pré-construites - le tout sans écrire une seule ligne de code.\n\n#### "
- Comment nous avons migré nos clusters EKS de Cluster Autoscaler à Karpen
- ter et pourquoi ?" par Vivien RAMAHANDRY\n\nQuand on parle de scalabilité
-  au sein d’un cluster Kubernetes il y a celle au niveau des pods (HPA\, 
- VPA) mais également celle au niveau des nodes auquels on associe généra
- lement le Cluster Autoscaler.\n\nMais depuis 2021 un nouveau venu est arri
- vé dans la course sortie des labs AWS il s’agit de Karpenter.\n\nCe pro
- jet open-source qui est en version stable 1.0 depuis Octobre 2024 promets 
- de choisir pour vous les bonnes instances au bon moment mais pas que..\n\n
- Dans ce talk\, je vais vous faire un retour d’expérience sur notre migr
- ation vers Karpenter. Pour cela\, nous allons comprendre les concepts-clé
- s de Karpenter ainsi que les bénéfices par rapport à Cluster Autoscaler
- . Enfin\, je vous donnerai des conseils à mettre en place avant et après
-  l’utilisation de Karpenter.\n\nCommunauté: bdx-io
+ Vague 🤝 CNCF Bordeaux\n\n### Lieu\n[Deezer Bordeaux](https://deezer.com
+ /) 20 Rue Saint-François\, 33000 Bordeaux\n\n### Détails\n18:30 - Accuei
+ l des participantes et participants\n\n19:00 - Début des talks\n\n20:15 -
+  Discussions et échanges\n\n21:00 - Fermeture des locaux\n\n### Présenta
+ tions\n#### "Réagir à temps aux menaces dans vos clusters Kubernetes ave
+ c Falco et son écosystème" par Thomas Labarussias\nLes applications et c
+ lusters Kubernetes sont de plus en plus exposés aux menaces extérieures.
+  Bien que l'écosystème CNCF offre des outils de protection\, ceux-ci peu
+ vent ne pas être suffisants. Se pose alors la question: Comment détecter
+  et réagir aux comportements suspects au sein de nos systèmes ?\n\nC'est
+  là qu'intervient Falco\, un projet "Graduated" de la CNCF\, qui sert de 
+ caméra de sécurité en temps réel pour les applications\, les conteneur
+ s\, les clusters Kubernetes et autres technologies cloud natives. Reconnai
+ ssant le besoin d'une réponse rapide\, l'équipe derrière Falco a récem
+ ment introduit Falco Talon: un puissant moteur no-code de réponse automat
+ isée.\n\nDans cette session\, nous explorerons comment Falco détecte les
+  actions suspectes et comment Talon permet aux utilisateurs de se défendr
+ e avec ses actions pré-construites - le tout sans écrire une seule ligne
+  de code.\n\n#### "Comment nous avons migré nos clusters EKS de Cluster A
+ utoscaler à Karpenter et pourquoi ?" par Vivien RAMAHANDRY\n\nQuand on pa
+ rle de scalabilité au sein d’un cluster Kubernetes il y a celle au nive
+ au des pods (HPA\, VPA) mais également celle au niveau des nodes auquels 
+ on associe généralement le Cluster Autoscaler.\n\nMais depuis 2021 un no
+ uveau venu est arrivé dans la course sortie des labs AWS il s’agit de K
+ arpenter.\n\nCe projet open-source qui est en version stable 1.0 depuis Oc
+ tobre 2024 promets de choisir pour vous les bonnes instances au bon moment
+  mais pas que..\n\nDans ce talk\, je vais vous faire un retour d’expéri
+ ence sur notre migration vers Karpenter. Pour cela\, nous allons comprendr
+ e les concepts-clés de Karpenter ainsi que les bénéfices par rapport à
+  Cluster Autoscaler. Enfin\, je vous donnerai des conseils à mettre en pl
+ ace avant et après l’utilisation de Karpenter.\n\nCommunauté: bdx-io
 LOCATION:Deezer Bordeaux\, 20 Rue Saint-François\, 33000 Bordeaux
 TZID:Europe/Paris
 URL:https://guild.host/events/karpenter-ragir-temps-evmpkp
