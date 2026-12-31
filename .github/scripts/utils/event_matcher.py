@@ -6,9 +6,12 @@ class EventMatcher:
     """Utility class for matching and comparing events"""
 
     def normalize_url(url: str) -> str:
-        """Normalize URL by removing language prefix and trailing slashes"""
-        # Remove language code (e.g., /fr-FR/)
-        url = re.sub(r'meetup\.com/[a-z]{2}-[A-Z]{2}/', 'meetup.com/', url)
+        """Normalize URL by removing Meetup language prefix and query, and trailing slashes"""
+        # Remove language code (e.g., /fr-FR/ or /fr-fr/)
+        url = re.sub(r'meetup\.com/[a-zA-Z]{2}-[a-zA-Z]{2}/', 'meetup.com/', url)
+        # On a Meetup event page, the query only holds tracking; elsewhere it may identify the event
+        if re.match(r'https?://(www\.)?meetup\.com/[^/?#]+/events/[^/?#]+', url, re.IGNORECASE):
+            url = url.split('?', 1)[0]
         # Remove trailing slash
         url = url.rstrip('/')
         return url
