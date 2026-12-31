@@ -6,7 +6,7 @@ import re
 import time
 import requests
 from dataclasses import dataclass
-from typing import List, Optional, Dict
+from typing import List, Optional, Dict, Tuple
 import pytz
 from teemup import parse as teemup_parse
 
@@ -96,8 +96,39 @@ class MeetupTeemupReader:
             print(f"Error fetching Meetup page {url}: {e}")
             return None
 
-    def get_events(self, url: str, community: str) -> Optional[List[Event]]:
-        """Fetch events from Meetup. None: page not read; empty list: page read, no event."""
+    @staticmethod
+    def withdrawal_limit(html: bytes, events: List[Event]) -> Optional[datetime]:
+        """
+        Date before which an upcoming event missing from the page has been withdrawn from Meetup.
+        The page only lists the next few events, with their total count:
+        - full list: no limit (datetime.max)
+        - truncated list: date of the last listed event
+        - any doubt about the page: None, nothing can be said to be withdrawn
+        """
+        try:
+            data = re.search(rb'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.DOTALL).group(1)
+            state = json.loads(data)['props']['pageProps']['__APOLLO_STATE__']
+            [group_ref] = [value['__ref'] for key, value in state['ROOT_QUERY'].items()
+                           if key.startswith('groupByUrlname')]
+            [upcoming] = [value for key, value in state[group_ref].items()
+                          if key.startswith('events(') and '"status":["ACTIVE"]' in key and '"sort":"ASC"' in key]
+            # Every listed event must have been read, otherwise it would look withdrawn
+            dates_by_url = {event.url: event.date for event in events}
+            listed_dates = [dates_by_url[state[edge['node']['__ref']]['eventUrl']] for edge in upcoming['edges']]
+            if upcoming['totalCount'] == len(listed_dates):
+                return datetime.max.replace(tzinfo=pytz.utc)
+            if upcoming['totalCount'] > len(listed_dates):
+                return max(listed_dates)
+            raise ValueError("fewer events announced than listed")
+        except Exception as e:
+            print(f"List of upcoming events not fully understood, no event will be removed: {e!r}")
+            return None
+
+    def get_events(self, url: str, community: str) -> Optional[Tuple[List[Event], Optional[datetime]]]:
+        """
+        Fetch events from Meetup, with their withdrawal limit (see withdrawal_limit).
+        None: page not read; empty list: page read, no event.
+        """
         print(f"Fetching events for {community} from {url}")
 
         html = self.fetch_meetup_html(url)
@@ -158,7 +189,7 @@ class MeetupTeemupReader:
                 print(f"Error parsing event data: {e}")
                 continue
 
-        return events
+        return events, self.withdrawal_limit(html, events)
 
 class CommunityEventManager:
     """Manages event synchronization for individual communities"""
@@ -191,19 +222,47 @@ class CommunityEventManager:
             self.unreadable_files.append(events_file)
             return
 
-        new_events = self.reader.get_events(source['url'], community_name)
-        if new_events is None:
+        page = self.reader.get_events(source['url'], community_name)
+        if page is None:
             self.pages_failed += 1
             return
+        new_events, limit = page
         self.pages_read += 1
 
-        if new_events:
+        kept_events = [event for event in existing_events if not self.is_withdrawn(event, new_events, limit)]
+        for event in existing_events:
+            if event not in kept_events:
+                print(f"Removed from Meetup: {event.get('title', '')} ({event['date']})")
+
+        if len(kept_events) < len(existing_events) or not self.already_saved(existing_events, new_events):
             # Merge with existing events to preserve manually added events
-            merged_events = self.merge_events(existing_events, new_events)
+            merged_events = self.merge_events(kept_events, new_events)
             self.write_events(events_file, merged_events)
             print(f"Updated events for {community_name}: {len(new_events)} from Meetup, {len(merged_events)} total")
         else:
-            print(f"No new events found for {community_name}")
+            print(f"Nothing to change for {community_name}")
+
+    @staticmethod
+    def is_withdrawn(event: Dict, new_events: List[Event], limit: Optional[datetime]) -> bool:
+        """Tell whether a saved event is an upcoming Meetup event withdrawn from the page. If in doubt: False."""
+        if limit is None or event.get('url') in {new_event.url for new_event in new_events}:
+            return False
+        # This script always writes a timezone, and a venue or is_online: otherwise the event was added manually
+        if not re.search(r'meetup\.com/.+/events/\w', str(event.get('url'))):
+            return False
+        if not event.get('venue') and not event.get('is_online'):
+            return False
+        try:
+            date = datetime.fromisoformat(event['date'])
+        except (KeyError, TypeError, ValueError):
+            return False
+        return date.tzinfo is not None and datetime.now(pytz.utc) < date < limit
+
+    def already_saved(self, existing: List[Dict], new_events: List[Event]) -> bool:
+        """Tell whether the events from Meetup are already in the file, unchanged"""
+        new_urls = {event.url for event in new_events}
+        saved = [event for event in existing if event.get('url', '') in new_urls]
+        return len(saved) == len(new_events) and all(self.format_event(event) in saved for event in new_events)
 
     def read_existing_events(self, file_path: Path) -> List[Dict]:
         """Read existing events from JSON file. Raises OSError or ValueError if it is unreadable."""
@@ -266,37 +325,38 @@ class CommunityEventManager:
         # Combine preserved events with new Meetup events
         return preserved_events + new_events
 
+    @staticmethod
+    def format_event(event: Event) -> Dict:
+        event_dict = {
+            'title': event.title,
+            'date': event.date.isoformat(),
+            'url': event.url,
+            'description': event.description,
+            'community': event.community,
+            'is_online': event.is_online
+        }
+
+        if event.venue:
+            event_dict['venue'] = {
+                'name': event.venue.name,
+                'address': event.venue.address,
+                'city': event.venue.city,
+                'country': event.venue.country
+            }
+            # Build location string
+            location_parts = []
+            if event.venue.address:
+                location_parts.append(event.venue.address)
+            if event.venue.city:
+                location_parts.append(event.venue.city)
+            if location_parts:
+                event_dict['location'] = ", ".join(location_parts)
+
+        return event_dict
+
     def write_events(self, file_path: Path, events: List[Event]):
         """Write events to a JSON file with proper formatting"""
-        def format_event(event: Event) -> Dict:
-            event_dict = {
-                'title': event.title,
-                'date': event.date.isoformat(),
-                'url': event.url,
-                'description': event.description,
-                'community': event.community,
-                'is_online': event.is_online
-            }
-
-            if event.venue:
-                event_dict['venue'] = {
-                    'name': event.venue.name,
-                    'address': event.venue.address,
-                    'city': event.venue.city,
-                    'country': event.venue.country
-                }
-                # Build location string
-                location_parts = []
-                if event.venue.address:
-                    location_parts.append(event.venue.address)
-                if event.venue.city:
-                    location_parts.append(event.venue.city)
-                if location_parts:
-                    event_dict['location'] = ", ".join(location_parts)
-
-            return event_dict
-
-        formatted_events = [format_event(event) for event in events]
+        formatted_events = [self.format_event(event) for event in events]
         formatted_events.sort(key=lambda x: x['date'], reverse=True)
 
         # Encode everything before opening the file: a failure must not leave it truncated
