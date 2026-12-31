@@ -89,7 +89,7 @@ function createPopoverContent(event) {
                     : location || 'N/A'
                 }
             </div>
-            ${event.url ? `
+            ${isWebAddress(event.url) ? `
                 <a href="${escapeHtml(event.url)}" class="event-link" target="_blank">
                     <i class="bi bi-calendar-check"></i> S'inscrire à l'événement
                 </a>
@@ -169,8 +169,8 @@ function loadCalendar() {
             const formattedEvents = events.map(event => ({
                 title: event.title,
                 start: event.date,  // FullCalendar will handle timezone conversion
-                // An address which is not a web address is left out: no url key at all
-                ...(!event.url ? { url: null } : isWebAddress(event.url) ? { url: event.url } : {}),
+                // Not a web address: null, as without an address
+                url: event.url && isWebAddress(event.url) ? event.url : null,
                 extendedProps: {
                     communities: event.communities || [event.community],
                     location: event.location || '',
