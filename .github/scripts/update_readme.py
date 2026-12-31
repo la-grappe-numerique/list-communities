@@ -10,6 +10,7 @@ import re
 import os,sys
 current_dir = Path(os.path.dirname(os.path.abspath(__file__)))
 sys.path.append(str(current_dir))
+from utils.event_matcher import EventMatcher
 from utils.texte_sur import adresse, texte
 
 class ReadmeUpdater:
@@ -79,22 +80,9 @@ class ReadmeUpdater:
         formatted_date = self.format_date_for_display(date)
         location = event.get('location', 'Online' if event.get('is_online') else 'TBD')
         
-        # Handle multiple communities
-        if 'communities' in event:
-            # Sort communities: primary first, then alphabetically
-            sorted_communities = sorted(
-                event['communities'],
-                key=lambda x: (not x['primary'], x['name'])
-            )
-            community_links = [
-                self.format_community_link(comm['name'])
-                for comm in sorted_communities
-            ]
-            community_cell = ' & '.join(community_links)
-        else:
-            # Backward compatibility for single community events
-            community = event.get('community', '')
-            community_cell = self.format_community_link(community)
+        community_cell = ' & '.join(
+            self.format_community_link(name) for name in self.community_names(event)
+        )
 
         title = texte(event['title'])
         url = event['url']
@@ -104,6 +92,91 @@ class ReadmeUpdater:
         event_cell = title if url is None and event['url'] else f"[{title}]({url})"
 
         return f"| {formatted_date} | {community_cell} | {event_cell} | {texte(location)} |"
+
+    @staticmethod
+    def community_names(event: Dict) -> List[str]:
+        """Names of the communities of an event: primary first, then alphabetically.
+
+        `communities` holds names, or {'name', 'primary'} entries; most events only have `community`.
+        """
+        communities = event.get('communities')
+        if not communities:
+            return [event.get('community', '')]
+        primary_by_name = {}
+        for community in communities:
+            if isinstance(community, dict):
+                name, primary = str(community['name']), bool(community.get('primary'))
+            else:
+                name, primary = str(community), False
+            primary_by_name[name] = primary_by_name.get(name, False) or primary
+        return sorted(primary_by_name, key=lambda name: (not primary_by_name[name], name))
+
+    @staticmethod
+    def have_same_page(event1: Dict, event2: Dict) -> bool:
+        """Tell whether two events have the same web page, whatever its language"""
+        url1, url2 = event1.get('url'), event2.get('url')
+        return bool(url1 and url2) and EventMatcher.normalize_url(url1) == EventMatcher.normalize_url(url2)
+
+    @staticmethod
+    def have_same_place_and_title(event1: Dict, event2: Dict) -> bool:
+        """Tell whether two events have the same known place and nearly the same title"""
+        place1 = EventMatcher.normalize_location(event1.get('location'))
+        place2 = EventMatcher.normalize_location(event2.get('location'))
+        if not place1 or place1 != place2:
+            return False
+        title1, title2 = event1['title'], event2['title']
+        if title1 == title2:
+            return True
+        # compare_titles needs at least one word
+        return bool(re.search(r'\w', title1 + title2)) and EventMatcher.compare_titles(title1, title2) > 0.7
+
+    def merge_shared_events(self, events_by_folder: Dict[str, List[Dict]]) -> List[Dict]:
+        """Gather the copies of an event shared by several communities into one event.
+
+        Copies come from different folders and start at the same time, with the same page, or the
+        same place and title. Two events of one community are never merged.
+        """
+        groups = []  # each group: {folder: copy}, in reading order
+        groups_by_date = defaultdict(list)
+        for folder, events in events_by_folder.items():
+            for event in events:
+                names = set(self.community_names(event))
+                same_date = groups_by_date[self.parse_date(event['date'])]
+                candidates = [
+                    group for group in same_date
+                    if folder not in group
+                    and len(names.union(*map(self.community_names, group.values()))) > 1
+                ]
+                group = next(
+                    (group for is_same in (self.have_same_page, self.have_same_place_and_title)
+                     for group in candidates
+                     if any(is_same(event, copy) for copy in group.values())),
+                    None
+                )
+                if group is None:
+                    group = {}
+                    groups.append(group)
+                    same_date.append(group)
+                group[folder] = event
+
+        return [self.merge_copies(list(group.values())) for group in groups]
+
+    @staticmethod
+    def merge_copies(copies: List[Dict]) -> Dict:
+        """One event for all its copies: the first one, completed, with every community"""
+        if len(copies) == 1:
+            return copies[0]
+        merged = dict(copies[0])
+        for key in ('url', 'location'):
+            known = [copy[key] for copy in copies if copy.get(key)]
+            if known:
+                merged[key] = known[0]
+        merged['communities'] = [
+            community for copy in copies
+            for community in copy.get('communities') or [copy.get('community')]
+            if community
+        ]
+        return merged
 
     def format_community_link(self, community: str) -> str:
         """Link to a community folder, plain text if the name is not a folder name"""
@@ -226,18 +299,20 @@ class ReadmeUpdater:
                 events_file = community_dir / 'events.json'
                 if events_file.exists():
                     events = self.read_events(events_file)
-                    self.update_community_readme(community_dir, events)
-        
+                    try:
+                        self.update_community_readme(community_dir, events)
+                    except UnicodeDecodeError as e:
+                        print(f"Error reading {community_dir / 'README.md'}, not in UTF-8, left as is: {e}")
+
         # Update global README
-        global_events = []
+        events_by_folder = {}
         for community_dir in self.root_dir.iterdir():
             if community_dir.is_dir() and not community_dir.name.startswith('.'):
                 events_file = community_dir / 'events.json'
                 if events_file.exists():
-                    events = self.read_events(events_file)
-                    global_events.extend(events)
-        
-        self.update_global_readme(global_events)
+                    events_by_folder[community_dir.name] = self.read_events(events_file)
+
+        self.update_global_readme(self.merge_shared_events(events_by_folder))
 
 def main():
     """Main script execution"""
