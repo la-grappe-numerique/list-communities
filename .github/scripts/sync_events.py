@@ -1,4 +1,5 @@
 import json
+import sys
 from pathlib import Path
 from datetime import datetime
 import re
@@ -95,20 +96,20 @@ class MeetupTeemupReader:
             print(f"Error fetching Meetup page {url}: {e}")
             return None
 
-    def get_events(self, url: str, community: str) -> List[Event]:
-        """Fetch events from Meetup using teemup HTML parsing"""
+    def get_events(self, url: str, community: str) -> Optional[List[Event]]:
+        """Fetch events from Meetup. None: page not read; empty list: page read, no event."""
         print(f"Fetching events for {community} from {url}")
 
         html = self.fetch_meetup_html(url)
-        if not html:
-            return []
+        if html is None:
+            return None
 
         try:
             events_data = teemup_parse(html)
             print(f"Found {len(events_data)} events for {community}")
         except Exception as e:
             print(f"Error parsing Meetup HTML for {community}: {e}")
-            return []
+            return None
 
         events = []
         for event_data in events_data:
@@ -165,6 +166,9 @@ class CommunityEventManager:
     def __init__(self, root_dir: Path):
         self.root_dir = root_dir
         self.reader = MeetupTeemupReader()
+        self.unreadable_files: List[Path] = []
+        self.pages_read = 0
+        self.pages_failed = 0
 
     def process_community_folder(self, folder_path: Path):
         """Process a single community folder and update its events"""
@@ -179,11 +183,22 @@ class CommunityEventManager:
         if not source or source['type'] != 'meetup':
             return
 
+        # Read the history first: an unreadable file must never be overwritten
+        try:
+            existing_events = self.read_existing_events(events_file)
+        except (OSError, ValueError) as e:
+            print(f"Error reading existing events from {events_file}, file left untouched: {e}")
+            self.unreadable_files.append(events_file)
+            return
+
         new_events = self.reader.get_events(source['url'], community_name)
+        if new_events is None:
+            self.pages_failed += 1
+            return
+        self.pages_read += 1
 
         if new_events:
             # Merge with existing events to preserve manually added events
-            existing_events = self.read_existing_events(events_file)
             merged_events = self.merge_events(existing_events, new_events)
             self.write_events(events_file, merged_events)
             print(f"Updated events for {community_name}: {len(new_events)} from Meetup, {len(merged_events)} total")
@@ -191,15 +206,14 @@ class CommunityEventManager:
             print(f"No new events found for {community_name}")
 
     def read_existing_events(self, file_path: Path) -> List[Dict]:
-        """Read existing events from JSON file"""
+        """Read existing events from JSON file. Raises OSError or ValueError if it is unreadable."""
         if not file_path.exists():
             return []
-        try:
-            with open(file_path, 'r', encoding='utf-8') as f:
-                return json.load(f)
-        except Exception as e:
-            print(f"Error reading existing events from {file_path}: {e}")
-            return []
+        with open(file_path, 'r', encoding='utf-8') as f:
+            events = json.load(f)
+        if not isinstance(events, list) or not all(isinstance(event, dict) for event in events):
+            raise ValueError("content is not a list of events")
+        return events
 
     def merge_events(self, existing: List[Dict], new_events: List[Event]) -> List[Event]:
         """
@@ -285,11 +299,12 @@ class CommunityEventManager:
         formatted_events = [format_event(event) for event in events]
         formatted_events.sort(key=lambda x: x['date'], reverse=True)
 
-        with open(file_path, 'w', encoding='utf-8') as f:
-            json.dump(formatted_events, f, indent=2, ensure_ascii=False)
+        # Encode everything before opening the file: a failure must not leave it truncated
+        content = json.dumps(formatted_events, indent=2, ensure_ascii=False).encode('utf-8')
+        file_path.write_bytes(content)
 
-    def process_all_communities(self):
-        """Process all community folders in the root directory"""
+    def process_all_communities(self) -> bool:
+        """Process all community folders in the root directory. Returns False if the sync failed."""
         communities = [
             item for item in self.root_dir.iterdir()
             if item.is_dir() and not item.name.startswith('.')
@@ -308,10 +323,19 @@ class CommunityEventManager:
 
         print(f"\nSync complete: processed {processed} communities")
 
+        no_page_read = self.pages_failed > 0 and self.pages_read == 0
+        if self.unreadable_files:
+            print(f"Error: {len(self.unreadable_files)} unreadable file(s), left untouched: "
+                  + ", ".join(str(path) for path in self.unreadable_files))
+        if no_page_read:
+            print(f"Error: no Meetup page could be read ({self.pages_failed} failed)")
+        return not self.unreadable_files and not no_page_read
+
 def main():
     root_dir = Path('.')
     manager = CommunityEventManager(root_dir)
-    manager.process_all_communities()
+    if not manager.process_all_communities():
+        sys.exit(1)
 
 if __name__ == "__main__":
     main()
