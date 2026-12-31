@@ -111,7 +111,7 @@ Voici son URL : [https://www.lagrappenumerique.fr/afup-bordeaux/events.ics](/afu
 
 | Date | Event | Location | Link |
 |------|--------|----------|------|
-| Mardi 17 décembre 2019 à 19:30 | Meetup PHP #32 : Apéro Quizz -> PHP 7.4 | 1 Cr Xavier Arnozan, Bordeaux | https://www.meetup.com/bordeaux-php-meetup/events/266824505/ |
+| Mardi 17 décembre 2019 à 19:30 | Meetup PHP #32 : Apéro Quizz -&#62; PHP 7.4 | 1 Cr Xavier Arnozan, Bordeaux | https://www.meetup.com/bordeaux-php-meetup/events/266824505/ |
 | Jeudi 28 novembre 2019 à 19:30 | Meetup PHP #31 : De la performance, même avec Doctrine ! | 12 Rue des Faussets, Bordeaux | https://www.meetup.com/bordeaux-php-meetup/events/266311873/ |
 | Jeudi 26 septembre 2019 à 19:30 | Meetup PHP #30 : L'e-commerce sans accroc avec Sylius | 23 Quai de Paludate, Bordeaux | https://www.meetup.com/bordeaux-php-meetup/events/264307234/ |
 | Mercredi 26 juin 2019 à 19:30 | Meetup PHP #29 : Deep dive into the Symfony Debug component | 12 Rue des Faussets, Bordeaux | https://www.meetup.com/bordeaux-php-meetup/events/261859060/ |

@@ -45,7 +45,7 @@ Quelques réalisations de saisons avec la participation de nos bénévoles borde
 | Lundi 09 novembre 2026 à 18:30 | DataForGood – Lancement de la saison 15 de Data For Good | Le Node, 12 Rue des Faussets, 33000 Bordeaux | https://www.eventbrite.fr/e/bordeaux-lancement-de-la-saison-15-de-data-for-good-tickets-2003072216922 |
 | Jeudi 17 septembre 2026 à 18:00 | Rentrée / Mise en avant technique de projets de la saison 14 | Le node, 12 rue des Faussets 33000 Bordeaux | https://www.eventbrite.fr/e/rentree-mise-en-avant-technique-projets-s14-tickets-1999081628966 |
 | Lundi 11 mai 2026 à 18:30 | Demo Day S14 | Le node, 12 rue des Faussets, 33000 Bordeaux | https://www.eventbrite.fr/e/demo-day-data-for-good-bordeaux-tickets-1987488652060?utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=cp&aff=ebdsshcopyurl |
-| Mardi 14 avril 2026 à 18:30 | 🌱 [ATELIER - La Fresque de la Biodiversité x Data for Good Bordeaux] | Le node, 12 rue des Faussets, 33000 Bordeaux | https://www.billetweb.fr/gironde-33 |
+| Mardi 14 avril 2026 à 18:30 | 🌱 &#91;ATELIER - La Fresque de la Biodiversité x Data for Good Bordeaux&#93; | Le node, 12 rue des Faussets, 33000 Bordeaux | https://www.billetweb.fr/gironde-33 |
 | Mercredi 25 février 2026 à 18:30 | Fresque du Numérique | Le node, Rue des Faussets, Bordeaux, France | https://www.eventbrite.fr/e/fresque-du-numerique-x-data-for-good-bordeaux-tickets-1982496539517?aff=oddtdtcreator |
 | Jeudi 29 janvier 2026 à 18:30 | Lancement de la saison 14 Data For Good | Le Node, 12 Rue des Faussets  33000 Bordeaux | https://www.eventbrite.fr/e/1977881303221 |
 </details>
