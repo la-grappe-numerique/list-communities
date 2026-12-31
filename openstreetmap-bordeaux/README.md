@@ -39,7 +39,7 @@ Pour contribuer depuis votre mobile (Android ou iOS), vous pouvez télécharger 
 
 ## 📅 Les évènements à venir
 
-Le calendrier des évènements est disponible au format iCal : https://www.lagrappenumerique.fr/apero-web/events.ics
+Le calendrier des évènements est disponible au format iCal : https://www.lagrappenumerique.fr/openstreetmap-bordeaux/events.ics
 
 <!-- EVENTS:START -->
 ## 📆 Past Events
